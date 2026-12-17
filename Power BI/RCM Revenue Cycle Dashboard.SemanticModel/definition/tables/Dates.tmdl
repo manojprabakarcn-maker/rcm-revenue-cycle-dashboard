@@ -1,0 +1,51 @@
+table Dates
+	lineageTag: 5f0ca3e8-b37b-653d-3bb4-b9898d7d6317
+	dataCategory: Time
+
+	column Date
+		isKey
+		formatString: dd-mmm-yyyy
+		lineageTag: f494402e-df16-6207-041d-bd364ed888cd
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+	column Year
+		formatString: 0
+		lineageTag: c5c3e750-79f5-d0b7-c7f7-a57e60c355d4
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Year]
+
+	column 'Month Number'
+		isHidden
+		formatString: 0
+		lineageTag: fb03a5b8-d497-fb10-3585-e41e6d06ab74
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Month Number]
+
+	column Month
+		lineageTag: ee901182-c138-1aba-f7f5-95694f37028f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Month]
+		sortByColumn: 'Month Number'
+
+	column Quarter
+		lineageTag: 38795563-eb55-f671-a968-b2e50798eeeb
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Quarter]
+
+	partition Dates = calculated
+		mode: import
+		source =
+				ADDCOLUMNS (
+				    CALENDAR ( DATE ( 2025, 1, 1 ), DATE ( 2025, 12, 31 ) ),
+				    "Year", YEAR ( [Date] ),
+				    "Month Number", MONTH ( [Date] ),
+				    "Month", FORMAT ( [Date], "mmm" ),
+				    "Quarter", "Q" & QUARTER ( [Date] )
+				)
+

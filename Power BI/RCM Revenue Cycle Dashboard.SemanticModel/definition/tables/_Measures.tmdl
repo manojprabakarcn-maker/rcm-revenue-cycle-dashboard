@@ -1,0 +1,231 @@
+table _Measures
+	lineageTag: 66032ea1-6fbc-19b4-4351-493c4c225760
+
+	/// Number of claims (one row per claim).
+	measure 'Total Claims' = COUNTROWS ( claims )
+		formatString: #,0
+		displayFolder: 1 Volume
+		lineageTag: 54f3d825-b0dc-082d-98e2-3bd72585163e
+
+	measure 'Submitted Claims' = CALCULATE ( [Total Claims], claims[submitted] = TRUE () )
+		formatString: #,0
+		displayFolder: 1 Volume
+		lineageTag: 36e83b42-177f-0c22-3ec9-aaaf22de3326
+
+	measure 'Unsubmitted Claims' = CALCULATE ( [Total Claims], claims[submitted] = FALSE () )
+		formatString: #,0
+		displayFolder: 1 Volume
+		lineageTag: b68c8d53-53f6-1e00-eb10-3af8b36a1ff2
+
+	measure 'Submission Rate' = DIVIDE ( [Submitted Claims], [Total Claims] )
+		formatString: 0.0%
+		displayFolder: 1 Volume
+		lineageTag: 2a580e6c-b09b-3224-cb49-820435f2608d
+
+	measure 'Pending Claims' = CALCULATE ( [Total Claims], claims[claim_status] = "pending" )
+		formatString: #,0
+		displayFolder: 1 Volume
+		lineageTag: 654508c0-f35e-298b-8357-26ef512624da
+
+	measure 'Total Service Lines' = COUNTROWS ( claim_lines )
+		formatString: #,0
+		displayFolder: 1 Volume
+		lineageTag: b6f1702c-4f33-9746-c6d5-e4d06d184bf5
+
+	/// Claims fully denied by the payer (claim_status = denied).
+	measure 'Denied Claims' = CALCULATE ( [Total Claims], claims[claim_status] = "denied" )
+		formatString: #,0
+		displayFolder: 2 Denials
+		lineageTag: 5deb0e5c-d7b8-d4a4-d579-d679bb733640
+
+	measure 'Partially Denied Claims' = CALCULATE ( [Total Claims], claims[claim_status] = "partially denied" )
+		formatString: #,0
+		displayFolder: 2 Denials
+		lineageTag: a4dbcf7a-16b6-b0b4-2303-fab7b5c429dd
+
+	measure 'Claim Denial Rate' = DIVIDE ( [Denied Claims], [Total Claims] )
+		formatString: 0.0%
+		displayFolder: 2 Denials
+		lineageTag: 0c2c2cc9-ec03-c0d7-638d-a84515d4199f
+
+	/// Dollars denied by payers.
+	measure 'Denied Amount' = SUM ( claims[denied_amount] )
+		formatString: \$#,0
+		displayFolder: 2 Denials
+		lineageTag: 1cd39e2b-00b7-7d47-e1a4-e911ca758c20
+
+	measure 'Preventable Denials' = CALCULATE ( [Denied Claims], claims[preventable] = "True" )
+		formatString: #,0
+		displayFolder: 2 Denials
+		lineageTag: 4f1c6f07-509f-685c-ba59-a66dd4ff69ca
+
+	measure 'Preventable Denial Rate' = DIVIDE ( [Preventable Denials], [Denied Claims] )
+		formatString: 0.0%
+		displayFolder: 2 Denials
+		lineageTag: 5bd552cf-7948-76a7-f92a-3886931eb619
+
+	/// Dollars recovered through rework (appeal, correction, other payer).
+	measure 'Recovered Amount' = SUM ( claims[recovered_amount] )
+		formatString: \$#,0
+		displayFolder: 2 Denials
+		lineageTag: 3bc60cf0-d81e-29c7-da21-357e15931f7f
+
+	measure 'Recovery Rate' = DIVIDE ( [Recovered Amount], [Denied Amount] )
+		formatString: 0.0%
+		displayFolder: 2 Denials
+		lineageTag: 9f9a8c61-25a3-32b4-8540-9a982a75f86e
+
+	/// Service lines denied (line level, not claim level).
+	measure 'Denied Lines' = CALCULATE ( [Total Service Lines], claim_lines[line_denied] = "True" )
+		formatString: #,0
+		displayFolder: 2 Denials
+		lineageTag: c83a3648-5006-a0a2-4b70-b52cfdd7fad3
+
+	measure 'Line Denial Rate' = DIVIDE ( [Denied Lines], [Total Service Lines] )
+		formatString: 0.0%
+		displayFolder: 2 Denials
+		lineageTag: 5d146fe2-7266-4862-6b91-4d9ec9e6b762
+
+	measure 'Modifier Required Lines' = CALCULATE ( [Total Service Lines], services[needs_modifier] = TRUE () )
+		formatString: #,0
+		displayFolder: 2 Denials
+		lineageTag: 882bc086-5b96-75d9-a2d1-ee19516ebb33
+
+	measure 'Missing Modifier Lines' = CALCULATE ( [Total Service Lines], services[needs_modifier] = TRUE (), claim_lines[modifier_missing] = TRUE () )
+		formatString: #,0
+		displayFolder: 2 Denials
+		lineageTag: e673713f-6de3-d37a-20a5-c87c6c8d175e
+
+	measure 'Missing Modifier Rate' = DIVIDE ( [Missing Modifier Lines], [Modifier Required Lines] )
+		formatString: 0.0%
+		displayFolder: 2 Denials
+		lineageTag: 97e3764c-5932-9127-c435-25905d455800
+
+	/// Gross charges billed.
+	measure 'Billed Amount' = SUM ( claims[billed_amount] )
+		formatString: \$#,0
+		displayFolder: 3 Revenue
+		lineageTag: e37c3b3b-0f15-807b-bc7b-7445a3cc6643
+
+	/// Amount the payer allowed after adjudication (0 for denied or pending claims).
+	measure 'Allowed Amount' = SUM ( claims[allowed_amount] )
+		formatString: \$#,0
+		displayFolder: 3 Revenue
+		lineageTag: 2f1afd7e-2bc5-5d55-efb2-44f6b60602c6
+
+	/// Amount paid by payers.
+	measure 'Paid Amount' = SUM ( claims[paid_amount] )
+		formatString: \$#,0
+		displayFolder: 3 Revenue
+		lineageTag: acda8b72-362a-7a2d-c201-95e3265935ef
+
+	measure 'Patient Responsibility' = SUM ( claims[patient_responsibility] )
+		formatString: \$#,0
+		displayFolder: 3 Revenue
+		lineageTag: 2f468a90-1de5-3daf-673e-123d147ffb16
+
+	measure 'Contractual Adjustment' = SUM ( claims[contractual_adjustment] )
+		formatString: \$#,0
+		displayFolder: 3 Revenue
+		lineageTag: e455eaf5-0f3c-eb05-9745-9587004c3d21
+
+	/// Billed dollars on claims the payer has not finished adjudicating (pending / not submitted).
+	measure 'Not Yet Adjudicated' = [Billed Amount] - [Contractual Adjustment] - [Denied Amount] - [Allowed Amount]
+		formatString: \$#,0
+		displayFolder: 3 Revenue
+		lineageTag: 02011cae-759f-e0f6-ec21-e84c8857e088
+
+	/// Paid as a share of billed.
+	measure 'Payer Yield' = DIVIDE ( [Paid Amount], [Billed Amount] )
+		formatString: 0.0%
+		displayFolder: 3 Revenue
+		lineageTag: 5eabfc47-b82d-2853-db5a-7ef39cd356fa
+
+	measure 'Allowed to Billed' = DIVIDE ( [Allowed Amount], [Billed Amount] )
+		formatString: 0.0%
+		displayFolder: 3 Revenue
+		lineageTag: 8b80b375-523f-fae3-c62c-ff6279f61674
+
+	measure 'Avg Charge per Line' = AVERAGE ( claim_lines[charge_amount] )
+		formatString: \$#,0
+		displayFolder: 3 Revenue
+		lineageTag: 98d9734d-05a7-bb38-6510-8c8a4ae0a9ca
+
+	measure 'Avg Allowed per Line' = AVERAGE ( claim_lines[allowed_amount] )
+		formatString: \$#,0
+		displayFolder: 3 Revenue
+		lineageTag: 83e27df7-921a-7ef3-4248-5d1f86f59088
+
+	/// Waterfall steps from billed to paid.
+	measure 'Bridge Value' =
+			SWITCH ( SELECTEDVALUE ( 'Revenue Bridge'[Step] ),
+			    "Billed", [Billed Amount],
+			    "Contractual adj.", - [Contractual Adjustment],
+			    "Denied", - [Denied Amount],
+			    "Pending / unsubmitted", - [Not Yet Adjudicated],
+			    "Patient resp.", - [Patient Responsibility]
+			)
+		formatString: \$#,0
+		displayFolder: 3 Revenue
+		lineageTag: 82303b58-bf32-ff3b-2c57-187a35c9df76
+
+	/// Average days from submission to remittance, paid claims only.
+	measure 'Avg Days to Payment' = CALCULATE ( AVERAGE ( claims[days_to_remit] ), claims[claim_status] = "paid" )
+		formatString: #,0.0
+		displayFolder: 4 Workflow
+		lineageTag: 3d5fb9d9-601a-37f0-0dcc-16d95a222c1b
+
+	/// Average days from service to claim creation.
+	measure 'Avg Charge Lag' = AVERAGE ( claims[charge_lag_days] )
+		formatString: #,0.0
+		displayFolder: 4 Workflow
+		lineageTag: e593307e-41c9-9f44-aae0-2dc473a7c415
+
+	measure 'Claims Beyond Timely Filing' = CALCULATE ( [Total Claims], claims[Beyond Timely Filing] = TRUE () )
+		formatString: #,0
+		displayFolder: 4 Workflow
+		lineageTag: 474084ad-5f5a-c56f-d7ef-8d5cd02fc495
+
+	/// Awaiting payer, in rework, denied not yet worked, or not submitted.
+	measure 'Unresolved Claims' = CALCULATE ( [Total Claims], claims[Is Unresolved] = TRUE () )
+		formatString: #,0
+		displayFolder: 4 Workflow
+		lineageTag: 89688781-e1f2-4954-a6a2-71d8509ff4b5
+
+	measure 'Unresolved Billed' = CALCULATE ( [Billed Amount], claims[Is Unresolved] = TRUE () )
+		formatString: \$#,0
+		displayFolder: 4 Workflow
+		lineageTag: 394e2a7f-7612-d236-a885-8ecd2dc655fa
+
+	measure 'Reworked Claims' = CALCULATE ( [Total Claims], claims[rework_action] <> "No Rework" )
+		formatString: #,0
+		displayFolder: 4 Workflow
+		lineageTag: 90776081-6967-23fc-ec96-dd189e696652
+
+	/// Highlights the worst month in red.
+	measure 'Color Unsubmitted' =
+			VAR v = [Unsubmitted Claims]
+			VAR mx = CALCULATE ( MAXX ( VALUES ( Dates[Month Number] ), [Unsubmitted Claims] ), ALLSELECTED ( Dates ) )
+			RETURN IF ( v = mx && v > 0, "#DC3C3D", "#257DE0" )
+		displayFolder: 9 Formatting
+		lineageTag: 9ffeb22d-8128-2aea-3a18-462c8f92fb2f
+
+	/// Highlights the payer with the highest denial rate.
+	measure 'Color Denial Rate' =
+			VAR v = [Claim Denial Rate]
+			VAR mx = CALCULATE ( MAXX ( VALUES ( payers[payer_code] ), [Claim Denial Rate] ), ALLSELECTED ( payers ) )
+			RETURN IF ( v = mx, "#DC3C3D", "#257DE0" )
+		displayFolder: 9 Formatting
+		lineageTag: e9162f84-4cec-6f5f-36d1-51b97befe35b
+
+	column Column1
+		isHidden
+		lineageTag: 70cee845-edf0-68f2-fbc0-51edf32553b6
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Column1]
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW ( "Column1", 0 )
+

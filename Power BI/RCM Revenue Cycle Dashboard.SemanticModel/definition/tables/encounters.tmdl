@@ -1,0 +1,147 @@
+table encounters
+	lineageTag: 11d091fe-28b9-a605-6073-5f660bbed080
+
+	column encounter_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 523d1f49-3d78-05e4-4a12-010d75d86a05
+		summarizeBy: none
+		sourceColumn: encounter_id
+
+		annotation SummarizationSetBy = User
+
+	column patient_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5a9f2da3-2ebd-4389-3e03-ffea74bb6a68
+		summarizeBy: none
+		sourceColumn: patient_id
+
+		annotation SummarizationSetBy = User
+
+	column provider_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0409e6c1-81b5-3f4a-a355-2eec49b9cb89
+		summarizeBy: none
+		sourceColumn: provider_id
+
+		annotation SummarizationSetBy = User
+
+	column facility_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b8bd4a41-78f3-ef67-b9b6-45224a6299a7
+		summarizeBy: none
+		sourceColumn: facility_id
+
+		annotation SummarizationSetBy = User
+
+	column payer_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0b51bdb4-f4f3-bb1e-d7ef-c2c958b336c2
+		summarizeBy: none
+		sourceColumn: payer_id
+
+		annotation SummarizationSetBy = User
+
+	column encounter_type
+		dataType: string
+		lineageTag: 21d5b66e-7f94-2d29-1db1-50d01f2c0ef7
+		summarizeBy: none
+		sourceColumn: encounter_type
+
+		annotation SummarizationSetBy = User
+
+	column visit_rhythm
+		dataType: string
+		lineageTag: 4a20451e-0c82-73a7-4ed2-ac02b81831fd
+		summarizeBy: none
+		sourceColumn: visit_rhythm
+
+		annotation SummarizationSetBy = User
+
+	column service_at
+		dataType: dateTime
+		formatString: dd-mmm-yyyy hh:nn
+		lineageTag: 53c8c720-6151-52a3-dade-d7d7b3e3e8c2
+		summarizeBy: none
+		sourceColumn: service_at
+
+		annotation SummarizationSetBy = User
+
+	column service_date
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: caaa19ce-5f02-ae77-ade3-10d28dfcccca
+		summarizeBy: none
+		sourceColumn: service_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column expected_dx_category
+		dataType: string
+		lineageTag: 59b5f8fa-ed38-8fdd-c769-6d86ff25db4f
+		summarizeBy: none
+		sourceColumn: expected_dx_category
+
+		annotation SummarizationSetBy = User
+
+	column dx_coded_wrong
+		dataType: boolean
+		lineageTag: b33c5e71-40c6-65c8-9d28-43a216e22b37
+		summarizeBy: none
+		sourceColumn: dx_coded_wrong
+
+		annotation SummarizationSetBy = User
+
+	column dx_category
+		dataType: string
+		lineageTag: 5aad2666-423f-8b3d-9934-c29af67fc88a
+		summarizeBy: none
+		sourceColumn: dx_category
+
+		annotation SummarizationSetBy = User
+
+	column primary_dx_code
+		dataType: string
+		lineageTag: 79eb413e-fee7-e3ba-40b4-9477f61084f8
+		summarizeBy: none
+		sourceColumn: primary_dx_code
+
+		annotation SummarizationSetBy = User
+
+	column needs_prior_auth
+		dataType: boolean
+		lineageTag: c2c0697d-5c53-e091-f21c-eec1c451cdd4
+		summarizeBy: none
+		sourceColumn: needs_prior_auth
+
+		annotation SummarizationSetBy = User
+
+	column prior_auth_obtained
+		dataType: string
+		lineageTag: 70a2f9fa-3b1a-7111-5091-6e004ff2ae72
+		summarizeBy: none
+		sourceColumn: prior_auth_obtained
+
+		annotation SummarizationSetBy = User
+
+	partition encounters = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "encounters_cleaned.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"encounter_id", Int64.Type}, {"patient_id", Int64.Type}, {"provider_id", Int64.Type}, {"facility_id", Int64.Type}, {"payer_id", Int64.Type}, {"encounter_type", type text}, {"visit_rhythm", type text}, {"service_at", type datetime}, {"service_date", type date}, {"expected_dx_category", type text}, {"dx_coded_wrong", type logical}, {"dx_category", type text}, {"primary_dx_code", type text}, {"needs_prior_auth", type logical}, {"prior_auth_obtained", type text}}, "en-US")
+				in
+				    Typed
+

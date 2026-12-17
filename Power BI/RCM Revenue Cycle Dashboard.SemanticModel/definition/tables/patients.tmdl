@@ -1,0 +1,136 @@
+table patients
+	lineageTag: 3495d5d8-4b3b-edeb-4377-cfc005bfbe52
+
+	column patient_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 218ab48b-163a-7aed-6651-8281ca9239be
+		summarizeBy: none
+		sourceColumn: patient_id
+
+		annotation SummarizationSetBy = User
+
+	column mrn
+		dataType: string
+		lineageTag: 000d2569-2c67-570c-fcc4-82596b6b714c
+		summarizeBy: none
+		sourceColumn: mrn
+
+		annotation SummarizationSetBy = User
+
+	column sex
+		dataType: string
+		lineageTag: 9dc78a95-4f7b-8f6e-ef88-80dd8d9acb5e
+		summarizeBy: none
+		sourceColumn: sex
+
+		annotation SummarizationSetBy = User
+
+	column age_band
+		dataType: string
+		lineageTag: 756dba9f-b542-e9e4-4293-95311d84b5a1
+		summarizeBy: none
+		sourceColumn: age_band
+
+		annotation SummarizationSetBy = User
+
+	column age
+		dataType: int64
+		formatString: #,0
+		lineageTag: 0becc792-7378-7640-e222-f62faa3a65db
+		summarizeBy: none
+		sourceColumn: age
+
+		annotation SummarizationSetBy = User
+
+	column state
+		dataType: string
+		lineageTag: 9ecb593f-897f-db4e-149b-d0797b5c9954
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = User
+
+	column payer_type
+		dataType: string
+		lineageTag: b30454f7-297c-ecfe-c50a-68a7e30e607f
+		summarizeBy: none
+		sourceColumn: payer_type
+
+		annotation SummarizationSetBy = User
+
+	column payer_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c42c7887-0638-e583-2c4c-ae2091ba8003
+		summarizeBy: none
+		sourceColumn: payer_id
+
+		annotation SummarizationSetBy = User
+
+	column member_id
+		dataType: string
+		lineageTag: 9e8455f9-d1ad-c47b-7f76-4aafd142faed
+		summarizeBy: none
+		sourceColumn: member_id
+
+		annotation SummarizationSetBy = User
+
+	column annual_deductible
+		dataType: decimal
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 6b9d25a5-8594-66de-05d3-5df95a270757
+		summarizeBy: none
+		sourceColumn: annual_deductible
+
+		annotation SummarizationSetBy = User
+
+	column outside_allowed_monthly
+		dataType: decimal
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 877abbc0-f8e7-d660-d740-dd3ca1518710
+		summarizeBy: none
+		sourceColumn: outside_allowed_monthly
+
+		annotation SummarizationSetBy = User
+
+	column coverage_ends_in_2025
+		dataType: boolean
+		lineageTag: 0ea08e5f-92d6-484c-0009-ac615085afcf
+		summarizeBy: none
+		sourceColumn: coverage_ends_in_2025
+
+		annotation SummarizationSetBy = User
+
+	column coverage_end_date
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: 953b3962-7a13-2d9f-39c6-40ffe88e7059
+		summarizeBy: none
+		sourceColumn: coverage_end_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column has_other_coverage
+		dataType: boolean
+		lineageTag: 6af175c8-e455-77d6-9563-08a121da9968
+		summarizeBy: none
+		sourceColumn: has_other_coverage
+
+		annotation SummarizationSetBy = User
+
+	partition patients = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "patients_cleaned.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Nulls0 = Table.ReplaceValue(Headers, "Not Ended", null, Replacer.ReplaceValue, {"coverage_end_date"}),
+				    Typed = Table.TransformColumnTypes(Nulls0, {{"patient_id", Int64.Type}, {"mrn", type text}, {"sex", type text}, {"age_band", type text}, {"age", Int64.Type}, {"state", type text}, {"payer_type", type text}, {"payer_id", Int64.Type}, {"member_id", type text}, {"annual_deductible", Currency.Type}, {"outside_allowed_monthly", Currency.Type}, {"coverage_ends_in_2025", type logical}, {"coverage_end_date", type date}, {"has_other_coverage", type logical}}, "en-US")
+				in
+				    Typed
+
