@@ -151,4 +151,4 @@ CALCULATE ( [Total Claims], claims[Beyond Timely Filing] = TRUE () )
 **Manoj Prabakar C N** – Chennai, India
 Former AR Caller (US healthcare revenue cycle), now building data analytics projects in Python, SQL and Power BI.
 
-Email: manojprabakarcn@gmail.com ·
+Email: manojprabakarcn@gmail.com
