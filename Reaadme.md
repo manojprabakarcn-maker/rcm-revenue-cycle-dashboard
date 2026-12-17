@@ -110,7 +110,7 @@ Interactive features: sidebar page navigation, Month / Facility / Payer slicers 
 
 
 
-\*\*Source:\*\* Misata – Healthcare Claims and Denials (\*add the dataset link here\*).
+\*\*Source:\*\* Misata – Healthcare Claims and Denials (https://www.misata.studio/datasets/premium/claims-denials).
 
 8 related tables covering claims, service lines, encounters, patients, payers, providers, facilities and services for calendar year 2025.
 
