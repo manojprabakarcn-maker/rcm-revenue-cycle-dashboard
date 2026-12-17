@@ -1,0 +1,33 @@
+table 'Revenue Bridge'
+	lineageTag: de8504b7-3ea2-28d0-ea9b-bce69752092e
+
+	column Step
+		lineageTag: 32a42b3b-9909-5942-ac26-2253e13094cf
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Step]
+		sortByColumn: Order
+
+	column Order
+		isHidden
+		formatString: 0
+		lineageTag: da249193-ebb5-df28-022e-1aef7b67636a
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Order]
+
+	partition 'Revenue Bridge' = calculated
+		mode: import
+		source =
+				DATATABLE (
+				    "Step", STRING,
+				    "Order", INTEGER,
+				    {
+				        { "Billed", 1 },
+				        { "Contractual adj.", 2 },
+				        { "Denied", 3 },
+				        { "Pending / unsubmitted", 4 },
+				        { "Patient resp.", 5 }
+				    }
+				)
+
