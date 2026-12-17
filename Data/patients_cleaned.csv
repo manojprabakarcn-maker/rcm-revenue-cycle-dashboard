@@ -1,0 +1,201 @@
+patient_id,mrn,sex,age_band,age,state,payer_type,payer_id,member_id,annual_deductible,outside_allowed_monthly,coverage_ends_in_2025,coverage_end_date,has_other_coverage
+22,MRN-0014572,F,65+,75,NC,Medicare Advantage,3,M000014572,0,132.69,True,2025-01-31,False
+119,MRN-0013965,M,18-44,37,NC,commercial HMO,6,M000013965,1000,214.67,True,2025-02-28,False
+202,MRN-0008560,M,18-44,32,OH,commercial PPO,2,M000008560,1000,174.08,True,2025-03-31,False
+234,MRN-0016822,F,45-64,63,OH,commercial PPO,8,M000016822,1500,81.94,True,2025-03-31,False
+286,MRN-0004854,M,18-44,25,OH,Medicaid managed care,9,M000004854,0,19.47,True,2025-03-31,False
+305,MRN-0002057,F,45-64,52,OH,commercial PPO,8,M000002057,3000,83.58,True,2025-04-30,False
+317,MRN-0012747,F,0-17,13,OH,commercial PPO,10,M000012747,500,394.27,True,2025-04-30,False
+496,MRN-0009856,M,45-64,52,PA,Medicaid managed care,1,M000009856,0,341.39,True,2025-05-31,False
+527,MRN-0005909,F,45-64,50,AZ,Medicaid managed care,9,M000005909,0,167.98,True,2025-06-30,False
+603,MRN-0001728,M,18-44,31,PA,commercial PPO,2,M000001728,1500,918.81,True,2025-06-30,False
+683,MRN-0011919,M,65+,90,TX,Medicaid managed care,1,M000011919,0,51.36,True,2025-07-31,False
+932,MRN-0013377,F,45-64,53,NC,commercial HMO,4,M000013377,0,25.35,True,2025-09-30,False
+999,MRN-0000446,M,0-17,9,WI,commercial PPO,10,M000000446,3000,75.19,True,2025-10-31,False
+1044,MRN-0005666,M,0-17,1,OH,Medicaid managed care,9,M000005666,0,18.43,True,2025-10-31,False
+1051,MRN-0011845,F,45-64,46,OH,commercial HMO,6,M000011845,1000,393.25,True,2025-10-31,False
+1107,MRN-0017412,F,0-17,16,NC,Medicaid managed care,1,M000017412,0,21.16,True,2025-11-30,False
+1199,MRN-0000013,F,65+,81,OH,traditional Medicare,5,M000000013,257,540.58,False,Not Ended,False
+1262,MRN-0000080,M,18-44,23,PA,Medicaid managed care,9,M000000080,0,207.02,False,Not Ended,False
+1372,MRN-0000195,M,18-44,43,OH,commercial HMO,4,M000000195,1000,388.04,False,Not Ended,True
+1693,MRN-0000527,M,65+,87,OH,traditional Medicare,5,M000000527,257,292.62,False,Not Ended,False
+1880,MRN-0000727,F,0-17,2,OH,Medicaid managed care,9,M000000727,0,103.83,False,Not Ended,False
+2049,MRN-0000905,F,18-44,28,NC,commercial HMO,6,M000000905,0,357.46,False,Not Ended,False
+2249,MRN-0001111,F,65+,66,AZ,traditional Medicare,5,M000001111,257,1118.66,False,Not Ended,False
+2595,MRN-0001485,M,45-64,48,NC,commercial PPO,2,M000001485,3000,91.4,False,Not Ended,False
+2647,MRN-0001539,F,0-17,3,PA,Medicaid managed care,9,M000001539,0,93.65,False,Not Ended,False
+2723,MRN-0001618,M,45-64,47,TX,commercial PPO,8,M000001618,500,1192.54,False,Not Ended,False
+3020,MRN-0001932,F,65+,73,NC,Medicare Advantage,3,M000001932,0,214.08,False,Not Ended,False
+3046,MRN-0001960,M,0-17,12,NC,Medicaid managed care,1,M000001960,0,49.75,False,Not Ended,False
+3163,MRN-0002083,M,65+,71,NC,traditional Medicare,5,M000002083,257,128.15,False,Not Ended,False
+3252,MRN-0002174,M,45-64,54,NC,commercial HMO,4,M000002174,250,142.01,False,Not Ended,False
+3372,MRN-0002296,F,65+,81,NC,Medicare Advantage,3,M000002296,0,154.91,False,Not Ended,False
+3496,MRN-0002426,M,18-44,27,NC,Medicaid managed care,1,M000002426,0,45.51,False,Not Ended,False
+3979,MRN-0002938,M,65+,70,OH,Medicare Advantage,7,M000002938,150,92.9,False,Not Ended,False
+4109,MRN-0003076,F,18-44,30,PA,commercial PPO,10,M000003076,1500,164.06,False,Not Ended,False
+4193,MRN-0003165,F,45-64,56,OH,commercial PPO,2,M000003165,1000,816.82,False,Not Ended,True
+4208,MRN-0003181,F,45-64,54,NC,commercial PPO,8,M000003181,1000,72.71,False,Not Ended,False
+4331,MRN-0003310,F,0-17,1,OH,Medicaid managed care,1,M000003310,0,217.43,False,Not Ended,False
+4351,MRN-0003331,F,45-64,52,OH,commercial PPO,8,M000003331,1500,43.33,False,Not Ended,False
+4461,MRN-0003446,M,18-44,43,PA,commercial HMO,4,M000003446,0,161.99,False,Not Ended,False
+4510,MRN-0003497,M,45-64,53,PA,commercial PPO,10,M000003497,500,67.54,False,Not Ended,True
+4696,MRN-0003688,M,18-44,21,PA,commercial PPO,10,M000003688,1500,344.38,False,Not Ended,False
+4942,MRN-0003943,F,45-64,47,NC,commercial HMO,6,M000003943,1000,254.28,False,Not Ended,False
+5193,MRN-0004207,M,45-64,62,NC,Medicaid managed care,9,M000004207,0,26.96,False,Not Ended,True
+5240,MRN-0004256,M,65+,91,AZ,Medicare Advantage,3,M000004256,150,1232.73,False,Not Ended,False
+5244,MRN-0004260,F,18-44,30,PA,commercial PPO,2,M000004260,1000,90.87,False,Not Ended,False
+5261,MRN-0004277,M,18-44,42,OH,commercial HMO,6,M000004277,1000,947.54,False,Not Ended,False
+5304,MRN-0004321,F,45-64,57,OH,commercial HMO,6,M000004321,500,309.13,False,Not Ended,False
+5372,MRN-0004393,F,18-44,43,TX,commercial HMO,6,M000004393,0,192.8,False,Not Ended,False
+5506,MRN-0004536,M,45-64,47,PA,commercial PPO,8,M000004536,2000,172.78,False,Not Ended,False
+5561,MRN-0004594,F,45-64,57,OH,Medicaid managed care,9,M000004594,0,38.3,False,Not Ended,False
+5581,MRN-0004614,F,0-17,8,OH,Medicaid managed care,1,M000004614,0,45.13,False,Not Ended,False
+5944,MRN-0004995,F,18-44,24,TX,Medicaid managed care,1,M000004995,0,68.86,False,Not Ended,True
+6118,MRN-0005174,F,65+,88,PA,traditional Medicare,5,M000005174,257,626.7,False,Not Ended,False
+6263,MRN-0005326,M,45-64,53,OH,commercial PPO,8,M000005326,2000,78.36,False,Not Ended,False
+6299,MRN-0005362,F,18-44,34,PA,Medicaid managed care,9,M000005362,0,247.35,False,Not Ended,False
+6308,MRN-0005371,M,18-44,20,OH,commercial HMO,6,M000005371,500,52.23,False,Not Ended,False
+6470,MRN-0005543,M,0-17,14,PA,commercial PPO,10,M000005543,3000,35.5,False,Not Ended,False
+6587,MRN-0005667,F,45-64,49,PA,commercial HMO,4,M000005667,1000,89.74,False,Not Ended,False
+6828,MRN-0005915,F,45-64,53,NC,commercial PPO,10,M000005915,1000,264.05,False,Not Ended,False
+6867,MRN-0005954,F,0-17,9,TX,Medicaid managed care,1,M000005954,0,167.38,False,Not Ended,False
+6881,MRN-0005969,F,0-17,10,OH,commercial PPO,8,M000005969,500,323.33,False,Not Ended,False
+6905,MRN-0005994,M,65+,86,AZ,Medicaid managed care,9,M000005994,0,187.74,False,Not Ended,False
+7268,MRN-0006374,M,45-64,45,NC,commercial HMO,6,M000006374,500,281.0,False,Not Ended,False
+7340,MRN-0006449,M,18-44,29,OH,commercial PPO,8,M000006449,1000,89.37,False,Not Ended,False
+7463,MRN-0006576,F,18-44,24,AZ,commercial PPO,10,M000006576,1500,104.33,False,Not Ended,False
+7602,MRN-0006722,F,18-44,33,PA,commercial PPO,10,M000006722,1000,208.65,False,Not Ended,False
+8117,MRN-0007265,F,0-17,13,OH,commercial PPO,10,M000007265,1500,267.54,False,Not Ended,False
+8316,MRN-0007475,M,65+,71,OH,traditional Medicare,5,M000007475,257,86.19,False,Not Ended,False
+8378,MRN-0007537,M,45-64,63,PA,commercial HMO,6,M000007537,0,43.03,False,Not Ended,False
+8405,MRN-0007566,M,45-64,62,PA,commercial HMO,6,M000007566,500,180.68,False,Not Ended,False
+8450,MRN-0007614,F,18-44,36,PA,Medicaid managed care,9,M000007614,0,17.86,False,Not Ended,False
+8564,MRN-0007735,F,45-64,64,PA,Medicaid managed care,9,M000007735,0,26.03,False,Not Ended,False
+8579,MRN-0007750,M,45-64,53,OH,commercial PPO,2,M000007750,1000,374.37,False,Not Ended,False
+8860,MRN-0008040,M,18-44,33,PA,commercial PPO,10,M000008040,500,41.91,False,Not Ended,False
+9287,MRN-0008485,M,18-44,31,AZ,Medicaid managed care,9,M000008485,0,361.16,False,Not Ended,False
+9494,MRN-0008702,M,0-17,6,TX,commercial PPO,2,M000008702,1000,159.41,False,Not Ended,False
+9838,MRN-0009062,F,45-64,55,AZ,Medicaid managed care,1,M000009062,0,22.1,False,Not Ended,False
+9874,MRN-0009100,F,65+,82,OH,traditional Medicare,5,M000009100,257,282.71,False,Not Ended,False
+9909,MRN-0009138,M,45-64,51,NC,commercial HMO,4,M000009138,1000,50.45,False,Not Ended,False
+9946,MRN-0009177,F,45-64,48,PA,commercial PPO,8,M000009177,2000,584.57,False,Not Ended,False
+9989,MRN-0009222,M,18-44,34,OH,commercial PPO,8,M000009222,3000,263.22,False,Not Ended,False
+9991,MRN-0009224,F,18-44,39,PA,commercial PPO,2,M000009224,500,71.5,False,Not Ended,False
+10018,MRN-0009253,M,65+,82,PA,traditional Medicare,5,M000009253,257,250.23,False,Not Ended,False
+10086,MRN-0009323,F,65+,78,PA,Medicare Advantage,3,M000009323,250,119.58,False,Not Ended,False
+10176,MRN-0009418,M,0-17,5,OH,Medicaid managed care,1,M000009418,0,194.43,False,Not Ended,False
+10329,MRN-0009584,M,45-64,50,PA,commercial PPO,2,M000009584,1000,179.02,False,Not Ended,False
+10431,MRN-0009692,M,18-44,41,PA,commercial PPO,2,M000009692,1500,273.67,False,Not Ended,False
+10509,MRN-0009776,F,18-44,37,TX,commercial PPO,10,M000009776,1500,67.98,False,Not Ended,False
+10583,MRN-0009852,F,18-44,33,WI,commercial HMO,4,M000009852,1000,86.55,False,Not Ended,False
+10814,MRN-0010096,M,65+,71,WI,Medicare Advantage,3,M000010096,0,294.14,False,Not Ended,False
+10883,MRN-0010167,M,65+,68,TX,Medicare Advantage,7,M000010167,0,188.43,False,Not Ended,False
+10898,MRN-0010182,M,65+,92,OH,Medicare Advantage,7,M000010182,0,145.32,False,Not Ended,False
+10984,MRN-0010273,M,18-44,26,OH,commercial HMO,4,M000010273,1000,474.26,False,Not Ended,False
+11274,MRN-0010579,M,65+,71,TX,traditional Medicare,5,M000010579,257,201.06,False,Not Ended,True
+11334,MRN-0010642,F,0-17,9,PA,Medicaid managed care,1,M000010642,0,262.37,False,Not Ended,False
+11367,MRN-0010675,F,65+,70,PA,Medicare Advantage,7,M000010675,0,678.04,False,Not Ended,False
+11372,MRN-0010680,M,45-64,62,WI,Medicaid managed care,1,M000010680,0,16.82,False,Not Ended,False
+11425,MRN-0010734,F,65+,89,OH,Medicare Advantage,7,M000010734,0,282.74,False,Not Ended,False
+11488,MRN-0010799,M,0-17,3,NC,commercial PPO,8,M000010799,1000,41.59,False,Not Ended,False
+11496,MRN-0010807,M,0-17,9,AZ,commercial PPO,2,M000010807,1500,229.3,False,Not Ended,False
+11525,MRN-0010837,F,18-44,43,NC,commercial PPO,2,M000010837,2000,65.71,False,Not Ended,False
+11552,MRN-0010865,M,0-17,10,AZ,Medicaid managed care,1,M000010865,0,72.78,False,Not Ended,False
+11642,MRN-0010960,F,18-44,33,OH,commercial HMO,4,M000010960,1000,68.61,False,Not Ended,False
+11677,MRN-0010996,F,65+,72,NC,Medicare Advantage,7,M000010996,0,299.82,False,Not Ended,False
+11685,MRN-0011004,M,0-17,2,PA,commercial PPO,8,M000011004,2000,58.69,False,Not Ended,False
+11813,MRN-0011137,F,18-44,36,WI,Medicaid managed care,9,M000011137,0,220.15,False,Not Ended,False
+11944,MRN-0011276,M,65+,85,OH,traditional Medicare,5,M000011276,257,84.42,False,Not Ended,False
+11982,MRN-0011316,F,45-64,59,AZ,commercial HMO,4,M000011316,250,105.61,False,Not Ended,False
+12440,MRN-0011803,F,18-44,19,NC,commercial PPO,8,M000011803,1000,158.32,False,Not Ended,False
+12577,MRN-0011953,F,0-17,1,OH,commercial PPO,2,M000011953,2000,100.09,False,Not Ended,False
+13021,MRN-0012430,F,0-17,7,PA,Medicaid managed care,1,M000012430,0,119.46,False,Not Ended,False
+13167,MRN-0012586,M,18-44,29,PA,Medicaid managed care,9,M000012586,0,133.99,False,Not Ended,False
+13183,MRN-0012603,M,45-64,50,NC,commercial PPO,2,M000012603,500,75.79,False,Not Ended,True
+13247,MRN-0012670,F,0-17,10,OH,Medicaid managed care,9,M000012670,0,68.49,False,Not Ended,False
+13367,MRN-0012799,M,65+,77,OH,Medicare Advantage,7,M000012799,150,687.76,False,Not Ended,False
+13375,MRN-0012807,F,45-64,57,WI,commercial PPO,2,M000012807,500,1173.59,False,Not Ended,False
+13406,MRN-0012838,F,0-17,0,OH,Medicaid managed care,1,M000012838,0,117.63,False,Not Ended,False
+13450,MRN-0012883,M,0-17,7,NC,Medicaid managed care,1,M000012883,0,45.52,False,Not Ended,False
+13530,MRN-0012967,M,65+,82,NC,traditional Medicare,5,M000012967,257,350.5,False,Not Ended,False
+14049,MRN-0013522,F,18-44,41,OH,commercial HMO,6,M000013522,1000,94.24,False,Not Ended,False
+14082,MRN-0013556,M,65+,74,WI,traditional Medicare,5,M000013556,257,793.58,False,Not Ended,False
+14238,MRN-0013720,F,45-64,46,OH,commercial HMO,6,M000013720,500,26.7,False,Not Ended,False
+14457,MRN-0013953,F,18-44,23,OH,commercial PPO,8,M000013953,3000,74.0,False,Not Ended,False
+14511,MRN-0014010,F,18-44,40,OH,Medicaid managed care,9,M000014010,0,26.4,False,Not Ended,False
+14589,MRN-0014089,M,0-17,5,PA,commercial PPO,10,M000014089,1000,498.02,False,Not Ended,False
+14670,MRN-0014172,F,65+,75,WI,traditional Medicare,5,M000014172,257,455.94,False,Not Ended,False
+14994,MRN-0014517,M,65+,77,OH,Medicare Advantage,7,M000014517,150,171.52,False,Not Ended,False
+15079,MRN-0014605,M,45-64,64,PA,commercial PPO,8,M000014605,1000,736.53,False,Not Ended,False
+15375,MRN-0014912,F,0-17,4,OH,commercial PPO,2,M000014912,1000,425.1,False,Not Ended,False
+15431,MRN-0014971,F,45-64,47,PA,commercial PPO,10,M000014971,1000,104.11,False,Not Ended,False
+15440,MRN-0014981,F,0-17,4,OH,Medicaid managed care,1,M000014981,0,94.75,False,Not Ended,False
+15667,MRN-0015217,M,18-44,20,OH,Medicaid managed care,1,M000015217,0,164.33,False,Not Ended,False
+15742,MRN-0015295,F,18-44,44,NC,commercial HMO,4,M000015295,0,44.61,False,Not Ended,False
+15816,MRN-0015372,F,65+,71,OH,traditional Medicare,5,M000015372,257,159.48,False,Not Ended,False
+15899,MRN-0015458,M,65+,77,TX,Medicare Advantage,7,M000015458,250,205.14,False,Not Ended,False
+16029,MRN-0015593,F,45-64,57,NC,commercial PPO,8,M000015593,3000,243.02,False,Not Ended,False
+16433,MRN-0016017,F,65+,83,OH,Medicare Advantage,7,M000016017,150,391.61,False,Not Ended,False
+16809,MRN-0016410,F,18-44,26,OH,commercial HMO,4,M000016410,1000,77.35,False,Not Ended,False
+16928,MRN-0016533,F,0-17,17,PA,Medicaid managed care,1,M000016533,0,210.46,False,Not Ended,False
+16930,MRN-0016535,M,65+,75,TX,Medicare Advantage,3,M000016535,0,212.12,False,Not Ended,False
+16936,MRN-0016541,F,18-44,21,PA,Medicaid managed care,9,M000016541,0,22.95,False,Not Ended,False
+17050,MRN-0016663,M,65+,87,PA,Medicare Advantage,7,M000016663,150,81.46,False,Not Ended,False
+17060,MRN-0016674,F,65+,92,PA,traditional Medicare,5,M000016674,257,254.45,False,Not Ended,False
+17265,MRN-0016898,M,45-64,62,OH,commercial PPO,2,M000016898,2000,418.47,False,Not Ended,False
+17430,MRN-0017066,F,45-64,50,WI,Medicaid managed care,1,M000017066,0,129.05,False,Not Ended,False
+17436,MRN-0017072,F,65+,82,OH,Medicare Advantage,3,M000017072,0,239.83,False,Not Ended,False
+17588,MRN-0017229,M,0-17,17,OH,commercial PPO,2,M000017229,1000,225.86,False,Not Ended,False
+17599,MRN-0017240,M,0-17,3,PA,commercial HMO,4,M000017240,250,194.62,False,Not Ended,False
+17702,MRN-0017352,M,18-44,36,AZ,commercial HMO,6,M000017352,500,424.13,False,Not Ended,False
+17928,MRN-0017588,F,0-17,16,PA,Medicaid managed care,9,M000017588,0,34.61,False,Not Ended,False
+18259,MRN-0017941,F,65+,92,OH,Medicare Advantage,3,M000017941,0,64.2,False,Not Ended,False
+18443,MRN-0018136,M,0-17,2,OH,Medicaid managed care,9,M000018136,0,51.02,False,Not Ended,False
+18562,MRN-0018256,M,18-44,25,NC,commercial PPO,10,M000018256,500,761.43,False,Not Ended,False
+18626,MRN-0018322,M,65+,73,NC,traditional Medicare,5,M000018322,257,412.02,False,Not Ended,False
+18693,MRN-0018391,F,18-44,27,TX,Medicaid managed care,1,M000018391,0,22.74,False,Not Ended,False
+18743,MRN-0018446,F,45-64,64,OH,commercial HMO,6,M000018446,250,87.33,False,Not Ended,False
+18796,MRN-0018499,F,0-17,3,NC,Medicaid managed care,1,M000018499,0,521.54,False,Not Ended,False
+18891,MRN-0018600,F,65+,76,OH,traditional Medicare,5,M000018600,257,131.52,False,Not Ended,False
+18998,MRN-0018711,M,65+,71,PA,Medicare Advantage,7,M000018711,150,65.99,False,Not Ended,False
+19078,MRN-0018797,M,65+,80,NC,Medicare Advantage,7,M000018797,150,346.72,False,Not Ended,False
+19213,MRN-0018937,M,45-64,47,WI,commercial PPO,10,M000018937,500,132.7,False,Not Ended,False
+19232,MRN-0018959,M,45-64,60,TX,commercial PPO,8,M000018959,1500,479.21,False,Not Ended,False
+19316,MRN-0019046,F,0-17,3,OH,commercial HMO,6,M000019046,1000,618.37,False,Not Ended,False
+19698,MRN-0019460,F,18-44,36,AZ,Medicaid managed care,1,M000019460,0,51.63,False,Not Ended,False
+19731,MRN-0019494,M,45-64,58,TX,Medicaid managed care,1,M000019494,0,209.82,False,Not Ended,False
+20042,MRN-0019822,M,0-17,5,AZ,commercial HMO,6,M000019822,0,144.42,False,Not Ended,False
+20067,MRN-0019847,M,65+,91,AZ,Medicare Advantage,3,M000019847,250,125.56,False,Not Ended,False
+20224,MRN-0020013,F,45-64,55,AZ,commercial PPO,10,M000020013,500,150.53,False,Not Ended,False
+20385,MRN-0020185,F,45-64,54,OH,commercial PPO,10,M000020185,1500,33.32,False,Not Ended,False
+20462,MRN-0020267,F,45-64,59,NC,Medicaid managed care,9,M000020267,0,235.83,False,Not Ended,False
+20602,MRN-0020418,F,65+,88,WI,Medicare Advantage,7,M000020418,0,286.62,False,Not Ended,False
+20804,MRN-0020624,M,65+,75,WI,Medicare Advantage,3,M000020624,0,205.22,False,Not Ended,False
+20816,MRN-0020636,F,0-17,5,PA,Medicaid managed care,1,M000020636,0,36.1,False,Not Ended,False
+20861,MRN-0020687,F,18-44,35,AZ,commercial PPO,10,M000020687,1000,685.4,False,Not Ended,False
+21110,MRN-0020958,F,18-44,38,OH,commercial PPO,2,M000020958,500,136.71,False,Not Ended,True
+21307,MRN-0021165,F,45-64,50,NC,commercial PPO,2,M000021165,1500,152.19,False,Not Ended,False
+21628,MRN-0021507,M,18-44,41,PA,commercial PPO,8,M000021507,1000,220.8,False,Not Ended,True
+21644,MRN-0021523,F,45-64,60,OH,Medicaid managed care,9,M000021523,0,43.02,False,Not Ended,False
+21904,MRN-0021800,F,18-44,23,OH,commercial PPO,2,M000021800,1000,62.43,False,Not Ended,False
+21949,MRN-0021848,F,45-64,57,PA,commercial HMO,6,M000021848,500,168.98,False,Not Ended,False
+21982,MRN-0021883,F,0-17,2,OH,commercial PPO,10,M000021883,3000,233.04,False,Not Ended,True
+22023,MRN-0021927,F,45-64,45,WI,commercial HMO,4,M000021927,250,179.98,False,Not Ended,False
+22099,MRN-0022007,M,65+,75,PA,traditional Medicare,5,M000022007,257,638.67,False,Not Ended,False
+22101,MRN-0022009,M,45-64,45,TX,commercial PPO,8,M000022009,500,40.02,False,Not Ended,False
+22184,MRN-0022092,M,18-44,35,PA,commercial PPO,2,M000022092,1500,701.39,False,Not Ended,False
+22365,MRN-0022289,M,0-17,2,PA,commercial PPO,2,M000022289,3000,63.8,False,Not Ended,False
+22579,MRN-0022510,M,0-17,1,TX,Medicaid managed care,9,M000022510,0,340.76,False,Not Ended,False
+22682,MRN-0022614,M,65+,69,WI,Medicare Advantage,3,M000022614,250,139.49,False,Not Ended,False
+22751,MRN-0022686,F,0-17,15,OH,commercial HMO,4,M000022686,500,191.41,False,Not Ended,False
+22770,MRN-0022706,F,0-17,13,PA,Medicaid managed care,1,M000022706,0,148.96,False,Not Ended,False
+23022,MRN-0022971,M,18-44,27,NC,commercial HMO,6,M000022971,0,487.2,False,Not Ended,True
+23094,MRN-0023049,M,65+,84,AZ,traditional Medicare,5,M000023049,257,559.57,False,Not Ended,False
+23148,MRN-0023106,M,18-44,31,OH,commercial HMO,4,M000023106,500,89.61,False,Not Ended,False
+23155,MRN-0023113,F,18-44,38,NC,commercial HMO,6,M000023113,500,275.92,False,Not Ended,False
+23202,MRN-0023168,F,65+,71,OH,traditional Medicare,5,M000023168,257,100.34,False,Not Ended,False
+23380,MRN-0023354,F,18-44,23,OH,commercial PPO,10,M000023354,1500,461.73,False,Not Ended,False
+23573,MRN-0023558,F,65+,91,OH,traditional Medicare,5,M000023558,257,677.13,False,Not Ended,False
+23579,MRN-0023564,F,45-64,63,AZ,commercial PPO,8,M000023564,500,36.0,False,Not Ended,False
+23707,MRN-0023696,M,45-64,49,PA,commercial PPO,2,M000023696,1000,160.64,False,Not Ended,False
+23754,MRN-0023744,F,18-44,27,TX,Medicaid managed care,9,M000023744,0,73.2,False,Not Ended,False

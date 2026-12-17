@@ -1,0 +1,37 @@
+service_id,service_code,service_name,service_category,base_rate,timed_units,needs_modifier
+1,SVC-001,Screening colonoscopy,procedure,390,False,False
+2,SVC-002,"Office visit, established, low",office E/M,92,False,False
+3,SVC-003,"Screening mammogram, bilateral",imaging,135,False,False
+4,SVC-004,Comprehensive metabolic panel,laboratory,11,False,False
+5,SVC-005,"Preventive visit, adult",office E/M,165,False,False
+6,SVC-006,"Office visit, established, moderate",office E/M,131,False,False
+7,SVC-007,Urinalysis,laboratory,4,False,False
+8,SVC-008,"Office visit, new patient, moderate",office E/M,172,False,False
+9,SVC-009,"Telehealth visit, established, low",telehealth E/M,88,False,True
+10,SVC-010,Office visit with same-day procedure,office E/M,131,False,True
+11,SVC-011,"Office visit, established, high",office E/M,184,False,False
+12,SVC-012,Colonoscopy with biopsy,procedure,460,False,False
+13,SVC-013,Upper endoscopy with biopsy,procedure,330,False,False
+14,SVC-014,"Telehealth visit, established, moderate",telehealth E/M,124,False,True
+15,SVC-015,Complete blood count,laboratory,8,False,False
+16,SVC-016,"MRI, knee, without contrast",imaging,210,False,True
+17,SVC-017,Physical therapy evaluation,therapy,105,False,True
+18,SVC-018,"CT, abdomen and pelvis, with contrast",imaging,290,False,False
+19,SVC-019,"Emergency visit, high",emergency E/M,228,False,False
+20,SVC-020,"Emergency visit, critical",emergency E/M,390,False,False
+21,SVC-021,Hemoglobin A1c,laboratory,10,False,False
+22,SVC-022,Thyroid stimulating hormone,laboratory,17,False,False
+23,SVC-023,"MRI, lumbar spine, without contrast",imaging,215,False,False
+24,SVC-024,"Epidural steroid injection, lumbar",procedure,250,False,False
+25,SVC-025,"Knee arthroscopy, meniscectomy",procedure,690,False,True
+26,SVC-026,"X-ray, knee, three views",imaging,38,False,True
+27,SVC-027,Influenza vaccine with administration,injection or vaccine,42,False,False
+28,SVC-028,"Therapeutic injection, intramuscular",injection or vaccine,24,False,False
+29,SVC-029,Lipid panel,laboratory,13,False,False
+30,SVC-030,"Therapeutic exercise, 15 minutes",therapy,31,True,True
+31,SVC-031,Cataract removal with lens implant,procedure,560,False,True
+32,SVC-032,"X-ray, chest, two views",imaging,32,False,False
+33,SVC-033,"Manual therapy, 15 minutes",therapy,29,True,True
+34,SVC-034,"Joint injection, large joint",injection or vaccine,64,False,True
+35,SVC-035,"Echocardiogram, complete",imaging,205,False,False
+36,SVC-036,"Emergency visit, moderate",emergency E/M,145,False,False

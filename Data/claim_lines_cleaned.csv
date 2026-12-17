@@ -1,0 +1,1859 @@
+line_id,claim_id,line_no,encounter_type,service_category,service_id,units,modifier,modifier_missing,provider_id,charge_amount,facility_id,payer_id,contracted_amount,line_denied,line_carc_code,allowed_amount
+398,215,1,office visit,office E/M,2,1,None,False,90,231.84,5,3,96.6,False,None,96.6
+502,276,1,office visit,office E/M,5,1,None,False,68,496.65,2,1,128.7,False,None,128.7
+530,290,1,emergency,emergency E/M,19,1,None,False,120,777.48,1,2,481.08,False,None,481.08
+562,312,1,lab only,laboratory,4,1,None,False,77,39.6,7,8,21.12,False,None,21.12
+589,323,1,office visit,injection or vaccine,28,1,None,False,60,81.84,1,2,50.64,False,None,50.64
+624,342,1,imaging,imaging,32,1,None,False,65,114.56,6,10,60.16,False,None,60.16
+625,342,2,imaging,imaging,18,1,None,False,65,1038.2,6,10,545.2,False,None,545.2
+759,415,1,physical therapy,therapy,30,3,GP,False,11,334.8,7,8,178.56,False,None,178.56
+857,471,1,lab only,laboratory,7,1,None,False,36,13.64,1,4,5.84,False,None,5.84
+1052,563,1,lab only,laboratory,29,1,None,False,87,39.13,2,2,27.43,False,None,27.43
+1053,563,2,lab only,laboratory,15,1,None,False,87,24.08,2,2,16.88,False,None,16.88
+1054,563,3,lab only,laboratory,29,1,None,False,87,39.13,2,2,27.43,False,None,27.43
+1055,563,4,lab only,laboratory,22,1,None,False,87,51.17,2,2,35.87,False,None,35.87
+1179,634,1,office visit,laboratory,22,1,None,False,126,42.84,5,10,31.96,False,None,31.96
+1180,634,2,office visit,laboratory,21,1,None,False,126,25.2,5,10,18.8,False,None,18.8
+1181,634,3,office visit,laboratory,21,1,None,False,126,25.2,5,10,18.8,False,None,18.8
+1251,677,1,outpatient procedure,procedure,25,1,RT,False,119,2352.9,1,4,1007.4,False,None,1007.4
+1252,677,2,outpatient procedure,procedure,12,1,None,False,119,1568.6,1,4,671.6,False,None,671.6
+1356,729,1,office visit,office E/M,10,1,25,False,93,394.31,2,7,132.31,False,None,132.31
+1365,736,1,office visit,office E/M,2,1,None,False,95,312.8,8,7,92.92,False,None,92.92
+1443,776,1,office visit,office E/M,6,1,None,False,68,394.31,2,4,191.26,False,None,191.26
+1444,776,2,office visit,injection or vaccine,34,1,RT,False,68,192.64,2,4,93.44,False,None,93.44
+1633,886,1,telehealth visit,telehealth E/M,9,1,95,False,81,194.48,4,1,68.64,False,None,68.64
+1640,890,1,office visit,injection or vaccine,34,1,RT,False,95,217.6,8,4,93.44,False,None,93.44
+1641,890,2,office visit,office E/M,6,1,None,False,95,445.4,8,4,191.26,False,None,191.26
+1647,892,1,imaging,imaging,18,1,None,False,11,1044.0,7,5,290.0,False,None,290.0
+1648,892,2,imaging,imaging,18,1,None,False,11,1044.0,7,5,290.0,False,None,290.0
+1649,892,3,imaging,imaging,18,1,None,False,11,1044.0,7,5,290.0,False,None,290.0
+1650,892,4,imaging,imaging,35,1,None,False,11,738.0,7,5,205.0,False,None,205.0
+1884,1015,1,lab only,laboratory,21,1,None,False,17,35.8,6,6,13.8,False,None,13.8
+1941,1048,1,office visit,office E/M,10,1,25,False,85,315.71,3,7,132.31,False,None,132.31
+1942,1048,2,office visit,injection or vaccine,34,1,RT,False,85,154.24,3,7,64.64,False,None,64.64
+2505,1336,1,outpatient procedure,procedure,13,1,None,False,87,993.3,2,7,333.3,False,None,333.3
+2506,1336,2,outpatient procedure,procedure,12,1,None,False,87,1384.6,2,7,464.6,False,None,464.6
+2507,1336,3,outpatient procedure,procedure,24,1,None,False,87,752.5,2,7,252.5,False,None,252.5
+2722,1442,1,office visit,office E/M,8,1,None,False,130,584.8,8,9,108.36,False,None,108.36
+2723,1442,2,office visit,laboratory,15,1,None,False,130,27.2,8,9,5.04,False,None,5.04
+2724,1442,3,office visit,office E/M,10,1,25,False,130,445.4,8,9,82.53,False,None,82.53
+3198,1699,1,lab only,laboratory,21,1,None,False,136,30.1,2,6,13.8,False,None,13.8
+3199,1699,2,lab only,laboratory,15,1,None,False,136,24.08,2,6,11.04,False,None,11.04
+3337,1773,1,lab only,laboratory,21,1,None,False,72,25.2,5,4,14.6,False,None,14.6
+3456,1829,1,imaging,imaging,35,1,None,False,108,494.05,3,10,385.4,False,None,385.4
+3457,1830,1,outpatient procedure,procedure,25,1,LT,False,73,2352.9,1,8,1324.8,False,None,1324.8
+3458,1830,2,outpatient procedure,procedure,1,1,None,False,73,1329.9,1,8,748.8,False,None,748.8
+3459,1830,3,outpatient procedure,procedure,1,1,None,False,73,1329.9,1,8,748.8,False,None,748.8
+3643,1931,1,emergency,laboratory,21,1,None,False,140,34.1,1,3,10.5,False,None,10.5
+3644,1931,2,emergency,emergency E/M,20,1,None,False,140,1329.9,1,3,409.5,False,None,409.5
+3860,2046,1,outpatient procedure,laboratory,21,1,None,False,33,36.0,7,4,14.6,False,None,14.6
+4256,2259,1,emergency,laboratory,7,1,None,False,65,14.32,6,10,7.52,False,None,7.52
+4400,2339,1,lab only,laboratory,15,1,None,False,103,24.08,2,2,16.88,False,None,16.88
+4472,2373,1,telehealth visit,telehealth E/M,14,1,95,False,18,446.4,7,5,124.0,False,None,124.0
+4473,2373,2,telehealth visit,telehealth E/M,14,1,95,False,18,446.4,7,5,124.0,False,None,124.0
+4474,2373,3,telehealth visit,telehealth E/M,9,1,95,False,18,316.8,7,5,88.0,False,None,88.0
+4592,2436,1,lab only,laboratory,21,1,None,False,114,24.1,3,10,18.8,False,None,18.8
+4593,2436,2,lab only,laboratory,29,1,None,False,114,31.33,3,10,24.44,False,None,24.44
+4635,2460,1,emergency,laboratory,22,1,None,False,33,61.2,7,2,35.87,False,None,35.87
+4647,2469,1,office visit,laboratory,22,1,None,False,74,37.57,4,9,10.71,False,None,10.71
+4784,2546,1,office visit,injection or vaccine,27,1,None,False,49,142.8,8,7,42.42,False,None,42.42
+4940,2634,1,telehealth visit,telehealth E/M,14,1,95,False,87,373.24,2,8,238.08,False,None,238.08
+4941,2634,2,telehealth visit,telehealth E/M,14,1,95,False,87,373.24,2,8,238.08,False,None,238.08
+5486,2929,1,outpatient procedure,procedure,1,1,None,False,24,1173.9,2,8,748.8,False,None,748.8
+5766,3066,1,imaging,imaging,35,1,None,False,75,516.6,5,2,432.55,False,None,432.55
+6029,3218,1,lab only,laboratory,21,1,None,False,79,35.8,6,7,10.1,False,None,10.1
+6107,3260,1,office visit,office E/M,11,1,None,False,65,658.72,6,7,185.84,False,None,185.84
+6121,3268,1,office visit,office E/M,11,1,None,False,18,662.4,7,9,115.92,False,None,115.92
+6122,3268,2,office visit,office E/M,10,1,25,False,18,471.6,7,9,82.53,False,None,82.53
+6123,3268,3,office visit,office E/M,8,1,None,False,18,619.2,7,9,108.36,False,None,108.36
+6173,3298,1,office visit,office E/M,10,1,25,False,49,445.4,8,5,131.0,False,None,131.0
+6174,3298,2,office visit,office E/M,5,1,None,False,49,561.0,8,5,165.0,False,None,165.0
+6175,3298,3,office visit,office E/M,6,1,None,False,49,445.4,8,5,131.0,False,None,131.0
+6204,3314,1,telehealth visit,telehealth E/M,9,1,None,True,69,264.88,2,8,168.96,True,4.0,0.0
+6205,3314,2,telehealth visit,telehealth E/M,9,1,95,False,69,264.88,2,8,168.96,False,None,168.96
+6234,3330,1,imaging,imaging,23,1,None,False,69,647.15,2,8,412.8,False,None,412.8
+6593,3525,1,imaging,imaging,3,1,None,False,128,325.35,3,2,284.85,False,None,284.85
+6850,3652,1,telehealth visit,telehealth E/M,9,1,None,True,13,315.04,6,8,168.96,True,4.0,0.0
+6884,3670,1,outpatient procedure,procedure,24,1,None,False,68,752.5,2,10,470.0,False,None,470.0
+6885,3670,2,outpatient procedure,procedure,31,1,RT,False,68,1685.6,2,10,1052.8,False,None,1052.8
+6886,3670,3,outpatient procedure,procedure,25,1,RT,False,68,2076.9,2,10,1297.2,False,None,1297.2
+6887,3670,4,outpatient procedure,procedure,25,1,LT,False,68,2076.9,2,10,1297.2,False,None,1297.2
+7403,3946,1,telehealth visit,telehealth E/M,14,1,95,False,100,421.6,8,8,238.08,False,None,238.08
+7430,3960,1,telehealth visit,telehealth E/M,14,1,95,False,75,312.48,5,4,181.04,False,None,181.04
+7457,3974,1,office visit,office E/M,5,1,None,False,127,397.65,3,1,128.7,False,None,128.7
+7616,4062,1,lab only,laboratory,29,1,None,False,101,46.8,7,10,24.44,False,None,24.44
+7679,4091,1,telehealth visit,telehealth E/M,9,1,95,False,102,212.08,3,4,128.48,False,None,128.48
+7768,4138,1,office visit,laboratory,4,1,None,False,67,27.72,5,1,8.58,False,None,8.58
+7769,4138,2,office visit,office E/M,10,1,25,False,67,330.12,5,1,102.18,False,None,102.18
+7770,4138,3,office visit,office E/M,6,1,None,False,67,330.12,5,1,102.18,False,None,102.18
+7771,4138,4,office visit,office E/M,2,1,None,False,67,231.84,5,1,71.76,False,None,71.76
+8129,4316,1,office visit,office E/M,6,1,None,False,124,315.71,3,10,246.28,False,None,246.28
+8130,4316,2,office visit,injection or vaccine,27,1,None,False,124,101.22,3,10,78.96,False,None,78.96
+8252,4383,1,physical therapy,therapy,33,1,GP,False,65,103.82,6,1,22.62,False,None,22.62
+8324,4424,1,outpatient procedure,procedure,1,1,None,False,71,861.9,4,6,538.2,False,None,538.2
+8325,4424,2,outpatient procedure,procedure,25,1,RT,False,71,1524.9,4,6,952.2,False,None,952.2
+8496,4512,1,office visit,office E/M,2,1,None,False,32,313.72,1,8,176.64,False,None,176.64
+8550,4544,1,imaging,imaging,23,1,None,False,71,475.15,4,10,404.2,False,None,404.2
+8599,4566,1,office visit,office E/M,6,1,None,False,97,471.6,7,2,276.41,False,None,276.41
+8834,4697,1,office visit,office E/M,2,1,None,False,14,203.32,4,3,96.6,False,None,96.6
+8948,4750,1,lab only,laboratory,7,1,None,False,14,8.84,4,7,4.04,False,None,4.04
+9119,4849,1,telehealth visit,telehealth E/M,9,1,None,True,104,299.2,8,2,185.68,True,4.0,0.0
+9137,4859,1,lab only,laboratory,22,1,None,False,53,61.2,7,2,35.87,False,None,35.87
+9138,4859,2,lab only,laboratory,4,1,None,False,53,39.6,7,2,23.21,False,None,23.21
+9159,4867,1,lab only,laboratory,4,1,None,False,94,39.6,7,10,20.68,False,None,20.68
+9228,4907,1,office visit,office E/M,6,1,None,False,97,471.6,7,10,246.28,False,None,246.28
+9229,4907,2,office visit,office E/M,10,1,25,False,97,471.6,7,10,246.28,False,None,246.28
+9230,4907,3,office visit,office E/M,6,1,None,False,97,471.6,7,10,246.28,False,None,246.28
+9231,4907,4,office visit,office E/M,11,1,None,False,97,662.4,7,10,345.92,False,None,345.92
+9232,4908,1,physical therapy,therapy,30,3,GP,False,82,234.36,5,2,196.23,False,None,196.23
+9446,5019,1,office visit,laboratory,21,1,None,False,36,34.1,1,9,6.3,False,None,6.3
+9447,5019,2,office visit,office E/M,2,1,None,False,36,313.72,1,9,57.96,False,None,57.96
+9448,5019,3,office visit,office E/M,2,1,None,False,36,313.72,1,9,57.96,False,None,57.96
+9534,5068,1,telehealth visit,telehealth E/M,14,1,95,False,100,421.6,8,6,171.12,False,None,171.12
+9671,5133,1,lab only,laboratory,7,1,None,False,126,10.08,5,1,3.12,False,None,3.12
+9672,5133,2,lab only,laboratory,7,1,None,False,126,10.08,5,1,3.12,False,None,3.12
+9718,5161,1,office visit,office E/M,6,1,None,False,126,330.12,5,9,82.53,False,None,82.53
+10013,5323,1,lab only,laboratory,4,1,None,False,101,39.6,7,5,11.0,False,None,11.0
+10014,5323,2,lab only,laboratory,4,1,None,False,101,39.6,7,5,11.0,False,None,11.0
+10187,5409,1,office visit,office E/M,6,1,None,False,13,468.98,6,1,102.18,False,None,102.18
+10188,5409,2,office visit,injection or vaccine,28,1,None,False,13,85.92,6,1,18.72,False,None,18.72
+10189,5409,3,office visit,office E/M,2,1,None,False,13,329.36,6,1,71.76,False,None,71.76
+10235,5437,1,imaging,imaging,26,1,LT,False,41,129.2,8,3,39.9,False,None,39.9
+10461,5565,1,lab only,laboratory,29,1,None,False,90,32.76,5,6,17.94,False,None,17.94
+10501,5583,1,imaging,imaging,35,1,None,False,33,738.0,7,2,432.55,False,None,432.55
+10502,5583,2,imaging,imaging,18,1,None,False,33,1044.0,7,2,611.9,False,None,611.9
+10562,5617,1,imaging,imaging,3,1,None,False,14,298.35,4,8,259.2,False,None,259.2
+10657,5673,1,office visit,office E/M,5,1,None,False,87,496.65,2,10,310.2,False,None,310.2
+10658,5673,2,office visit,office E/M,8,1,None,False,87,517.72,2,10,323.36,False,None,323.36
+10797,5748,1,lab only,laboratory,4,1,None,False,139,33.11,2,9,6.93,False,None,6.93
+10798,5748,2,lab only,laboratory,29,1,None,False,139,39.13,2,9,8.19,False,None,8.19
+10799,5748,3,lab only,laboratory,22,1,None,False,139,51.17,2,9,10.71,False,None,10.71
+10800,5748,4,lab only,laboratory,15,1,None,False,139,24.08,2,9,5.04,False,None,5.04
+10801,5748,5,lab only,laboratory,15,1,None,False,139,24.08,2,9,5.04,False,None,5.04
+10802,5748,6,lab only,laboratory,4,1,None,False,139,33.11,2,9,6.93,False,None,6.93
+10890,5799,1,telehealth visit,telehealth E/M,9,1,95,False,60,300.08,1,10,165.44,False,None,165.44
+10986,5857,1,office visit,office E/M,5,1,None,False,130,561.0,8,10,310.2,False,None,310.2
+10987,5857,2,office visit,laboratory,4,1,None,False,130,37.4,8,10,20.68,False,None,20.68
+10988,5857,3,office visit,office E/M,8,1,None,False,130,584.8,8,10,323.36,False,None,323.36
+10989,5857,4,office visit,office E/M,8,1,None,False,130,584.8,8,10,323.36,False,None,323.36
+11076,5906,1,outpatient procedure,laboratory,29,1,None,False,135,46.54,6,9,8.19,False,None,8.19
+11325,6047,1,telehealth visit,telehealth E/M,9,1,95,False,29,194.48,4,10,165.44,False,None,165.44
+11326,6047,2,telehealth visit,telehealth E/M,9,1,95,False,29,194.48,4,10,165.44,False,None,165.44
+11375,6073,1,office visit,office E/M,5,1,None,False,22,415.8,5,10,310.2,False,None,310.2
+11376,6073,2,office visit,laboratory,29,1,None,False,22,32.76,5,10,24.44,False,None,24.44
+11377,6073,3,office visit,injection or vaccine,28,1,None,False,22,60.48,5,10,45.12,False,None,45.12
+11405,6089,1,office visit,laboratory,22,1,None,False,48,42.84,5,1,13.26,False,None,13.26
+11406,6089,2,office visit,laboratory,7,1,None,False,48,10.08,5,1,3.12,False,None,3.12
+11407,6089,3,office visit,office E/M,8,1,None,False,48,433.44,5,1,134.16,False,None,134.16
+11520,6150,1,imaging,imaging,26,1,LT,False,122,136.04,6,6,52.44,False,None,52.44
+11521,6150,2,imaging,imaging,23,1,None,False,122,769.7,6,6,296.7,False,None,296.7
+11815,6311,1,lab only,laboratory,15,1,None,False,72,20.16,5,1,6.24,False,None,6.24
+11816,6311,2,lab only,laboratory,15,1,None,False,72,20.16,5,1,6.24,False,None,6.24
+11853,6330,1,office visit,office E/M,8,1,None,False,129,615.76,6,1,134.16,False,None,134.16
+12053,6421,1,telehealth visit,telehealth E/M,9,1,95,False,76,316.8,7,10,165.44,False,None,165.44
+12081,6439,1,imaging,imaging,32,1,None,False,140,109.12,1,9,20.16,False,None,20.16
+12412,6620,1,outpatient procedure,procedure,25,1,LT,False,132,1662.9,3,8,1324.8,False,None,1324.8
+12476,6656,1,emergency,emergency E/M,36,1,None,False,118,436.45,2,4,211.7,False,None,211.7
+12932,6890,1,lab only,laboratory,29,1,None,False,97,46.8,7,7,13.13,False,None,13.13
+12933,6890,2,lab only,laboratory,15,1,None,False,97,28.8,7,7,8.08,False,None,8.08
+12934,6890,3,lab only,laboratory,29,1,None,False,97,46.8,7,7,13.13,False,None,13.13
+12935,6890,4,lab only,laboratory,22,1,None,False,97,61.2,7,7,17.17,False,None,17.17
+12936,6890,5,lab only,laboratory,21,1,None,False,97,36.0,7,7,10.1,False,None,10.1
+12937,6890,6,lab only,laboratory,4,1,None,False,97,39.6,7,7,11.11,False,None,11.11
+12951,6900,1,office visit,injection or vaccine,28,1,None,False,79,85.92,6,6,33.12,False,None,33.12
+13370,7132,1,imaging,imaging,3,1,None,False,122,483.3,6,9,85.05,False,None,85.05
+13371,7132,2,imaging,imaging,16,1,RT,False,122,751.8,6,9,132.3,False,None,132.3
+13452,7173,1,imaging,imaging,18,1,None,False,133,640.9,4,5,290.0,False,None,290.0
+13547,7223,1,office visit,office E/M,11,1,None,False,50,625.6,8,8,353.28,False,None,353.28
+13548,7223,2,office visit,laboratory,21,1,None,False,50,34.0,8,8,19.2,False,None,19.2
+13549,7223,3,office visit,office E/M,2,1,None,False,50,312.8,8,8,176.64,False,None,176.64
+13653,7281,1,imaging,imaging,32,1,None,False,96,109.12,1,1,24.96,False,None,24.96
+13954,7441,1,telehealth visit,telehealth E/M,14,1,None,True,67,312.48,5,6,171.12,True,4.0,0.0
+13955,7441,2,telehealth visit,telehealth E/M,14,1,95,False,67,312.48,5,6,171.12,False,None,171.12
+14233,7578,1,telehealth visit,telehealth E/M,14,1,95,False,18,446.4,7,6,171.12,False,None,171.12
+14234,7578,2,telehealth visit,telehealth E/M,9,1,95,False,18,316.8,7,6,121.44,False,None,121.44
+14393,7661,1,physical therapy,therapy,30,3,GP,False,101,334.8,7,2,196.23,False,None,196.23
+15141,8048,1,lab only,laboratory,15,1,None,False,84,28.64,6,6,11.04,False,None,11.04
+15317,8144,1,imaging,imaging,26,1,LT,False,34,136.04,6,6,52.44,False,None,52.44
+15318,8144,2,imaging,imaging,16,1,LT,False,34,751.8,6,6,289.8,False,None,289.8
+15323,8147,1,office visit,office E/M,10,1,25,False,15,471.6,7,7,132.31,False,None,132.31
+15512,8248,1,lab only,laboratory,22,1,None,False,85,40.97,3,9,10.71,False,None,10.71
+15513,8248,2,lab only,laboratory,4,1,None,False,85,26.51,3,9,6.93,False,None,6.93
+15514,8248,3,lab only,laboratory,4,1,None,False,85,26.51,3,9,6.93,False,None,6.93
+15515,8248,4,lab only,laboratory,15,1,None,False,85,19.28,3,9,5.04,False,None,5.04
+15516,8248,5,lab only,laboratory,21,1,None,False,85,24.1,3,9,6.3,False,None,6.3
+15519,8251,1,outpatient procedure,laboratory,22,1,None,False,89,37.57,4,1,13.26,False,None,13.26
+15520,8251,2,outpatient procedure,laboratory,21,1,None,False,89,22.1,4,1,7.8,False,None,7.8
+15521,8251,3,outpatient procedure,procedure,31,1,RT,False,89,1237.6,4,1,436.8,False,None,436.8
+15522,8251,4,outpatient procedure,procedure,25,1,RT,False,89,1524.9,4,1,538.2,False,None,538.2
+15527,8256,1,lab only,laboratory,4,1,None,False,91,24.31,4,1,8.58,False,None,8.58
+15528,8256,2,lab only,laboratory,29,1,None,False,91,28.73,4,1,10.14,False,None,10.14
+15953,8475,1,outpatient procedure,procedure,13,1,None,False,100,1122.0,8,2,696.3,False,None,696.3
+15984,8493,1,lab only,laboratory,22,1,None,False,11,61.2,7,8,32.64,False,None,32.64
+15985,8493,2,lab only,laboratory,7,1,None,False,11,14.4,7,8,7.68,False,None,7.68
+16036,8527,1,telehealth visit,telehealth E/M,9,1,95,False,99,299.2,8,6,121.44,False,None,121.44
+16037,8527,2,telehealth visit,telehealth E/M,14,1,95,False,99,421.6,8,6,171.12,False,None,171.12
+16122,8574,1,office visit,laboratory,21,1,None,False,86,34.1,1,1,7.8,False,None,7.8
+16123,8574,2,office visit,office E/M,8,1,None,False,86,586.52,1,1,134.16,False,None,134.16
+16224,8624,1,office visit,laboratory,7,1,None,False,88,14.32,6,1,3.12,False,None,3.12
+16447,8735,1,telehealth visit,telehealth E/M,9,1,95,False,121,300.08,1,1,68.64,False,None,68.64
+16448,8735,2,telehealth visit,telehealth E/M,9,1,95,False,121,300.08,1,1,68.64,False,None,68.64
+16469,8746,1,emergency,laboratory,21,1,None,False,136,30.1,2,10,18.8,False,None,18.8
+16554,8796,1,office visit,office E/M,5,1,None,False,63,397.65,3,6,227.7,False,None,227.7
+16763,8907,1,emergency,emergency E/M,20,1,None,False,76,1404.0,7,7,393.9,False,None,393.9
+16764,8907,2,emergency,laboratory,15,1,None,False,76,28.8,7,7,8.08,False,None,8.08
+16765,8907,3,emergency,emergency E/M,19,1,None,False,76,820.8,7,7,230.28,False,None,230.28
+16766,8907,4,emergency,imaging,16,1,None,True,76,756.0,7,7,212.1,True,4.0,0.0
+16767,8908,1,imaging,imaging,16,1,LT,False,80,506.1,3,3,220.5,False,None,220.5
+16768,8908,2,imaging,imaging,16,1,LT,False,80,506.1,3,3,220.5,False,None,220.5
+16769,8908,3,imaging,imaging,26,1,RT,False,80,91.58,3,3,39.9,False,None,39.9
+16770,8908,4,imaging,imaging,3,1,None,False,80,325.35,3,3,141.75,False,None,141.75
+16771,8908,5,imaging,imaging,23,1,None,False,80,518.15,3,3,225.75,False,None,225.75
+16772,8908,6,imaging,imaging,35,1,None,False,80,494.05,3,3,215.25,False,None,215.25
+16773,8908,7,imaging,imaging,32,1,None,False,80,77.12,3,3,33.6,False,None,33.6
+16774,8908,8,imaging,imaging,18,1,None,False,80,698.9,3,3,304.5,False,None,304.5
+16842,8949,1,office visit,injection or vaccine,28,1,None,False,23,57.84,3,9,15.12,False,None,15.12
+16843,8949,2,office visit,office E/M,2,1,None,False,23,221.72,3,9,57.96,False,None,57.96
+16958,9016,1,outpatient procedure,procedure,1,1,None,False,100,1326.0,8,5,390.0,False,None,390.0
+16984,9031,1,office visit,office E/M,10,1,25,False,93,394.31,2,9,82.53,False,None,82.53
+17044,9065,1,outpatient procedure,procedure,31,1,RT,False,80,1349.6,3,9,352.8,False,None,352.8
+17045,9065,2,outpatient procedure,procedure,24,1,None,False,80,602.5,3,9,157.5,False,None,157.5
+17046,9065,3,outpatient procedure,procedure,25,1,LT,False,80,1662.9,3,9,434.7,False,None,434.7
+17047,9065,4,outpatient procedure,laboratory,29,1,None,False,80,31.33,3,9,8.19,False,None,8.19
+17048,9065,5,outpatient procedure,procedure,31,1,RT,False,80,1349.6,3,9,352.8,False,None,352.8
+17054,9070,1,office visit,laboratory,15,1,None,False,107,27.2,8,2,16.88,False,None,16.88
+17088,9090,1,office visit,office E/M,11,1,None,False,48,463.68,5,2,388.24,False,None,388.24
+17325,9213,1,imaging,imaging,18,1,None,False,20,872.9,2,6,400.2,False,None,400.2
+17326,9213,2,imaging,imaging,32,1,None,False,20,96.32,2,6,44.16,False,None,44.16
+17327,9213,3,imaging,imaging,18,1,None,False,20,872.9,2,6,400.2,False,None,400.2
+17328,9213,4,imaging,imaging,3,1,None,False,20,406.35,2,6,186.3,False,None,186.3
+17329,9213,5,imaging,imaging,35,1,None,False,20,617.05,2,6,282.9,False,None,282.9
+17474,9290,1,lab only,laboratory,29,1,None,False,58,32.76,5,4,18.98,False,None,18.98
+17475,9290,2,lab only,laboratory,15,1,None,False,58,20.16,5,4,11.68,False,None,11.68
+17476,9290,3,lab only,laboratory,4,1,None,False,58,27.72,5,4,16.06,False,None,16.06
+17697,9407,1,lab only,laboratory,7,1,None,False,97,14.4,7,10,7.52,False,None,7.52
+17770,9447,1,outpatient procedure,procedure,25,1,LT,False,99,2346.0,8,6,952.2,False,None,952.2
+17771,9447,2,outpatient procedure,procedure,12,1,None,False,99,1564.0,8,6,634.8,False,None,634.8
+17772,9447,3,outpatient procedure,procedure,12,1,None,False,99,1564.0,8,6,634.8,False,None,634.8
+17773,9447,4,outpatient procedure,procedure,25,1,LT,False,99,2346.0,8,6,952.2,False,None,952.2
+17774,9447,5,outpatient procedure,procedure,31,1,RT,False,99,1904.0,8,6,772.8,False,None,772.8
+18156,9659,1,lab only,laboratory,21,1,None,False,67,25.2,5,10,18.8,False,None,18.8
+18625,9916,1,emergency,laboratory,15,1,None,False,46,27.28,1,5,8.0,False,None,8.0
+18828,10025,1,office visit,office E/M,6,1,None,False,139,394.31,2,10,246.28,False,None,246.28
+18836,10030,1,telehealth visit,telehealth E/M,14,1,95,False,64,274.04,4,1,96.72,False,None,96.72
+18837,10030,2,telehealth visit,telehealth E/M,9,1,95,False,64,194.48,4,1,68.64,False,None,68.64
+18963,10099,1,lab only,laboratory,21,1,None,False,68,30.1,2,3,10.5,False,None,10.5
+19077,10155,1,outpatient procedure,procedure,31,1,RT,False,41,1904.0,8,9,352.8,False,None,352.8
+19078,10155,2,outpatient procedure,procedure,1,1,None,False,41,1326.0,8,9,245.7,False,None,245.7
+19091,10163,1,outpatient procedure,procedure,31,1,LT,False,50,1904.0,8,3,588.0,False,None,588.0
+19100,10168,1,office visit,office E/M,5,1,None,False,50,561.0,8,6,227.7,False,None,227.7
+19129,10184,1,emergency,emergency E/M,36,1,None,False,125,519.1,6,1,113.1,False,None,113.1
+19130,10184,2,emergency,emergency E/M,20,1,None,False,125,1396.2,6,1,304.2,False,None,304.2
+19131,10184,3,emergency,emergency E/M,20,1,None,False,125,1396.2,6,1,304.2,False,None,304.2
+19187,10222,1,lab only,laboratory,22,1,None,False,41,57.8,8,8,32.64,False,None,32.64
+19188,10222,2,lab only,laboratory,21,1,None,False,41,34.0,8,8,19.2,False,None,19.2
+19338,10305,1,imaging,imaging,16,1,LT,False,123,751.8,6,1,163.8,False,None,163.8
+19339,10305,2,imaging,imaging,18,1,None,False,123,1038.2,6,1,226.2,False,None,226.2
+19340,10305,3,imaging,imaging,26,1,LT,False,123,136.04,6,1,29.64,False,None,29.64
+19341,10305,4,imaging,imaging,3,1,None,False,123,483.3,6,1,105.3,False,None,105.3
+19533,10415,1,lab only,laboratory,22,1,None,False,25,51.17,2,5,17.0,False,None,17.0
+19534,10415,2,lab only,laboratory,29,1,None,False,25,39.13,2,5,13.0,False,None,13.0
+19604,10452,1,office visit,office E/M,2,1,None,False,77,331.2,7,6,126.96,False,None,126.96
+19605,10453,1,lab only,laboratory,4,1,None,False,42,33.11,2,6,15.18,False,None,15.18
+19606,10453,2,lab only,laboratory,29,1,None,False,42,39.13,2,6,17.94,False,None,17.94
+19607,10453,3,lab only,laboratory,4,1,None,False,42,33.11,2,6,15.18,False,None,15.18
+19633,10472,1,office visit,laboratory,15,1,None,False,139,24.08,2,5,8.0,False,None,8.0
+19694,10505,1,lab only,laboratory,29,1,None,False,132,31.33,3,8,24.96,False,None,24.96
+20161,10763,1,office visit,office E/M,2,1,None,False,31,221.72,3,6,126.96,False,None,126.96
+20592,10992,1,office visit,injection or vaccine,27,1,None,False,105,92.82,4,7,42.42,False,None,42.42
+20593,10992,2,office visit,injection or vaccine,34,1,LT,False,105,141.44,4,7,64.64,False,None,64.64
+20749,11073,1,physical therapy,therapy,33,3,GP,False,118,261.87,2,8,167.04,False,None,167.04
+20750,11073,2,physical therapy,therapy,30,3,GP,False,118,279.93,2,8,178.56,False,None,178.56
+20823,11116,1,emergency,imaging,32,1,None,False,43,114.56,6,2,67.52,False,None,67.52
+20824,11117,1,emergency,emergency E/M,36,1,None,False,131,320.45,4,2,305.95,False,None,305.95
+20825,11117,2,emergency,imaging,23,1,None,False,131,475.15,4,2,453.65,False,None,453.65
+20842,11128,1,lab only,laboratory,7,1,None,False,108,9.64,3,10,7.52,False,None,7.52
+20843,11128,2,lab only,laboratory,15,1,None,False,108,19.28,3,10,15.04,False,None,15.04
+20884,11150,1,physical therapy,therapy,17,1,GP,False,36,358.05,1,5,105.0,False,None,105.0
+20885,11150,2,physical therapy,therapy,33,2,GP,False,36,197.78,1,5,58.0,False,None,58.0
+21081,11240,1,lab only,laboratory,7,1,None,False,121,13.64,1,7,4.04,False,None,4.04
+21325,11364,1,emergency,emergency E/M,20,1,None,False,32,1329.9,1,9,245.7,False,None,245.7
+21326,11364,2,emergency,emergency E/M,19,1,None,False,32,777.48,1,9,143.64,False,None,143.64
+21340,11374,1,office visit,laboratory,21,1,None,False,115,24.1,3,9,6.3,False,None,6.3
+21548,11486,1,telehealth visit,telehealth E/M,9,1,95,False,24,264.88,2,7,88.88,False,None,88.88
+21549,11486,2,telehealth visit,telehealth E/M,9,1,95,False,24,264.88,2,7,88.88,False,None,88.88
+21619,11523,1,office visit,office E/M,8,1,None,False,21,586.52,1,6,237.36,False,None,237.36
+21620,11523,2,office visit,office E/M,6,1,None,False,21,446.71,1,6,180.78,False,None,180.78
+21649,11535,1,emergency,emergency E/M,20,1,None,False,69,1173.9,2,2,822.9,False,None,822.9
+21650,11535,2,emergency,imaging,23,1,None,False,69,647.15,2,2,453.65,False,None,453.65
+21651,11535,3,emergency,emergency E/M,36,1,None,False,69,436.45,2,2,305.95,False,None,305.95
+21652,11535,4,emergency,imaging,32,1,None,False,69,96.32,2,2,67.52,False,None,67.52
+21653,11535,5,emergency,imaging,16,1,None,True,69,632.1,2,2,443.1,True,4.0,0.0
+22037,11740,1,lab only,laboratory,22,1,None,False,59,60.86,6,2,35.87,False,None,35.87
+22038,11740,2,lab only,laboratory,4,1,None,False,59,39.38,6,2,23.21,False,None,23.21
+22368,11932,1,office visit,office E/M,6,1,None,False,128,315.71,3,8,251.52,False,None,251.52
+22537,12016,1,lab only,laboratory,22,1,None,False,132,40.97,3,9,10.71,False,None,10.71
+22718,12120,1,office visit,office E/M,5,1,None,False,98,562.65,1,5,165.0,False,None,165.0
+22732,12128,1,imaging,imaging,16,1,LT,False,36,716.1,1,9,132.3,False,None,132.3
+22733,12128,2,imaging,imaging,23,1,None,False,36,733.15,1,9,135.45,False,None,135.45
+22854,12191,1,outpatient procedure,procedure,25,1,LT,False,57,1524.9,4,8,1324.8,False,None,1324.8
+22855,12191,2,outpatient procedure,procedure,31,1,LT,False,57,1237.6,4,8,1075.2,False,None,1075.2
+23153,12352,1,office visit,office E/M,8,1,None,False,30,619.2,7,6,237.36,False,None,237.36
+23154,12352,2,office visit,office E/M,2,1,None,False,30,331.2,7,6,126.96,False,None,126.96
+23226,12393,1,lab only,laboratory,29,1,None,False,84,46.54,6,2,27.43,False,None,27.43
+23387,12481,1,imaging,imaging,18,1,None,False,132,698.9,3,4,423.4,False,None,423.4
+23388,12481,2,imaging,imaging,16,1,RT,False,132,506.1,3,4,306.6,False,None,306.6
+23400,12488,1,office visit,office E/M,5,1,None,False,11,594.0,7,6,227.7,False,None,227.7
+23401,12488,2,office visit,office E/M,8,1,None,False,11,619.2,7,6,237.36,False,None,237.36
+23402,12488,3,office visit,injection or vaccine,28,1,None,False,11,86.4,7,6,33.12,False,None,33.12
+23828,12713,1,imaging,imaging,18,1,None,False,120,988.9,1,9,182.7,False,None,182.7
+24046,12833,1,office visit,office E/M,11,1,None,False,46,627.44,1,8,353.28,False,None,353.28
+24047,12833,2,office visit,laboratory,29,1,None,False,46,44.33,1,8,24.96,False,None,24.96
+24048,12833,3,office visit,office E/M,11,1,None,False,46,627.44,1,8,353.28,False,None,353.28
+24533,13092,1,telehealth visit,telehealth E/M,14,1,None,True,77,446.4,7,8,238.08,True,4.0,0.0
+24534,13092,2,telehealth visit,telehealth E/M,9,1,95,False,77,316.8,7,8,168.96,False,None,168.96
+24535,13092,3,telehealth visit,telehealth E/M,14,1,95,False,77,446.4,7,8,238.08,False,None,238.08
+24700,13174,1,office visit,laboratory,29,1,None,False,132,31.33,3,8,24.96,False,None,24.96
+24701,13174,2,office visit,injection or vaccine,34,1,None,True,132,154.24,3,8,122.88,True,4.0,0.0
+24702,13174,3,office visit,office E/M,10,1,25,False,132,315.71,3,8,251.52,False,None,251.52
+24725,13186,1,imaging,imaging,23,1,None,False,15,774.0,7,8,412.8,False,None,412.8
+24819,13237,1,outpatient procedure,procedure,12,1,None,False,116,1646.8,6,4,671.6,False,None,671.6
+24820,13237,2,outpatient procedure,procedure,24,1,None,False,116,895.0,6,4,365.0,False,None,365.0
+24821,13237,3,outpatient procedure,laboratory,7,1,None,False,116,14.32,6,4,5.84,False,None,5.84
+24922,13287,1,office visit,office E/M,11,1,None,False,130,625.6,8,7,185.84,False,None,185.84
+24989,13319,1,physical therapy,therapy,17,1,GP,False,46,358.05,1,4,153.3,False,None,153.3
+24990,13319,2,physical therapy,therapy,30,5,GP,False,46,528.55,1,4,226.3,False,None,226.3
+24991,13319,3,physical therapy,therapy,17,1,GP,False,46,358.05,1,4,153.3,False,None,153.3
+25483,13578,1,office visit,office E/M,10,1,None,True,133,289.51,4,9,82.53,True,4.0,0.0
+25976,13844,1,imaging,imaging,35,1,None,False,104,697.0,8,9,129.15,False,None,129.15
+25977,13844,2,imaging,imaging,23,1,None,False,104,731.0,8,9,135.45,False,None,135.45
+26189,13947,1,office visit,office E/M,2,1,None,False,72,231.84,5,8,176.64,False,None,176.64
+26259,13987,1,imaging,imaging,18,1,None,False,20,872.9,2,2,611.9,False,None,611.9
+26260,13987,2,imaging,imaging,18,1,None,False,20,872.9,2,2,611.9,False,None,611.9
+26261,13987,3,imaging,imaging,18,1,None,False,20,872.9,2,2,611.9,False,None,611.9
+26262,13987,4,imaging,imaging,18,1,None,False,20,872.9,2,2,611.9,False,None,611.9
+26835,14285,1,office visit,office E/M,11,1,None,False,15,662.4,7,2,388.24,False,None,388.24
+26836,14285,2,office visit,laboratory,15,1,None,False,15,28.8,7,2,16.88,False,None,16.88
+26837,14285,3,office visit,office E/M,2,1,None,False,15,331.2,7,2,194.12,False,None,194.12
+26838,14285,4,office visit,injection or vaccine,28,1,None,False,15,86.4,7,2,50.64,False,None,50.64
+26875,14310,1,office visit,laboratory,29,1,None,False,13,46.54,6,7,13.13,False,None,13.13
+26876,14310,2,office visit,office E/M,6,1,None,False,13,468.98,6,7,132.31,False,None,132.31
+26996,14384,1,physical therapy,therapy,17,1,None,True,75,264.6,5,7,106.05,True,4.0,0.0
+27379,14588,1,office visit,injection or vaccine,34,1,RT,False,46,218.24,1,4,93.44,Pending,None,0.0
+27547,14663,1,office visit,injection or vaccine,28,1,None,False,87,72.24,2,10,45.12,False,None,45.12
+27548,14663,2,office visit,office E/M,10,1,25,False,87,394.31,2,10,246.28,False,None,246.28
+27775,14780,1,office visit,office E/M,2,1,None,False,106,313.72,1,10,172.96,False,None,172.96
+27864,14832,1,lab only,laboratory,22,1,None,False,12,61.2,7,10,31.96,False,None,31.96
+27865,14832,2,lab only,laboratory,29,1,None,False,12,46.8,7,10,24.44,False,None,24.44
+28155,14995,1,lab only,laboratory,29,1,None,False,85,31.33,3,7,13.13,False,None,13.13
+28374,15106,1,office visit,injection or vaccine,28,1,None,False,104,81.6,8,8,46.08,False,None,46.08
+28375,15106,2,office visit,office E/M,8,1,None,False,104,584.8,8,8,330.24,False,None,330.24
+28376,15106,3,office visit,office E/M,8,1,None,False,104,584.8,8,8,330.24,False,None,330.24
+28611,15228,1,telehealth visit,telehealth E/M,14,1,None,True,25,373.24,2,5,124.0,True,4.0,0.0
+29014,15432,1,imaging,imaging,23,1,None,False,57,475.15,4,6,296.7,False,None,296.7
+29078,15467,1,physical therapy,therapy,30,2,GP,False,58,156.24,5,2,130.82,False,None,130.82
+29107,15482,1,office visit,laboratory,7,1,None,False,109,9.64,3,5,4.0,False,None,4.0
+29108,15482,2,office visit,laboratory,7,1,None,False,109,9.64,3,5,4.0,False,None,4.0
+29362,15629,1,office visit,office E/M,8,1,None,False,85,414.52,3,4,251.12,False,None,251.12
+29740,15833,1,physical therapy,therapy,30,3,GP,False,61,234.36,5,2,196.23,False,None,196.23
+29741,15833,2,physical therapy,therapy,17,1,GP,False,61,264.6,5,2,221.55,False,None,221.55
+29742,15833,3,physical therapy,therapy,30,2,GP,False,61,156.24,5,2,130.82,False,None,130.82
+29745,15835,1,lab only,laboratory,15,1,None,False,129,28.64,6,9,5.04,False,None,5.04
+29746,15835,2,lab only,laboratory,29,1,None,False,129,46.54,6,9,8.19,False,None,8.19
+29766,15844,1,office visit,office E/M,5,1,None,False,129,590.7,6,6,227.7,False,None,227.7
+29767,15844,2,office visit,laboratory,15,1,None,False,129,28.64,6,6,11.04,False,None,11.04
+30116,16026,1,office visit,office E/M,8,1,None,False,84,615.76,6,8,330.24,False,None,330.24
+30117,16026,2,office visit,laboratory,22,1,None,False,84,60.86,6,8,32.64,False,None,32.64
+30151,16043,1,telehealth visit,telehealth E/M,9,1,95,False,23,212.08,3,5,88.0,False,None,88.0
+30176,16058,1,telehealth visit,telehealth E/M,14,1,95,False,91,274.04,4,6,171.12,False,None,171.12
+30426,16201,1,office visit,laboratory,21,1,None,False,120,34.1,1,6,13.8,False,None,13.8
+30757,16374,1,lab only,laboratory,15,1,None,False,70,28.8,7,9,5.04,False,None,5.04
+30893,16443,1,office visit,office E/M,11,1,None,False,79,658.72,6,2,388.24,False,None,388.24
+31190,16601,1,imaging,imaging,26,1,RT,False,81,83.98,4,6,52.44,False,None,52.44
+31191,16601,2,imaging,imaging,35,1,None,False,81,453.05,4,6,282.9,False,None,282.9
+31331,16679,1,office visit,office E/M,10,1,None,True,99,445.4,8,1,102.18,True,4.0,0.0
+31397,16711,1,outpatient procedure,procedure,24,1,None,False,75,630.0,5,3,262.5,False,None,262.5
+31398,16711,2,outpatient procedure,procedure,12,1,None,False,75,1159.2,5,3,483.0,False,None,483.0
+31464,16740,1,office visit,office E/M,2,1,None,False,124,221.72,3,9,57.96,False,None,57.96
+31465,16740,2,office visit,laboratory,22,1,None,False,124,40.97,3,9,10.71,False,None,10.71
+31492,16755,1,physical therapy,therapy,30,1,GP,False,79,110.98,6,6,42.78,False,None,42.78
+31666,16839,1,telehealth visit,telehealth E/M,14,1,95,False,87,373.24,2,2,261.64,False,None,261.64
+31718,16867,1,physical therapy,therapy,17,1,GP,False,126,264.6,5,10,197.4,False,None,197.4
+31917,16982,1,office visit,office E/M,6,1,None,False,57,289.51,4,2,276.41,False,None,276.41
+31954,17000,1,telehealth visit,telehealth E/M,9,1,None,True,118,264.88,2,2,185.68,True,4.0,0.0
+32013,17034,1,office visit,office E/M,2,1,None,False,72,231.84,5,7,92.92,False,None,92.92
+32014,17034,2,office visit,office E/M,6,1,None,False,72,330.12,5,7,132.31,False,None,132.31
+32030,17043,1,telehealth visit,telehealth E/M,14,1,95,False,63,298.84,3,9,78.12,False,None,78.12
+32031,17043,2,telehealth visit,telehealth E/M,14,1,95,False,63,298.84,3,9,78.12,False,None,78.12
+32725,17410,1,office visit,injection or vaccine,27,1,None,False,51,151.2,7,4,61.32,False,None,61.32
+33268,17685,1,office visit,laboratory,21,1,None,False,69,30.1,2,1,7.8,False,None,7.8
+33269,17685,2,office visit,injection or vaccine,34,1,RT,False,69,192.64,2,1,49.92,False,None,49.92
+33601,17868,1,office visit,laboratory,22,1,None,False,115,40.97,3,8,32.64,False,None,32.64
+33750,17944,1,office visit,office E/M,6,1,None,False,131,289.51,4,10,246.28,False,None,246.28
+33751,17944,2,office visit,office E/M,5,1,None,False,131,364.65,4,10,310.2,False,None,310.2
+33752,17944,3,office visit,office E/M,6,1,None,False,131,289.51,4,10,246.28,False,None,246.28
+33788,17962,1,office visit,office E/M,11,1,None,False,111,443.44,3,10,345.92,False,None,345.92
+33789,17962,2,office visit,office E/M,8,1,None,False,111,414.52,3,10,323.36,False,None,323.36
+33790,17962,3,office visit,office E/M,5,1,None,False,111,397.65,3,10,310.2,False,None,310.2
+33909,18029,1,office visit,injection or vaccine,34,1,RT,False,92,192.64,2,8,122.88,False,None,122.88
+33931,18044,1,office visit,laboratory,4,1,None,False,83,39.6,7,8,21.12,False,None,21.12
+33932,18044,2,office visit,injection or vaccine,34,1,RT,False,83,230.4,7,8,122.88,False,None,122.88
+33933,18044,3,office visit,office E/M,10,1,25,False,83,471.6,7,8,251.52,False,None,251.52
+34132,18159,1,office visit,injection or vaccine,28,1,None,False,65,85.92,6,10,45.12,False,None,45.12
+34133,18159,2,office visit,injection or vaccine,28,1,None,False,65,85.92,6,10,45.12,False,None,45.12
+34228,18214,1,telehealth visit,telehealth E/M,14,1,95,False,20,373.24,2,10,233.12,False,None,233.12
+34229,18214,2,telehealth visit,telehealth E/M,9,1,95,False,20,264.88,2,10,165.44,False,None,165.44
+34304,18255,1,office visit,laboratory,4,1,None,False,94,39.6,7,9,6.93,False,None,6.93
+34305,18255,2,office visit,office E/M,11,1,None,False,94,662.4,7,9,115.92,False,None,115.92
+34306,18255,3,office visit,office E/M,10,1,25,False,94,471.6,7,9,82.53,False,None,82.53
+34446,18330,1,office visit,office E/M,5,1,None,False,47,415.8,5,1,128.7,False,None,128.7
+34455,18336,1,telehealth visit,telehealth E/M,9,1,95,False,57,194.48,4,5,88.0,False,None,88.0
+34456,18336,2,telehealth visit,telehealth E/M,14,1,95,False,57,274.04,4,5,124.0,False,None,124.0
+34589,18415,1,office visit,office E/M,5,1,None,False,61,415.8,5,6,227.7,False,None,227.7
+34690,18469,1,telehealth visit,telehealth E/M,9,1,95,False,43,315.04,6,8,168.96,False,None,168.96
+34840,18558,1,imaging,imaging,26,1,LT,False,15,136.8,7,9,23.94,False,None,23.94
+34841,18558,2,imaging,imaging,3,1,None,False,15,486.0,7,9,85.05,False,None,85.05
+34842,18558,3,imaging,imaging,26,1,RT,False,15,136.8,7,9,23.94,False,None,23.94
+35068,18690,1,office visit,office E/M,8,1,None,False,136,517.72,2,1,134.16,False,None,134.16
+35187,18756,1,office visit,office E/M,2,1,None,False,123,329.36,6,3,96.6,False,None,96.6
+35221,18774,1,lab only,laboratory,29,1,None,False,91,28.73,4,2,27.43,False,None,27.43
+35340,18844,1,lab only,laboratory,4,1,None,False,80,26.51,3,8,21.12,False,None,21.12
+35341,18844,2,lab only,laboratory,29,1,None,False,80,31.33,3,8,24.96,False,None,24.96
+35389,18874,1,imaging,imaging,23,1,None,False,82,541.8,5,6,296.7,False,None,296.7
+35415,18887,1,office visit,office E/M,2,1,None,False,68,276.92,2,6,126.96,False,None,126.96
+35468,18915,1,office visit,office E/M,10,1,25,False,93,394.31,2,9,82.53,False,None,82.53
+35692,19035,1,emergency,emergency E/M,36,1,None,False,57,320.45,4,10,272.6,False,None,272.6
+35693,19035,2,emergency,imaging,16,1,LT,False,57,464.1,4,10,394.8,False,None,394.8
+35840,19107,1,office visit,office E/M,5,1,None,False,41,561.0,8,5,165.0,False,None,165.0
+35841,19107,2,office visit,laboratory,7,1,None,False,41,13.6,8,5,4.0,False,None,4.0
+35842,19107,3,office visit,office E/M,8,1,None,False,41,584.8,8,5,172.0,False,None,172.0
+35843,19107,4,office visit,injection or vaccine,34,1,LT,False,41,217.6,8,5,64.0,False,None,64.0
+36058,19219,1,imaging,imaging,32,1,None,False,119,109.12,1,4,46.72,False,None,46.72
+36430,19399,1,lab only,laboratory,22,1,None,False,74,37.57,4,4,24.82,False,None,24.82
+36431,19399,2,lab only,laboratory,15,1,None,False,74,17.68,4,4,11.68,False,None,11.68
+36583,19483,1,office visit,office E/M,6,1,None,False,69,394.31,2,10,246.28,False,None,246.28
+36584,19483,2,office visit,office E/M,5,1,None,False,69,496.65,2,10,310.2,False,None,310.2
+36774,19588,1,lab only,laboratory,29,1,None,False,67,32.76,5,6,17.94,False,None,17.94
+36990,19706,1,office visit,office E/M,5,1,None,False,25,496.65,2,1,128.7,False,None,128.7
+37063,19741,1,office visit,office E/M,6,1,None,False,38,289.51,4,6,180.78,False,None,180.78
+37064,19741,2,office visit,office E/M,10,1,25,False,38,289.51,4,6,180.78,False,None,180.78
+37065,19741,3,office visit,laboratory,4,1,None,False,38,24.31,4,6,15.18,False,None,15.18
+37066,19741,4,office visit,office E/M,6,1,None,False,38,289.51,4,6,180.78,False,None,180.78
+37067,19741,5,office visit,office E/M,10,1,25,False,38,289.51,4,6,180.78,False,None,180.78
+37175,19793,1,office visit,office E/M,11,1,None,False,54,443.44,3,4,268.64,False,None,268.64
+37176,19793,2,office visit,office E/M,11,1,None,False,54,443.44,3,4,268.64,False,None,268.64
+37177,19793,3,office visit,office E/M,2,1,None,False,54,221.72,3,4,134.32,False,None,134.32
+37230,19820,1,outpatient procedure,procedure,25,1,RT,False,96,2352.9,1,1,538.2,False,None,538.2
+37282,19845,1,lab only,laboratory,4,1,None,False,98,37.51,1,2,23.21,False,None,23.21
+37299,19851,1,telehealth visit,telehealth E/M,14,1,95,False,29,274.04,4,4,181.04,False,None,181.04
+37518,19960,1,imaging,imaging,35,1,None,False,68,617.05,2,9,129.15,False,None,129.15
+37722,20063,1,office visit,office E/M,11,1,None,False,140,627.44,1,3,193.2,False,None,193.2
+38003,20220,1,office visit,office E/M,10,1,25,False,44,446.71,1,3,137.55,False,None,137.55
+38060,20253,1,office visit,injection or vaccine,28,1,None,False,11,86.4,7,6,33.12,False,None,33.12
+38156,20305,1,office visit,office E/M,6,1,None,False,117,468.98,6,2,276.41,False,None,276.41
+38157,20305,2,office visit,office E/M,10,1,25,False,117,468.98,6,2,276.41,False,None,276.41
+38158,20305,3,office visit,laboratory,22,1,None,False,117,60.86,6,2,35.87,False,None,35.87
+38175,20313,1,office visit,office E/M,2,1,None,False,98,313.72,1,1,71.76,False,None,71.76
+38176,20313,2,office visit,laboratory,4,1,None,False,98,37.51,1,1,8.58,False,None,8.58
+38177,20313,3,office visit,office E/M,2,1,None,False,98,313.72,1,1,71.76,False,None,71.76
+38212,20332,1,office visit,office E/M,10,1,25,False,59,468.98,6,9,82.53,False,None,82.53
+38243,20348,1,office visit,office E/M,2,1,None,False,22,231.84,5,1,71.76,False,None,71.76
+38244,20348,2,office visit,office E/M,11,1,None,False,22,463.68,5,1,143.52,False,None,143.52
+38245,20348,3,office visit,office E/M,2,1,None,False,22,231.84,5,1,71.76,False,None,71.76
+38333,20391,1,office visit,office E/M,5,1,None,False,19,562.65,1,9,103.95,False,None,103.95
+38400,20434,1,outpatient procedure,procedure,24,1,None,False,35,552.5,4,6,345.0,False,None,345.0
+38518,20497,1,office visit,office E/M,6,1,None,False,95,445.4,8,10,246.28,False,None,246.28
+38519,20497,2,office visit,office E/M,8,1,None,False,95,584.8,8,10,323.36,False,None,323.36
+38520,20497,3,office visit,laboratory,21,1,None,False,95,34.0,8,10,18.8,False,None,18.8
+38537,20505,1,office visit,office E/M,8,1,None,False,17,615.76,6,8,330.24,False,None,330.24
+38538,20505,2,office visit,office E/M,5,1,None,False,17,590.7,6,8,316.8,False,None,316.8
+38539,20505,3,office visit,office E/M,5,1,None,False,17,590.7,6,8,316.8,False,None,316.8
+38808,20648,1,outpatient procedure,procedure,31,1,RT,False,82,1411.2,5,2,1181.6,False,None,1181.6
+38842,20668,1,office visit,laboratory,22,1,None,False,53,61.2,7,10,31.96,False,None,31.96
+38843,20668,2,office visit,laboratory,4,1,None,False,53,39.6,7,10,20.68,False,None,20.68
+38966,20738,1,office visit,office E/M,8,1,None,False,82,433.44,5,5,172.0,False,None,172.0
+39071,20795,1,lab only,laboratory,29,1,None,False,133,28.73,4,10,24.44,False,None,24.44
+39072,20795,2,lab only,laboratory,15,1,None,False,133,17.68,4,10,15.04,False,None,15.04
+39324,20920,1,physical therapy,therapy,17,1,GP,False,69,316.05,2,8,201.6,False,None,201.6
+39441,20987,1,imaging,imaging,32,1,None,False,122,114.56,6,1,24.96,False,None,24.96
+39442,20987,2,imaging,imaging,23,1,None,False,122,769.7,6,1,167.7,False,None,167.7
+39481,21015,1,office visit,office E/M,11,1,None,False,65,658.72,6,5,184.0,False,None,184.0
+39482,21015,2,office visit,office E/M,8,1,None,False,65,615.76,6,5,172.0,False,None,172.0
+39483,21015,3,office visit,laboratory,4,1,None,False,65,39.38,6,5,11.0,False,None,11.0
+39484,21015,4,office visit,office E/M,2,1,None,False,65,329.36,6,5,92.0,False,None,92.0
+39518,21033,1,imaging,imaging,23,1,None,False,49,731.0,8,6,296.7,False,None,296.7
+39519,21033,2,imaging,imaging,32,1,None,False,49,108.8,8,6,44.16,False,None,44.16
+39520,21033,3,imaging,imaging,16,1,LT,False,49,714.0,8,6,289.8,False,None,289.8
+39569,21057,1,office visit,office E/M,8,1,None,False,87,517.72,2,2,362.92,False,None,362.92
+39570,21057,2,office visit,laboratory,7,1,None,False,87,12.04,2,2,8.44,False,None,8.44
+39571,21057,3,office visit,office E/M,8,1,None,False,87,517.72,2,2,362.92,False,None,362.92
+39728,21145,1,office visit,office E/M,2,1,None,False,129,329.36,6,2,194.12,False,None,194.12
+39729,21145,2,office visit,office E/M,8,1,None,False,129,615.76,6,2,362.92,False,None,362.92
+39730,21145,3,office visit,injection or vaccine,34,1,RT,False,129,229.12,6,2,135.04,False,None,135.04
+39773,21168,1,outpatient procedure,procedure,24,1,None,False,76,900.0,7,1,195.0,False,None,195.0
+39774,21168,2,outpatient procedure,procedure,1,1,None,False,76,1404.0,7,1,304.2,False,None,304.2
+39775,21168,3,outpatient procedure,procedure,1,1,None,False,76,1404.0,7,1,304.2,False,None,304.2
+39857,21215,1,office visit,office E/M,11,1,None,False,123,658.72,6,1,143.52,False,None,143.52
+39864,21220,1,office visit,office E/M,2,1,None,False,50,312.8,8,10,172.96,False,None,172.96
+39865,21220,2,office visit,office E/M,11,1,None,False,50,625.6,8,10,345.92,False,None,345.92
+39866,21220,3,office visit,office E/M,2,1,None,False,50,312.8,8,10,172.96,False,None,172.96
+40111,21347,1,office visit,office E/M,8,1,None,False,104,584.8,8,2,362.92,False,None,362.92
+40112,21347,2,office visit,office E/M,5,1,None,False,104,561.0,8,2,348.15,False,None,348.15
+40113,21347,3,office visit,office E/M,11,1,None,False,104,625.6,8,2,388.24,False,None,388.24
+40114,21347,4,office visit,office E/M,2,1,None,False,104,312.8,8,2,194.12,False,None,194.12
+40176,21376,1,office visit,office E/M,2,1,None,False,99,312.8,8,7,92.92,Pending,None,0.0
+40177,21376,2,office visit,office E/M,11,1,None,False,99,625.6,8,7,185.84,Pending,None,0.0
+40178,21376,3,office visit,office E/M,2,1,None,False,99,312.8,8,7,92.92,Pending,None,0.0
+40224,21400,1,office visit,office E/M,5,1,None,False,54,397.65,3,2,348.15,False,None,348.15
+40439,21514,1,telehealth visit,telehealth E/M,14,1,95,False,134,298.84,3,10,233.12,False,None,233.12
+40440,21514,2,telehealth visit,telehealth E/M,14,1,95,False,134,298.84,3,10,233.12,False,None,233.12
+40647,21630,1,telehealth visit,telehealth E/M,9,1,95,False,106,300.08,1,4,128.48,False,None,128.48
+40648,21630,2,telehealth visit,telehealth E/M,9,1,95,False,106,300.08,1,4,128.48,False,None,128.48
+40699,21659,1,physical therapy,therapy,30,2,GP,False,66,149.42,3,4,90.52,False,None,90.52
+40742,21682,1,office visit,office E/M,11,1,None,False,35,406.64,4,8,353.28,False,None,353.28
+40865,21747,1,office visit,injection or vaccine,34,1,RT,False,46,218.24,1,10,120.32,False,None,120.32
+40866,21747,2,office visit,laboratory,29,1,None,False,46,44.33,1,10,24.44,False,None,24.44
+40921,21778,1,office visit,office E/M,2,1,None,False,99,312.8,8,10,172.96,False,None,172.96
+40940,21791,1,emergency,imaging,23,1,None,False,121,733.15,1,9,135.45,False,None,135.45
+41796,22249,1,office visit,office E/M,10,1,25,False,56,446.71,1,8,251.52,False,None,251.52
+41807,22255,1,office visit,laboratory,21,1,None,False,106,34.1,1,5,10.0,False,None,10.0
+41808,22255,2,office visit,office E/M,5,1,None,False,106,562.65,1,5,165.0,False,None,165.0
+41809,22255,3,office visit,injection or vaccine,28,1,None,False,106,81.84,1,5,24.0,False,None,24.0
+42331,22536,1,telehealth visit,telehealth E/M,14,1,95,False,49,421.6,8,8,238.08,False,None,238.08
+42517,22641,1,office visit,injection or vaccine,34,1,LT,False,115,154.24,3,3,67.2,False,None,67.2
+42518,22641,2,office visit,office E/M,8,1,None,False,115,414.52,3,3,180.6,False,None,180.6
+42671,22724,1,office visit,laboratory,22,1,None,False,118,51.17,2,1,13.26,False,None,13.26
+42672,22724,2,office visit,office E/M,5,1,None,False,118,496.65,2,1,128.7,False,None,128.7
+42673,22724,3,office visit,office E/M,8,1,None,False,118,517.72,2,1,134.16,False,None,134.16
+42761,22776,1,office visit,office E/M,5,1,None,False,135,590.7,6,1,128.7,False,None,128.7
+42762,22776,2,office visit,office E/M,2,1,None,False,135,329.36,6,1,71.76,False,None,71.76
+42845,22819,1,emergency,emergency E/M,36,1,None,False,135,519.1,6,9,91.35,False,None,91.35
+43042,22921,1,outpatient procedure,procedure,31,1,None,True,38,1237.6,4,4,817.6,True,4.0,0.0
+43366,23106,1,emergency,emergency E/M,36,1,None,False,55,349.45,3,10,272.6,False,None,272.6
+43367,23106,2,emergency,laboratory,29,1,None,False,55,31.33,3,10,24.44,False,None,24.44
+43867,23378,1,office visit,office E/M,11,1,None,False,48,463.68,5,5,184.0,False,None,184.0
+44006,23457,1,office visit,laboratory,7,1,None,False,95,13.6,8,5,4.0,False,None,4.0
+44117,23520,1,imaging,imaging,26,1,LT,False,67,95.76,5,8,72.96,False,None,72.96
+44416,23680,1,lab only,laboratory,22,1,None,False,116,60.86,6,8,32.64,False,None,32.64
+44417,23680,2,lab only,laboratory,22,1,None,False,116,60.86,6,8,32.64,False,None,32.64
+44418,23680,3,lab only,laboratory,29,1,None,False,116,46.54,6,8,24.96,False,None,24.96
+44708,23855,1,imaging,imaging,35,1,None,False,133,453.05,4,1,159.9,False,None,159.9
+44959,23990,1,emergency,emergency E/M,20,1,None,False,120,1329.9,1,8,748.8,False,None,748.8
+44960,23990,2,emergency,emergency E/M,20,1,None,False,120,1329.9,1,8,748.8,False,None,748.8
+45042,24032,1,outpatient procedure,laboratory,15,1,None,False,84,28.64,6,2,16.88,False,None,16.88
+45043,24032,2,outpatient procedure,procedure,31,1,RT,False,84,2004.8,6,2,1181.6,False,None,1181.6
+45293,24168,1,office visit,office E/M,11,1,None,False,130,625.6,8,1,143.52,False,None,143.52
+45570,24313,1,office visit,laboratory,21,1,None,False,70,36.0,7,10,18.8,False,None,18.8
+45571,24313,2,office visit,office E/M,11,1,None,False,70,662.4,7,10,345.92,False,None,345.92
+45572,24313,3,office visit,office E/M,6,1,None,False,70,471.6,7,10,246.28,False,None,246.28
+45573,24313,4,office visit,office E/M,2,1,None,False,70,331.2,7,10,172.96,False,None,172.96
+45696,24380,1,office visit,injection or vaccine,27,1,None,False,75,105.84,5,8,80.64,False,None,80.64
+45697,24380,2,office visit,office E/M,5,1,None,False,75,415.8,5,8,316.8,False,None,316.8
+46178,24639,1,imaging,imaging,23,1,None,False,69,647.15,2,3,225.75,False,None,225.75
+46179,24639,2,imaging,imaging,16,1,None,True,69,632.1,2,3,220.5,True,4.0,0.0
+46180,24639,3,imaging,imaging,35,1,None,False,69,617.05,2,3,215.25,False,None,215.25
+46389,24761,1,imaging,imaging,23,1,None,False,18,774.0,7,9,135.45,False,None,135.45
+46407,24771,1,emergency,laboratory,22,1,None,False,63,40.97,3,9,10.71,False,None,10.71
+46408,24771,2,emergency,imaging,16,1,LT,False,63,506.1,3,9,132.3,False,None,132.3
+46688,24925,1,office visit,office E/M,2,1,None,False,20,276.92,2,4,134.32,False,None,134.32
+47354,25290,1,imaging,imaging,26,1,LT,False,68,114.38,2,1,29.64,False,None,29.64
+47629,25428,1,office visit,laboratory,22,1,None,False,121,57.97,1,8,32.64,False,None,32.64
+47630,25428,2,office visit,office E/M,11,1,None,False,121,627.44,1,8,353.28,False,None,353.28
+47649,25438,1,emergency,imaging,23,1,None,False,79,769.7,6,10,404.2,False,None,404.2
+47650,25438,2,emergency,emergency E/M,20,1,None,False,79,1396.2,6,10,733.2,False,None,733.2
+47849,25546,1,outpatient procedure,procedure,25,1,LT,False,95,2346.0,8,1,538.2,False,None,538.2
+47919,25580,1,office visit,laboratory,21,1,None,False,130,34.0,8,8,19.2,False,None,19.2
+47920,25580,2,office visit,office E/M,8,1,None,False,130,584.8,8,8,330.24,False,None,330.24
+48303,25787,1,telehealth visit,telehealth E/M,9,1,95,False,63,212.08,3,4,128.48,False,None,128.48
+48304,25787,2,telehealth visit,telehealth E/M,14,1,95,False,63,298.84,3,4,181.04,False,None,181.04
+48305,25787,3,telehealth visit,telehealth E/M,9,1,95,False,63,212.08,3,4,128.48,False,None,128.48
+48306,25787,4,telehealth visit,telehealth E/M,9,1,None,True,63,212.08,3,4,128.48,True,4.0,0.0
+48307,25787,5,telehealth visit,telehealth E/M,14,1,95,False,63,298.84,3,4,181.04,False,None,181.04
+48944,26123,1,office visit,office E/M,8,1,None,False,129,615.76,6,10,323.36,False,None,323.36
+48945,26123,2,office visit,office E/M,8,1,None,False,129,615.76,6,10,323.36,False,None,323.36
+49317,26329,1,physical therapy,therapy,33,1,GP,False,24,87.29,2,1,22.62,False,None,22.62
+49318,26329,2,physical therapy,therapy,17,1,GP,False,24,316.05,2,1,81.9,False,None,81.9
+49398,26367,1,office visit,office E/M,10,1,25,False,62,289.51,4,7,132.31,False,None,132.31
+49690,26508,1,imaging,imaging,35,1,None,False,18,738.0,7,10,385.4,False,None,385.4
+49777,26549,1,physical therapy,therapy,17,1,GP,False,119,358.05,1,9,66.15,False,None,66.15
+50080,26710,1,office visit,office E/M,5,1,None,False,104,561.0,8,1,128.7,False,None,128.7
+50118,26731,1,lab only,laboratory,7,1,None,False,38,8.84,4,8,7.68,False,None,7.68
+50119,26731,2,lab only,laboratory,22,1,None,False,38,37.57,4,8,32.64,False,None,32.64
+50120,26731,3,lab only,laboratory,22,1,None,False,38,37.57,4,8,32.64,False,None,32.64
+50121,26731,4,lab only,laboratory,15,1,None,False,38,17.68,4,8,15.36,False,None,15.36
+50363,26856,1,office visit,office E/M,5,1,None,False,126,415.8,5,9,103.95,False,None,103.95
+50364,26856,2,office visit,office E/M,11,1,None,False,126,463.68,5,9,115.92,False,None,115.92
+50397,26874,1,physical therapy,therapy,33,4,GP,False,96,395.56,1,7,117.16,False,None,117.16
+50444,26901,1,office visit,office E/M,5,1,None,False,28,397.65,3,2,348.15,False,None,348.15
+50536,26954,1,office visit,office E/M,10,1,25,False,107,445.4,8,4,191.26,False,None,191.26
+50537,26954,2,office visit,laboratory,4,1,None,False,107,37.4,8,4,16.06,False,None,16.06
+50702,27042,1,emergency,emergency E/M,20,1,None,False,12,1404.0,7,7,393.9,False,None,393.9
+50853,27136,1,outpatient procedure,procedure,25,1,RT,False,80,1662.9,3,2,1455.9,False,None,1455.9
+50891,27157,1,physical therapy,therapy,30,1,GP,False,73,105.71,1,6,42.78,False,None,42.78
+50892,27157,2,physical therapy,therapy,17,1,GP,False,73,358.05,1,6,144.9,False,None,144.9
+50904,27166,1,office visit,laboratory,4,1,None,False,98,37.51,1,9,6.93,False,None,6.93
+50905,27166,2,office visit,laboratory,4,1,None,False,98,37.51,1,9,6.93,False,None,6.93
+51056,27243,1,emergency,emergency E/M,19,1,None,False,15,820.8,7,10,428.64,False,None,428.64
+51057,27243,2,emergency,imaging,23,1,None,False,15,774.0,7,10,404.2,False,None,404.2
+51058,27243,3,emergency,emergency E/M,20,1,None,False,15,1404.0,7,10,733.2,False,None,733.2
+51059,27243,4,emergency,emergency E/M,36,1,None,False,15,522.0,7,10,272.6,False,None,272.6
+51297,27384,1,office visit,office E/M,11,1,None,False,41,625.6,8,7,185.84,False,None,185.84
+51435,27452,1,office visit,office E/M,2,1,None,False,65,329.36,6,6,126.96,False,None,126.96
+51663,27567,1,office visit,injection or vaccine,27,1,None,False,139,126.42,2,1,32.76,False,None,32.76
+51950,27713,1,physical therapy,therapy,30,2,GP,False,32,211.42,1,10,116.56,False,None,116.56
+51951,27713,2,physical therapy,therapy,33,3,GP,False,32,296.67,1,10,163.56,False,None,163.56
+52106,27803,1,office visit,laboratory,29,1,None,False,90,32.76,5,5,13.0,False,None,13.0
+52207,27858,1,lab only,laboratory,21,1,None,False,122,35.8,6,6,13.8,False,None,13.8
+52281,27899,1,office visit,office E/M,5,1,None,False,50,561.0,8,4,240.9,False,None,240.9
+52357,27940,1,emergency,emergency E/M,36,1,None,False,68,436.45,2,9,91.35,False,None,91.35
+52879,28205,1,office visit,office E/M,8,1,None,False,58,433.44,5,7,173.72,False,None,173.72
+52880,28205,2,office visit,office E/M,6,1,None,False,58,330.12,5,7,132.31,False,None,132.31
+53795,28674,1,office visit,office E/M,10,1,None,True,94,471.6,7,7,132.31,True,4.0,0.0
+53877,28714,1,lab only,laboratory,29,1,None,False,70,46.8,7,5,13.0,False,None,13.0
+53878,28714,2,lab only,laboratory,21,1,None,False,70,36.0,7,5,10.0,False,None,10.0
+54074,28815,1,office visit,office E/M,8,1,None,False,63,414.52,3,4,251.12,False,None,251.12
+54384,28971,1,physical therapy,therapy,30,1,None,True,55,74.71,3,4,45.26,True,4.0,0.0
+54454,29010,1,office visit,office E/M,10,1,25,False,59,468.98,6,6,180.78,False,None,180.78
+54455,29010,2,office visit,office E/M,8,1,None,False,59,615.76,6,6,237.36,False,None,237.36
+54556,29067,1,office visit,office E/M,10,1,25,False,65,468.98,6,7,132.31,False,None,132.31
+54715,29150,1,telehealth visit,telehealth E/M,14,1,95,False,115,298.84,3,3,130.2,False,None,130.2
+54716,29150,2,telehealth visit,telehealth E/M,9,1,95,False,115,212.08,3,3,92.4,False,None,92.4
+54717,29151,1,lab only,laboratory,21,1,None,False,49,34.0,8,6,13.8,False,None,13.8
+54718,29151,2,lab only,laboratory,22,1,None,False,49,57.8,8,6,23.46,False,None,23.46
+54719,29151,3,lab only,laboratory,7,1,None,False,49,13.6,8,6,5.52,False,None,5.52
+54938,29277,1,lab only,laboratory,15,1,None,False,31,19.28,3,9,5.04,False,None,5.04
+54939,29277,2,lab only,laboratory,4,1,None,False,31,26.51,3,9,6.93,False,None,6.93
+55032,29330,1,lab only,laboratory,29,1,None,False,11,46.8,7,9,8.19,False,None,8.19
+55054,29345,1,outpatient procedure,procedure,31,1,RT,False,76,2016.0,7,6,772.8,False,None,772.8
+55160,29403,1,lab only,laboratory,4,1,None,False,46,37.51,1,5,11.0,False,None,11.0
+55203,29421,1,telehealth visit,telehealth E/M,9,1,95,False,41,299.2,8,9,55.44,False,None,55.44
+55204,29421,2,telehealth visit,telehealth E/M,14,1,95,False,41,421.6,8,9,78.12,False,None,78.12
+55205,29421,3,telehealth visit,telehealth E/M,14,1,95,False,41,421.6,8,9,78.12,False,None,78.12
+55206,29421,4,telehealth visit,telehealth E/M,14,1,95,False,41,421.6,8,9,78.12,False,None,78.12
+55283,29463,1,office visit,office E/M,5,1,None,False,13,590.7,6,8,316.8,False,None,316.8
+55284,29463,2,office visit,office E/M,11,1,None,False,13,658.72,6,8,353.28,False,None,353.28
+55293,29467,1,office visit,office E/M,8,1,None,False,99,584.8,8,9,108.36,False,None,108.36
+55518,29593,1,lab only,laboratory,21,1,None,False,100,34.0,8,1,7.8,False,None,7.8
+55785,29729,1,office visit,injection or vaccine,34,1,RT,False,70,230.4,7,6,88.32,False,None,88.32
+56199,29948,1,office visit,office E/M,2,1,None,False,92,276.92,2,4,134.32,False,None,134.32
+56200,29948,2,office visit,laboratory,4,1,None,False,92,33.11,2,4,16.06,False,None,16.06
+56519,30107,1,office visit,office E/M,2,1,None,False,99,312.8,8,1,71.76,False,None,71.76
+56630,30163,1,office visit,office E/M,6,1,None,False,120,446.71,1,7,132.31,False,None,132.31
+56631,30163,2,office visit,office E/M,8,1,None,False,120,586.52,1,7,173.72,False,None,173.72
+56632,30163,3,office visit,office E/M,11,1,None,False,120,627.44,1,7,185.84,False,None,185.84
+56697,30196,1,office visit,office E/M,11,1,None,False,140,627.44,1,7,185.84,False,None,185.84
+57292,30485,1,office visit,office E/M,10,1,25,False,122,468.98,6,8,251.52,False,None,251.52
+57293,30485,2,office visit,laboratory,29,1,None,False,122,46.54,6,8,24.96,False,None,24.96
+57726,30718,1,office visit,office E/M,8,1,None,False,81,380.12,4,7,173.72,False,None,173.72
+57853,30787,1,lab only,laboratory,29,1,None,False,51,46.8,7,9,8.19,False,None,8.19
+57898,30814,1,imaging,imaging,32,1,None,False,86,109.12,1,3,33.6,False,None,33.6
+57899,30814,2,imaging,imaging,35,1,None,False,86,699.05,1,3,215.25,False,None,215.25
+58245,31014,1,office visit,office E/M,8,1,None,False,93,517.72,2,5,172.0,False,None,172.0
+58246,31014,2,office visit,injection or vaccine,28,1,None,False,93,72.24,2,5,24.0,False,None,24.0
+58247,31014,3,office visit,laboratory,29,1,None,False,93,39.13,2,5,13.0,False,None,13.0
+58269,31025,1,lab only,laboratory,22,1,None,False,115,40.97,3,10,31.96,False,None,31.96
+58270,31025,2,lab only,laboratory,4,1,None,False,115,26.51,3,10,20.68,False,None,20.68
+58386,31082,1,office visit,injection or vaccine,27,1,None,False,101,151.2,7,5,42.0,False,None,42.0
+58387,31082,2,office visit,laboratory,7,1,None,False,101,14.4,7,5,4.0,False,None,4.0
+58536,31167,1,telehealth visit,telehealth E/M,9,1,95,False,140,300.08,1,6,121.44,False,None,121.44
+58537,31167,2,telehealth visit,telehealth E/M,14,1,95,False,140,422.84,1,6,171.12,False,None,171.12
+58587,31197,1,office visit,office E/M,10,1,None,True,56,446.71,1,10,246.28,True,4.0,0.0
+58667,31244,1,office visit,laboratory,21,1,None,False,37,25.2,5,5,10.0,False,None,10.0
+58712,31266,1,outpatient procedure,procedure,1,1,None,False,69,1173.9,2,1,304.2,False,None,304.2
+58745,31282,1,office visit,office E/M,5,1,None,False,69,496.65,2,6,227.7,False,None,227.7
+58746,31282,2,office visit,injection or vaccine,34,1,LT,False,69,192.64,2,6,88.32,False,None,88.32
+58747,31282,3,office visit,office E/M,10,1,25,False,69,394.31,2,6,180.78,False,None,180.78
+58748,31282,4,office visit,injection or vaccine,28,1,None,False,69,72.24,2,6,33.12,False,None,33.12
+58749,31282,5,office visit,laboratory,4,1,None,False,69,33.11,2,6,15.18,False,None,15.18
+58989,31410,1,emergency,imaging,32,1,None,False,29,70.72,4,10,60.16,False,None,60.16
+59071,31456,1,office visit,office E/M,5,1,None,False,113,562.65,1,8,316.8,False,None,316.8
+59072,31456,2,office visit,laboratory,15,1,None,False,113,27.28,1,8,15.36,False,None,15.36
+59207,31530,1,office visit,office E/M,6,1,None,False,49,445.4,8,4,191.26,False,None,191.26
+59365,31614,1,emergency,imaging,18,1,None,False,13,1038.2,6,9,182.7,False,None,182.7
+59737,31825,1,outpatient procedure,procedure,31,1,RT,False,46,1909.6,1,9,352.8,False,None,352.8
+59738,31825,2,outpatient procedure,procedure,25,1,LT,False,46,2352.9,1,9,434.7,False,None,434.7
+60116,32041,1,emergency,imaging,32,1,None,False,97,115.2,7,7,32.32,False,None,32.32
+60259,32125,1,lab only,laboratory,29,1,None,False,91,28.73,4,9,8.19,False,None,8.19
+60260,32125,2,lab only,laboratory,4,1,None,False,91,24.31,4,9,6.93,False,None,6.93
+60384,32189,1,telehealth visit,telehealth E/M,14,1,95,False,49,421.6,8,7,125.24,False,None,125.24
+60578,32291,1,office visit,office E/M,2,1,None,False,15,331.2,7,4,134.32,False,None,134.32
+60626,32325,1,office visit,office E/M,11,1,None,False,22,463.68,5,6,253.92,False,None,253.92
+60627,32325,2,office visit,office E/M,6,1,None,False,22,330.12,5,6,180.78,False,None,180.78
+60726,32376,1,imaging,imaging,26,1,LT,False,52,129.58,1,6,52.44,False,None,52.44
+60742,32390,1,lab only,laboratory,21,1,None,False,88,35.8,6,9,6.3,False,None,6.3
+61028,32549,1,imaging,imaging,16,1,None,True,136,632.1,2,6,289.8,True,4.0,0.0
+61149,32611,1,office visit,office E/M,10,1,25,False,31,315.71,3,5,131.0,False,None,131.0
+61157,32616,1,lab only,laboratory,4,1,None,False,57,24.31,4,9,6.93,False,None,6.93
+61158,32616,2,lab only,laboratory,15,1,None,False,57,17.68,4,9,5.04,False,None,5.04
+61159,32616,3,lab only,laboratory,29,1,None,False,57,28.73,4,9,8.19,False,None,8.19
+61213,32648,1,office visit,office E/M,8,1,None,False,33,619.2,7,6,237.36,False,None,237.36
+61214,32648,2,office visit,office E/M,8,1,None,False,33,619.2,7,6,237.36,False,None,237.36
+61285,32681,1,telehealth visit,telehealth E/M,14,1,95,False,89,274.04,4,8,238.08,False,None,238.08
+61358,32721,1,physical therapy,therapy,33,2,GP,False,109,139.78,3,4,84.68,False,None,84.68
+61359,32721,2,physical therapy,therapy,17,1,None,True,109,253.05,3,4,153.3,True,4.0,0.0
+61360,32721,3,physical therapy,therapy,17,1,GP,False,109,253.05,3,4,153.3,False,None,153.3
+61361,32721,4,physical therapy,therapy,30,2,GP,False,109,149.42,3,4,90.52,False,None,90.52
+61362,32721,5,physical therapy,therapy,17,1,GP,False,109,253.05,3,4,153.3,False,None,153.3
+61363,32721,6,physical therapy,therapy,17,1,GP,False,109,253.05,3,4,153.3,False,None,153.3
+61745,32916,1,office visit,office E/M,11,1,None,False,43,658.72,6,1,143.52,False,None,143.52
+61846,32971,1,office visit,office E/M,5,1,None,False,131,364.65,4,7,166.65,False,None,166.65
+62261,33196,1,office visit,office E/M,10,1,None,True,89,289.51,4,6,180.78,True,4.0,0.0
+62306,33217,1,physical therapy,therapy,17,1,GP,False,107,357.0,8,8,201.6,False,None,201.6
+62307,33217,2,physical therapy,therapy,17,1,GP,False,107,357.0,8,8,201.6,False,None,201.6
+62450,33293,1,office visit,office E/M,10,1,25,False,26,315.71,3,6,180.78,False,None,180.78
+62580,33368,1,office visit,office E/M,5,1,None,False,140,562.65,1,9,103.95,False,None,103.95
+62606,33382,1,office visit,office E/M,10,1,None,True,75,330.12,5,2,276.41,True,4.0,0.0
+62933,33558,1,physical therapy,therapy,33,3,GP,False,116,311.46,6,5,87.0,False,None,87.0
+62934,33558,2,physical therapy,therapy,17,1,GP,False,116,375.9,6,5,105.0,False,None,105.0
+62988,33587,1,telehealth visit,telehealth E/M,9,1,95,False,106,300.08,1,9,55.44,False,None,55.44
+63014,33601,1,office visit,office E/M,8,1,None,False,20,517.72,2,10,323.36,False,None,323.36
+63132,33659,1,office visit,office E/M,11,1,None,False,87,553.84,2,7,185.84,False,None,185.84
+63204,33695,1,office visit,office E/M,6,1,None,False,82,330.12,5,9,82.53,False,None,82.53
+63205,33695,2,office visit,office E/M,2,1,None,False,82,231.84,5,9,57.96,False,None,57.96
+63583,33886,1,outpatient procedure,laboratory,29,1,None,False,85,31.33,3,7,13.13,False,None,13.13
+63590,33891,1,telehealth visit,telehealth E/M,14,1,95,False,14,274.04,4,8,238.08,False,None,238.08
+63591,33891,2,telehealth visit,telehealth E/M,14,1,95,False,14,274.04,4,8,238.08,False,None,238.08
+63592,33891,3,telehealth visit,telehealth E/M,14,1,95,False,14,274.04,4,8,238.08,False,None,238.08
+63634,33919,1,office visit,office E/M,2,1,None,False,122,329.36,6,8,176.64,False,None,176.64
+63708,33959,1,lab only,laboratory,15,1,None,False,140,27.28,1,7,8.08,False,None,8.08
+63709,33959,2,lab only,laboratory,21,1,None,False,140,34.1,1,7,10.1,False,None,10.1
+63710,33959,3,lab only,laboratory,29,1,None,False,140,44.33,1,7,13.13,False,None,13.13
+63924,34065,1,office visit,office E/M,10,1,25,False,96,446.71,1,1,102.18,False,None,102.18
+64137,34181,1,office visit,laboratory,29,1,None,False,73,44.33,1,6,17.94,False,None,17.94
+64489,34360,1,telehealth visit,telehealth E/M,14,1,95,False,32,422.84,1,2,261.64,False,None,261.64
+64490,34360,2,telehealth visit,telehealth E/M,14,1,95,False,32,422.84,1,2,261.64,False,None,261.64
+64491,34360,3,telehealth visit,telehealth E/M,14,1,95,False,32,422.84,1,2,261.64,False,None,261.64
+64540,34385,1,office visit,office E/M,2,1,None,False,126,231.84,5,8,176.64,False,None,176.64
+64588,34419,1,telehealth visit,telehealth E/M,14,1,95,False,93,373.24,2,10,233.12,False,None,233.12
+64710,34479,1,outpatient procedure,procedure,31,1,LT,False,98,1909.6,1,5,560.0,False,None,560.0
+64711,34479,2,outpatient procedure,procedure,1,1,None,False,98,1329.9,1,5,390.0,False,None,390.0
+64712,34479,3,outpatient procedure,procedure,1,1,None,False,98,1329.9,1,5,390.0,False,None,390.0
+64818,34540,1,emergency,emergency E/M,36,1,None,False,89,320.45,4,9,91.35,False,None,91.35
+65574,34956,1,lab only,laboratory,21,1,None,False,95,34.0,8,3,10.5,False,None,10.5
+65605,34970,1,office visit,office E/M,8,1,None,False,49,584.8,8,1,134.16,False,None,134.16
+65606,34970,2,office visit,office E/M,8,1,None,False,49,584.8,8,1,134.16,False,None,134.16
+65780,35066,1,office visit,office E/M,2,1,None,False,135,329.36,6,7,92.92,False,None,92.92
+65781,35066,2,office visit,office E/M,6,1,None,False,135,468.98,6,7,132.31,False,None,132.31
+65894,35130,1,office visit,office E/M,2,1,None,False,61,231.84,5,7,92.92,False,None,92.92
+65899,35134,1,physical therapy,therapy,30,3,GP,False,127,224.13,3,5,93.0,False,None,93.0
+65900,35134,2,physical therapy,therapy,17,1,GP,False,127,253.05,3,5,105.0,False,None,105.0
+65901,35134,3,physical therapy,therapy,30,3,GP,False,127,224.13,3,5,93.0,False,None,93.0
+65902,35134,4,physical therapy,therapy,33,5,GP,False,127,349.45,3,5,145.0,False,None,145.0
+66253,35332,1,imaging,imaging,16,1,None,True,138,756.0,7,1,163.8,True,4.0,0.0
+67054,35757,1,office visit,laboratory,7,1,None,False,99,13.6,8,4,5.84,False,None,5.84
+67158,35808,1,office visit,laboratory,7,1,None,False,139,12.04,2,3,4.2,False,None,4.2
+67159,35808,2,office visit,office E/M,5,1,None,False,139,496.65,2,3,173.25,False,None,173.25
+67160,35808,3,office visit,office E/M,11,1,None,False,139,553.84,2,3,193.2,False,None,193.2
+67161,35808,4,office visit,laboratory,29,1,None,False,139,39.13,2,3,13.65,False,None,13.65
+67191,35823,1,imaging,imaging,18,1,None,False,45,640.9,4,6,400.2,False,None,400.2
+67486,35984,1,telehealth visit,telehealth E/M,14,1,95,False,114,298.84,3,7,125.24,False,None,125.24
+67649,36063,1,office visit,office E/M,5,1,None,False,110,364.65,4,4,240.9,False,None,240.9
+67650,36063,2,office visit,injection or vaccine,34,1,LT,False,110,141.44,4,4,93.44,False,None,93.44
+67800,36146,1,office visit,office E/M,6,1,None,False,137,289.51,4,5,131.0,False,None,131.0
+67807,36150,1,office visit,office E/M,8,1,None,False,125,615.76,6,1,134.16,False,None,134.16
+67808,36150,2,office visit,office E/M,2,1,None,False,125,329.36,6,1,71.76,False,None,71.76
+67809,36150,3,office visit,office E/M,11,1,None,False,125,658.72,6,1,143.52,False,None,143.52
+67942,36234,1,telehealth visit,telehealth E/M,9,1,95,False,109,212.08,3,9,55.44,False,None,55.44
+68000,36266,1,telehealth visit,telehealth E/M,14,1,95,False,76,446.4,7,4,181.04,False,None,181.04
+68001,36266,2,telehealth visit,telehealth E/M,14,1,95,False,76,446.4,7,4,181.04,False,None,181.04
+68496,36538,1,office visit,office E/M,6,1,None,False,92,394.31,2,10,246.28,False,None,246.28
+68702,36644,1,office visit,office E/M,2,1,None,False,25,276.92,2,1,71.76,False,None,71.76
+68703,36644,2,office visit,injection or vaccine,28,1,None,False,25,72.24,2,1,18.72,False,None,18.72
+68826,36707,1,physical therapy,therapy,33,2,GP,False,37,146.16,5,10,109.04,False,None,109.04
+68907,36746,1,lab only,laboratory,4,1,None,False,95,37.4,8,3,11.55,False,None,11.55
+69015,36799,1,physical therapy,therapy,33,1,GP,False,130,98.6,8,8,55.68,False,None,55.68
+69016,36799,2,physical therapy,therapy,17,1,GP,False,130,357.0,8,8,201.6,False,None,201.6
+69035,36810,1,lab only,laboratory,4,1,None,False,69,33.11,2,4,16.06,False,None,16.06
+69036,36810,2,lab only,laboratory,21,1,None,False,69,30.1,2,4,14.6,False,None,14.6
+69204,36890,1,telehealth visit,telehealth E/M,9,1,95,False,95,299.2,8,1,68.64,False,None,68.64
+69539,37067,1,lab only,laboratory,4,1,None,False,126,27.72,5,2,23.21,False,None,23.21
+69546,37071,1,office visit,office E/M,8,1,None,False,95,584.8,8,4,251.12,False,None,251.12
+69566,37083,1,lab only,laboratory,7,1,None,False,18,14.4,7,6,5.52,False,None,5.52
+69587,37093,1,office visit,office E/M,8,1,None,False,42,517.72,2,6,237.36,False,None,237.36
+69588,37093,2,office visit,office E/M,8,1,None,False,42,517.72,2,6,237.36,False,None,237.36
+69711,37162,1,telehealth visit,telehealth E/M,9,1,95,False,51,316.8,7,6,121.44,False,None,121.44
+69725,37171,1,office visit,office E/M,10,1,25,False,1,446.71,1,1,102.18,False,None,102.18
+69746,37182,1,emergency,emergency E/M,36,1,None,False,68,436.45,2,1,113.1,False,None,113.1
+69747,37182,2,emergency,emergency E/M,19,1,None,False,68,686.28,2,1,177.84,False,None,177.84
+69790,37208,1,lab only,laboratory,4,1,None,False,66,26.51,3,6,15.18,False,None,15.18
+69808,37218,1,office visit,laboratory,4,1,None,False,26,26.51,3,6,15.18,False,None,15.18
+69809,37218,2,office visit,office E/M,5,1,None,False,26,397.65,3,6,227.7,False,None,227.7
+69810,37218,3,office visit,laboratory,21,1,None,False,26,24.1,3,6,13.8,False,None,13.8
+69910,37270,1,office visit,laboratory,15,1,None,False,24,24.08,2,1,6.24,False,None,6.24
+69911,37270,2,office visit,office E/M,8,1,None,False,24,517.72,2,1,134.16,False,None,134.16
+69912,37270,3,office visit,injection or vaccine,28,1,None,False,24,72.24,2,1,18.72,False,None,18.72
+70050,37336,1,outpatient procedure,procedure,12,1,None,False,30,1656.0,7,4,671.6,False,None,671.6
+70051,37336,2,outpatient procedure,procedure,24,1,None,False,30,900.0,7,4,365.0,False,None,365.0
+70052,37336,3,outpatient procedure,procedure,31,1,None,True,30,2016.0,7,4,817.6,True,4.0,0.0
+70118,37376,1,office visit,office E/M,10,1,25,False,12,471.6,7,9,82.53,False,None,82.53
+70652,37639,1,physical therapy,therapy,30,3,GP,False,92,279.93,2,10,174.84,False,None,174.84
+70653,37639,2,physical therapy,therapy,17,1,GP,False,92,316.05,2,10,197.4,False,None,197.4
+70654,37639,3,physical therapy,therapy,30,3,GP,False,92,279.93,2,10,174.84,False,None,174.84
+70655,37639,4,physical therapy,therapy,30,4,GP,False,92,373.24,2,10,233.12,False,None,233.12
+70776,37707,1,office visit,injection or vaccine,34,1,RT,False,1,218.24,1,3,67.2,False,None,67.2
+71088,37865,1,imaging,imaging,32,1,None,False,108,77.12,3,10,60.16,False,None,60.16
+71268,37956,1,office visit,office E/M,8,1,None,False,20,517.72,2,6,237.36,False,None,237.36
+71371,38013,1,office visit,office E/M,6,1,None,False,34,468.98,6,7,132.31,False,None,132.31
+71502,38084,1,imaging,imaging,32,1,None,False,137,70.72,4,5,32.0,False,None,32.0
+71797,38238,1,office visit,office E/M,5,1,None,False,135,590.7,6,3,173.25,False,None,173.25
+71805,38244,1,office visit,office E/M,11,1,None,False,90,463.68,5,4,268.64,False,None,268.64
+71806,38244,2,office visit,office E/M,8,1,None,False,90,433.44,5,4,251.12,False,None,251.12
+71807,38244,3,office visit,injection or vaccine,34,1,LT,False,90,161.28,5,4,93.44,False,None,93.44
+71808,38245,1,lab only,laboratory,29,1,None,False,41,44.2,8,4,18.98,False,None,18.98
+71809,38245,2,lab only,laboratory,21,1,None,False,41,34.0,8,4,14.6,False,None,14.6
+71810,38245,3,lab only,laboratory,4,1,None,False,41,37.4,8,4,16.06,False,None,16.06
+71811,38245,4,lab only,laboratory,22,1,None,False,41,57.8,8,4,24.82,False,None,24.82
+71915,38296,1,office visit,office E/M,5,1,None,False,70,594.0,7,6,227.7,False,None,227.7
+72274,38484,1,physical therapy,therapy,33,2,GP,False,62,128.18,4,4,84.68,False,None,84.68
+72275,38484,2,physical therapy,therapy,30,3,GP,False,62,205.53,4,4,135.78,False,None,135.78
+72276,38484,3,physical therapy,therapy,17,1,GP,False,62,232.05,4,4,153.3,False,None,153.3
+72277,38484,4,physical therapy,therapy,33,2,GP,False,62,128.18,4,4,84.68,False,None,84.68
+72278,38484,5,physical therapy,therapy,17,1,GP,False,62,232.05,4,4,153.3,False,None,153.3
+72281,38486,1,telehealth visit,telehealth E/M,9,1,95,False,23,212.08,3,8,168.96,False,None,168.96
+72282,38486,2,telehealth visit,telehealth E/M,9,1,95,False,23,212.08,3,8,168.96,False,None,168.96
+72283,38486,3,telehealth visit,telehealth E/M,14,1,95,False,23,298.84,3,8,238.08,False,None,238.08
+72287,38489,1,telehealth visit,telehealth E/M,14,1,95,False,35,274.04,4,8,238.08,False,None,238.08
+72586,38645,1,lab only,laboratory,29,1,None,False,65,46.54,6,10,24.44,False,None,24.44
+72587,38645,2,lab only,laboratory,15,1,None,False,65,28.64,6,10,15.04,False,None,15.04
+72588,38645,3,lab only,laboratory,21,1,None,False,65,35.8,6,10,18.8,False,None,18.8
+72589,38645,4,lab only,laboratory,29,1,None,False,65,46.54,6,10,24.44,False,None,24.44
+72590,38645,5,lab only,laboratory,22,1,None,False,65,60.86,6,10,31.96,False,None,31.96
+72591,38645,6,lab only,laboratory,4,1,None,False,65,39.38,6,10,20.68,False,None,20.68
+72592,38645,7,lab only,laboratory,15,1,None,False,65,28.64,6,10,15.04,False,None,15.04
+72593,38645,8,lab only,laboratory,7,1,None,False,65,14.32,6,10,7.52,False,None,7.52
+72885,38788,1,outpatient procedure,laboratory,22,1,None,False,49,57.8,8,10,31.96,False,None,31.96
+72892,38791,1,telehealth visit,telehealth E/M,14,1,95,False,100,421.6,8,1,96.72,False,None,96.72
+72963,38826,1,outpatient procedure,procedure,25,1,LT,False,50,2346.0,8,9,434.7,False,None,434.7
+73347,39039,1,office visit,office E/M,6,1,None,False,37,330.12,5,6,180.78,False,None,180.78
+73348,39039,2,office visit,office E/M,11,1,None,False,37,463.68,5,6,253.92,False,None,253.92
+73349,39039,3,office visit,office E/M,11,1,None,False,37,463.68,5,6,253.92,False,None,253.92
+73350,39039,4,office visit,office E/M,2,1,None,False,37,231.84,5,6,126.96,False,None,126.96
+73604,39170,1,office visit,office E/M,2,1,None,False,32,313.72,1,4,134.32,False,None,134.32
+73665,39210,1,office visit,office E/M,5,1,None,False,92,496.65,2,10,310.2,False,None,310.2
+73807,39285,1,office visit,office E/M,8,1,None,False,121,586.52,1,5,172.0,False,None,172.0
+73808,39285,2,office visit,office E/M,8,1,None,False,121,586.52,1,5,172.0,False,None,172.0
+73809,39285,3,office visit,office E/M,10,1,None,True,121,446.71,1,5,131.0,True,4.0,0.0
+73922,39338,1,emergency,imaging,23,1,None,False,97,774.0,7,8,412.8,False,None,412.8
+74025,39394,1,office visit,laboratory,7,1,None,False,118,12.04,2,1,3.12,False,None,3.12
+74056,39410,1,telehealth visit,telehealth E/M,14,1,95,False,136,373.24,2,8,238.08,False,None,238.08
+74057,39410,2,telehealth visit,telehealth E/M,9,1,95,False,136,264.88,2,8,168.96,False,None,168.96
+74080,39422,1,office visit,laboratory,29,1,None,False,42,39.13,2,4,18.98,False,None,18.98
+74081,39422,2,office visit,laboratory,15,1,None,False,42,24.08,2,4,11.68,False,None,11.68
+74082,39422,3,office visit,office E/M,10,1,25,False,42,394.31,2,4,191.26,False,None,191.26
+74083,39422,4,office visit,office E/M,5,1,None,False,42,496.65,2,4,240.9,False,None,240.9
+74110,39438,1,imaging,imaging,3,1,None,False,103,406.35,2,9,85.05,False,None,85.05
+74152,39466,1,office visit,office E/M,11,1,None,False,85,443.44,3,4,268.64,False,None,268.64
+74153,39466,2,office visit,office E/M,6,1,None,False,85,315.71,3,4,191.26,False,None,191.26
+74409,39590,1,imaging,imaging,32,1,None,False,21,109.12,1,1,24.96,False,None,24.96
+74410,39590,2,imaging,imaging,26,1,LT,False,21,129.58,1,1,29.64,False,None,29.64
+74528,39645,1,imaging,imaging,35,1,None,False,127,494.05,3,6,282.9,False,None,282.9
+74529,39645,2,imaging,imaging,32,1,None,False,127,77.12,3,6,44.16,False,None,44.16
+74530,39645,3,imaging,imaging,32,1,None,False,127,77.12,3,6,44.16,False,None,44.16
+74531,39645,4,imaging,imaging,16,1,LT,False,127,506.1,3,6,289.8,False,None,289.8
+74591,39677,1,office visit,office E/M,6,1,None,False,18,471.6,7,5,131.0,False,None,131.0
+74617,39689,1,outpatient procedure,procedure,31,1,RT,False,104,1904.0,8,2,1181.6,False,None,1181.6
+74782,39764,1,imaging,imaging,16,1,RT,False,122,751.8,6,6,289.8,False,None,289.8
+74864,39811,1,outpatient procedure,procedure,24,1,None,False,103,752.5,2,3,262.5,False,None,262.5
+74865,39811,2,outpatient procedure,procedure,25,1,LT,False,103,2076.9,2,3,724.5,False,None,724.5
+74932,39849,1,telehealth visit,telehealth E/M,9,1,95,False,50,299.2,8,8,168.96,False,None,168.96
+74952,39859,1,office visit,office E/M,5,1,None,False,56,562.65,1,10,310.2,False,None,310.2
+75110,39945,1,office visit,laboratory,21,1,None,False,130,34.0,8,6,13.8,False,None,13.8
+75428,40104,1,physical therapy,therapy,33,3,GP,False,84,311.46,6,8,167.04,False,None,167.04
+75459,40120,1,lab only,laboratory,15,1,None,False,100,27.2,8,1,6.24,False,None,6.24
+75462,40122,1,imaging,imaging,32,1,None,False,83,115.2,7,2,67.52,False,None,67.52
+75463,40122,2,imaging,imaging,16,1,RT,False,83,756.0,7,2,443.1,False,None,443.1
+75464,40122,3,imaging,imaging,3,1,None,False,83,486.0,7,2,284.85,False,None,284.85
+75465,40122,4,imaging,imaging,26,1,LT,False,83,136.8,7,2,80.18,False,None,80.18
+75466,40122,5,imaging,imaging,32,1,None,False,83,115.2,7,2,67.52,False,None,67.52
+75467,40122,6,imaging,imaging,26,1,LT,False,83,136.8,7,2,80.18,False,None,80.18
+75468,40122,7,imaging,imaging,32,1,None,False,83,115.2,7,2,67.52,False,None,67.52
+75737,40261,1,office visit,office E/M,10,1,25,False,17,468.98,6,9,82.53,False,None,82.53
+75738,40261,2,office visit,office E/M,2,1,None,False,17,329.36,6,9,57.96,False,None,57.96
+75739,40261,3,office visit,office E/M,11,1,None,False,17,658.72,6,9,115.92,False,None,115.92
+75905,40360,1,office visit,office E/M,2,1,None,False,37,231.84,5,8,176.64,False,None,176.64
+75910,40364,1,imaging,imaging,23,1,None,False,105,475.15,4,5,215.0,False,None,215.0
+75911,40364,2,imaging,imaging,16,1,RT,False,105,464.1,4,5,210.0,False,None,210.0
+76087,40464,1,lab only,laboratory,21,1,None,False,73,34.1,1,5,10.0,False,None,10.0
+76088,40464,2,lab only,laboratory,21,1,None,False,73,34.1,1,5,10.0,False,None,10.0
+76499,40681,1,office visit,office E/M,5,1,None,False,83,594.0,7,9,103.95,False,None,103.95
+76500,40681,2,office visit,laboratory,21,1,None,False,83,36.0,7,9,6.3,False,None,6.3
+76501,40681,3,office visit,office E/M,2,1,None,False,83,331.2,7,9,57.96,False,None,57.96
+76529,40697,1,office visit,office E/M,8,1,None,False,133,380.12,4,6,237.36,False,None,237.36
+76530,40697,2,office visit,office E/M,6,1,None,False,133,289.51,4,6,180.78,False,None,180.78
+76531,40697,3,office visit,office E/M,2,1,None,False,133,203.32,4,6,126.96,False,None,126.96
+76721,40799,1,office visit,laboratory,7,1,None,False,92,12.04,2,1,3.12,False,None,3.12
+76722,40799,2,office visit,laboratory,22,1,None,False,92,51.17,2,1,13.26,False,None,13.26
+77416,41186,1,outpatient procedure,procedure,12,1,None,False,107,1564.0,8,10,864.8,False,None,864.8
+77492,41235,1,office visit,office E/M,11,1,None,False,86,627.44,1,2,388.24,False,None,388.24
+77505,41243,1,imaging,imaging,18,1,None,False,126,730.8,5,9,182.7,False,None,182.7
+77675,41340,1,telehealth visit,telehealth E/M,9,1,95,False,130,299.2,8,6,121.44,False,None,121.44
+77729,41370,1,office visit,office E/M,5,1,None,False,110,364.65,4,10,310.2,False,None,310.2
+77730,41370,2,office visit,office E/M,5,1,None,False,110,364.65,4,10,310.2,False,None,310.2
+77731,41370,3,office visit,office E/M,5,1,None,False,110,364.65,4,10,310.2,False,None,310.2
+77732,41370,4,office visit,office E/M,8,1,None,False,110,380.12,4,10,323.36,False,None,323.36
+77744,41377,1,office visit,office E/M,2,1,None,False,29,203.32,4,9,57.96,False,None,57.96
+77765,41388,1,office visit,office E/M,11,1,None,False,24,553.84,2,6,253.92,False,None,253.92
+77766,41388,2,office visit,office E/M,11,1,None,False,24,553.84,2,6,253.92,False,None,253.92
+77767,41388,3,office visit,office E/M,2,1,None,False,24,276.92,2,6,126.96,False,None,126.96
+77784,41395,1,office visit,office E/M,8,1,None,False,42,517.72,2,8,330.24,False,None,330.24
+77785,41395,2,office visit,office E/M,8,1,None,False,42,517.72,2,8,330.24,False,None,330.24
+77789,41397,1,office visit,office E/M,8,1,None,False,1,586.52,1,5,172.0,False,None,172.0
+77801,41405,1,lab only,laboratory,15,1,None,False,35,17.68,4,10,15.04,False,None,15.04
+78123,41577,1,office visit,laboratory,21,1,None,False,115,24.1,3,7,10.1,False,None,10.1
+78182,41610,1,telehealth visit,telehealth E/M,9,1,95,False,11,316.8,7,9,55.44,False,None,55.44
+78245,41646,1,emergency,emergency E/M,19,1,None,False,1,777.48,1,5,228.0,False,None,228.0
+78294,41673,1,emergency,emergency E/M,20,1,None,False,84,1396.2,6,9,245.7,False,None,245.7
+78317,41683,1,office visit,office E/M,6,1,None,False,50,445.4,8,10,246.28,False,None,246.28
+78318,41683,2,office visit,laboratory,29,1,None,False,50,44.2,8,10,24.44,False,None,24.44
+78319,41683,3,office visit,injection or vaccine,34,1,RT,False,50,217.6,8,10,120.32,False,None,120.32
+78376,41714,1,physical therapy,therapy,30,3,GP,False,115,224.13,3,5,93.0,False,None,93.0
+78377,41714,2,physical therapy,therapy,17,1,GP,False,115,253.05,3,5,105.0,False,None,105.0
+78906,41992,1,office visit,office E/M,6,1,None,False,92,394.31,2,1,102.18,False,None,102.18
+79376,42241,1,outpatient procedure,laboratory,22,1,None,False,19,57.97,1,7,17.17,False,None,17.17
+79377,42241,2,outpatient procedure,procedure,25,1,RT,False,19,2352.9,1,7,696.9,False,None,696.9
+79378,42241,3,outpatient procedure,procedure,24,1,None,False,19,852.5,1,7,252.5,False,None,252.5
+79521,42322,1,office visit,injection or vaccine,28,1,None,False,26,57.84,3,6,33.12,False,None,33.12
+79522,42322,2,office visit,office E/M,11,1,None,False,26,443.44,3,6,253.92,False,None,253.92
+79523,42322,3,office visit,office E/M,10,1,25,False,26,315.71,3,6,180.78,False,None,180.78
+79592,42368,1,office visit,laboratory,7,1,None,False,94,14.4,7,9,2.52,False,None,2.52
+79657,42403,1,office visit,office E/M,6,1,None,False,96,446.71,1,10,246.28,False,None,246.28
+79658,42403,2,office visit,office E/M,5,1,None,False,96,562.65,1,10,310.2,False,None,310.2
+79659,42403,3,office visit,laboratory,7,1,None,False,96,13.64,1,10,7.52,False,None,7.52
+79660,42403,4,office visit,office E/M,8,1,None,False,96,586.52,1,10,323.36,False,None,323.36
+79661,42403,5,office visit,office E/M,10,1,25,False,96,446.71,1,10,246.28,False,None,246.28
+79680,42412,1,office visit,office E/M,6,1,None,False,58,330.12,5,1,102.18,False,None,102.18
+79681,42412,2,office visit,office E/M,2,1,None,False,58,231.84,5,1,71.76,False,None,71.76
+79829,42477,1,office visit,office E/M,5,1,None,False,117,590.7,6,2,348.15,False,None,348.15
+79853,42488,1,imaging,imaging,18,1,None,False,42,872.9,2,6,400.2,False,None,400.2
+79854,42488,2,imaging,imaging,32,1,None,False,42,96.32,2,6,44.16,False,None,44.16
+80470,42814,1,lab only,laboratory,22,1,None,False,91,37.57,4,9,10.71,False,None,10.71
+80625,42901,1,emergency,emergency E/M,19,1,None,False,87,686.28,2,5,228.0,False,None,228.0
+80626,42901,2,emergency,imaging,23,1,None,False,87,647.15,2,5,215.0,False,None,215.0
+80627,42901,3,emergency,laboratory,4,1,None,False,87,33.11,2,5,11.0,False,None,11.0
+80648,42914,1,physical therapy,therapy,30,4,None,True,2,421.6,8,1,96.72,True,4.0,0.0
+80815,43009,1,office visit,office E/M,8,1,None,False,121,586.52,1,2,362.92,False,None,362.92
+80851,43033,1,office visit,office E/M,5,1,None,False,126,415.8,5,8,316.8,False,None,316.8
+80852,43033,2,office visit,injection or vaccine,27,1,None,False,126,105.84,5,8,80.64,False,None,80.64
+80853,43033,3,office visit,office E/M,2,1,None,False,126,231.84,5,8,176.64,False,None,176.64
+80995,43096,1,office visit,office E/M,6,1,None,False,96,446.71,1,6,180.78,False,None,180.78
+80996,43096,2,office visit,office E/M,2,1,None,False,96,313.72,1,6,126.96,False,None,126.96
+80997,43096,3,office visit,office E/M,10,1,25,False,96,446.71,1,6,180.78,False,None,180.78
+80998,43096,4,office visit,office E/M,11,1,None,False,96,627.44,1,6,253.92,False,None,253.92
+81170,43192,1,lab only,laboratory,7,1,None,False,96,13.64,1,2,8.44,False,None,8.44
+81171,43192,2,lab only,laboratory,7,1,None,False,96,13.64,1,2,8.44,False,None,8.44
+81206,43211,1,lab only,laboratory,21,1,None,False,89,22.1,4,5,10.0,False,None,10.0
+81478,43359,1,office visit,office E/M,10,1,25,False,95,445.4,8,5,131.0,False,None,131.0
+81479,43359,2,office visit,office E/M,2,1,None,False,95,312.8,8,5,92.0,False,None,92.0
+81480,43359,3,office visit,office E/M,10,1,25,False,95,445.4,8,5,131.0,False,None,131.0
+81481,43360,1,office visit,office E/M,6,1,None,False,65,468.98,6,9,82.53,False,None,82.53
+81738,43497,1,telehealth visit,telehealth E/M,14,1,95,False,83,446.4,7,6,171.12,False,None,171.12
+81739,43497,2,telehealth visit,telehealth E/M,14,1,95,False,83,446.4,7,6,171.12,False,None,171.12
+81740,43497,3,telehealth visit,telehealth E/M,14,1,95,False,83,446.4,7,6,171.12,False,None,171.12
+81898,43581,1,imaging,imaging,18,1,None,False,140,988.9,1,2,611.9,False,None,611.9
+81931,43597,1,office visit,injection or vaccine,27,1,None,False,42,126.42,2,2,88.62,False,None,88.62
+81932,43597,2,office visit,laboratory,7,1,None,False,42,12.04,2,2,8.44,False,None,8.44
+81933,43597,3,office visit,office E/M,10,1,25,False,42,394.31,2,2,276.41,False,None,276.41
+82104,43684,1,office visit,office E/M,6,1,None,False,32,446.71,1,9,82.53,False,None,82.53
+82105,43684,2,office visit,injection or vaccine,27,1,None,False,32,143.22,1,9,26.46,False,None,26.46
+82231,43751,1,lab only,laboratory,15,1,None,False,95,27.2,8,4,11.68,False,None,11.68
+82232,43751,2,lab only,laboratory,21,1,None,False,95,34.0,8,4,14.6,False,None,14.6
+82435,43856,1,office visit,office E/M,6,1,None,False,2,445.4,8,2,276.41,False,None,276.41
+82436,43856,2,office visit,office E/M,8,1,None,False,2,584.8,8,2,362.92,False,None,362.92
+82602,43943,1,office visit,office E/M,2,1,None,False,109,221.72,3,4,134.32,False,None,134.32
+82603,43943,2,office visit,office E/M,5,1,None,False,109,397.65,3,4,240.9,False,None,240.9
+82691,43991,1,office visit,laboratory,29,1,None,False,2,44.2,8,5,13.0,False,None,13.0
+82800,44045,1,emergency,laboratory,21,1,None,False,2,34.0,8,2,21.1,False,None,21.1
+82888,44087,1,imaging,imaging,26,1,LT,False,127,91.58,3,3,39.9,False,None,39.9
+82895,44090,1,office visit,office E/M,8,1,None,False,2,584.8,8,8,330.24,False,None,330.24
+82896,44090,2,office visit,office E/M,11,1,None,False,2,625.6,8,8,353.28,False,None,353.28
+83099,44205,1,telehealth visit,telehealth E/M,9,1,95,False,1,300.08,1,2,185.68,False,None,185.68
+83236,44275,1,office visit,office E/M,2,1,None,False,32,313.72,1,6,126.96,False,None,126.96
+83306,44311,1,lab only,laboratory,22,1,None,False,112,37.57,4,8,32.64,False,None,32.64
+83308,44313,1,telehealth visit,telehealth E/M,14,1,95,False,114,298.84,3,2,261.64,False,None,261.64
+83321,44320,1,imaging,imaging,35,1,None,False,111,494.05,3,6,282.9,False,None,282.9
+83529,44436,1,imaging,imaging,3,1,None,False,87,406.35,2,10,253.8,False,None,253.8
+83587,44469,1,imaging,imaging,3,1,None,False,129,483.3,6,2,284.85,False,None,284.85
+83588,44469,2,imaging,imaging,32,1,None,False,129,114.56,6,2,67.52,False,None,67.52
+83897,44633,1,office visit,office E/M,2,1,None,False,108,221.72,3,2,194.12,False,None,194.12
+83898,44633,2,office visit,office E/M,2,1,None,False,108,221.72,3,2,194.12,False,None,194.12
+83899,44633,3,office visit,office E/M,10,1,25,False,108,315.71,3,2,276.41,False,None,276.41
+84148,44769,1,emergency,emergency E/M,19,1,None,False,2,775.2,8,8,437.76,False,None,437.76
+84442,44928,1,lab only,laboratory,21,1,None,False,2,34.0,8,7,10.1,False,None,10.1
+84443,44928,2,lab only,laboratory,7,1,None,False,2,13.6,8,7,4.04,False,None,4.04
+84659,45040,1,outpatient procedure,procedure,31,1,None,True,110,1237.6,4,10,1052.8,True,4.0,0.0
+84697,45061,1,office visit,office E/M,5,1,None,False,115,397.65,3,7,166.65,False,None,166.65
+84698,45061,2,office visit,office E/M,2,1,None,False,115,221.72,3,7,92.92,False,None,92.92
+84699,45061,3,office visit,office E/M,11,1,None,False,115,443.44,3,7,185.84,False,None,185.84
+84842,45137,1,emergency,emergency E/M,19,1,None,False,139,686.28,2,1,177.84,False,None,177.84
+84843,45137,2,emergency,emergency E/M,19,1,None,False,139,686.28,2,1,177.84,False,None,177.84
+84844,45137,3,emergency,imaging,23,1,None,False,139,647.15,2,1,167.7,False,None,167.7
+84845,45137,4,emergency,imaging,26,1,LT,False,139,114.38,2,1,29.64,False,None,29.64
+85059,45252,1,office visit,office E/M,2,1,None,False,2,312.8,8,1,71.76,False,None,71.76
+85060,45252,2,office visit,office E/M,6,1,None,False,2,445.4,8,1,102.18,False,None,102.18
+85061,45252,3,office visit,office E/M,2,1,None,False,2,312.8,8,1,71.76,False,None,71.76
+85106,45276,1,outpatient procedure,procedure,31,1,LT,False,3,1237.6,4,9,352.8,False,None,352.8
+85107,45276,2,outpatient procedure,procedure,25,1,LT,False,3,1524.9,4,9,434.7,False,None,434.7
+85136,45293,1,telehealth visit,telehealth E/M,9,1,95,False,15,316.8,7,4,128.48,False,None,128.48
+85336,45401,1,office visit,office E/M,2,1,None,False,118,276.92,2,9,57.96,False,None,57.96
+86026,45754,1,telehealth visit,telehealth E/M,9,1,95,False,13,315.04,6,9,55.44,False,None,55.44
+86027,45754,2,telehealth visit,telehealth E/M,14,1,95,False,13,443.92,6,9,78.12,False,None,78.12
+86028,45754,3,telehealth visit,telehealth E/M,9,1,95,False,13,315.04,6,9,55.44,False,None,55.44
+86048,45764,1,lab only,laboratory,22,1,None,False,116,60.86,6,1,13.26,False,None,13.26
+86093,45788,1,lab only,laboratory,29,1,None,False,136,39.13,2,6,17.94,False,None,17.94
+86094,45788,2,lab only,laboratory,4,1,None,False,136,33.11,2,6,15.18,False,None,15.18
+86157,45826,1,office visit,office E/M,11,1,None,False,92,553.84,2,6,253.92,False,None,253.92
+86158,45826,2,office visit,injection or vaccine,27,1,None,False,92,126.42,2,6,57.96,False,None,57.96
+86226,45866,1,office visit,office E/M,8,1,None,False,119,586.52,1,10,323.36,False,None,323.36
+86227,45866,2,office visit,office E/M,6,1,None,False,119,446.71,1,10,246.28,False,None,246.28
+86228,45866,3,office visit,injection or vaccine,27,1,None,False,119,143.22,1,10,78.96,False,None,78.96
+86229,45866,4,office visit,office E/M,10,1,25,False,119,446.71,1,10,246.28,False,None,246.28
+86248,45877,1,imaging,imaging,3,1,None,False,118,406.35,2,6,186.3,False,None,186.3
+86249,45877,2,imaging,imaging,23,1,None,False,118,647.15,2,6,296.7,False,None,296.7
+86250,45877,3,imaging,imaging,35,1,None,False,118,617.05,2,6,282.9,False,None,282.9
+86297,45908,1,office visit,office E/M,6,1,None,False,22,330.12,5,8,251.52,False,None,251.52
+86309,45916,1,imaging,imaging,26,1,LT,False,63,91.58,3,5,38.0,False,None,38.0
+86570,46051,1,office visit,office E/M,10,1,25,False,64,289.51,4,1,102.18,False,None,102.18
+86571,46051,2,office visit,office E/M,8,1,None,False,64,380.12,4,1,134.16,False,None,134.16
+86572,46051,3,office visit,injection or vaccine,27,1,None,False,64,92.82,4,1,32.76,False,None,32.76
+86594,46063,1,imaging,imaging,23,1,None,False,32,733.15,1,2,453.65,False,None,453.65
+86900,46229,1,lab only,laboratory,29,1,None,False,19,44.33,1,3,13.65,False,None,13.65
+86901,46229,2,lab only,laboratory,4,1,None,False,19,37.51,1,3,11.55,False,None,11.55
+87267,46418,1,office visit,office E/M,6,1,None,False,48,330.12,5,8,251.52,False,None,251.52
+87268,46418,2,office visit,office E/M,6,1,None,False,48,330.12,5,8,251.52,False,None,251.52
+87269,46418,3,office visit,laboratory,7,1,None,False,48,10.08,5,8,7.68,False,None,7.68
+87270,46418,4,office visit,office E/M,10,1,25,False,48,330.12,5,8,251.52,False,None,251.52
+87367,46471,1,telehealth visit,telehealth E/M,9,1,95,False,103,264.88,2,8,168.96,False,None,168.96
+87368,46471,2,telehealth visit,telehealth E/M,9,1,95,False,103,264.88,2,8,168.96,False,None,168.96
+87414,46494,1,telehealth visit,telehealth E/M,9,1,95,False,72,221.76,5,4,128.48,False,None,128.48
+87415,46494,2,telehealth visit,telehealth E/M,14,1,95,False,72,312.48,5,4,181.04,False,None,181.04
+87970,46788,1,outpatient procedure,procedure,24,1,None,False,24,752.5,2,9,157.5,False,None,157.5
+88343,46983,1,outpatient procedure,procedure,13,1,None,False,92,993.3,2,6,455.4,False,None,455.4
+88344,46983,2,outpatient procedure,procedure,31,1,LT,False,92,1685.6,2,6,772.8,False,None,772.8
+88724,47182,1,office visit,laboratory,29,1,None,False,59,46.54,6,2,27.43,False,None,27.43
+88910,47281,1,office visit,office E/M,5,1,None,False,28,397.65,3,5,165.0,False,None,165.0
+89074,47357,1,telehealth visit,telehealth E/M,14,1,95,False,125,443.92,6,9,78.12,False,None,78.12
+89166,47403,1,office visit,office E/M,10,1,25,False,42,394.31,2,5,131.0,False,None,131.0
+89288,47468,1,physical therapy,therapy,30,3,GP,False,28,224.13,3,7,93.93,False,None,93.93
+89305,47480,1,imaging,imaging,16,1,None,True,2,714.0,8,4,306.6,True,4.0,0.0
+89306,47480,2,imaging,imaging,3,1,None,False,2,459.0,8,4,197.1,False,None,197.1
+89307,47480,3,imaging,imaging,3,1,None,False,2,459.0,8,4,197.1,False,None,197.1
+89368,47518,1,office visit,office E/M,2,1,None,False,2,312.8,8,1,71.76,False,None,71.76
+89458,47563,1,office visit,office E/M,6,1,None,False,132,315.71,3,4,191.26,False,None,191.26
+89459,47563,2,office visit,injection or vaccine,27,1,None,False,132,101.22,3,4,61.32,False,None,61.32
+89460,47563,3,office visit,office E/M,8,1,None,False,132,414.52,3,4,251.12,False,None,251.12
+89461,47563,4,office visit,laboratory,29,1,None,False,132,31.33,3,4,18.98,False,None,18.98
+89462,47563,5,office visit,office E/M,11,1,None,False,132,443.44,3,4,268.64,False,None,268.64
+89646,47659,1,office visit,injection or vaccine,28,1,None,False,2,81.6,8,2,50.64,False,None,50.64
+89994,47869,1,lab only,laboratory,4,1,None,False,116,39.38,6,4,16.06,False,None,16.06
+89995,47869,2,lab only,laboratory,4,1,None,False,116,39.38,6,4,16.06,False,None,16.06
+90105,47926,1,office visit,office E/M,10,1,25,False,5,315.71,3,9,82.53,False,None,82.53
+90476,48128,1,office visit,office E/M,10,1,25,False,2,445.4,8,3,137.55,False,None,137.55
+90477,48128,2,office visit,office E/M,8,1,None,False,2,584.8,8,3,180.6,False,None,180.6
+90508,48144,1,office visit,office E/M,8,1,None,False,86,586.52,1,10,323.36,False,None,323.36
+90509,48144,2,office visit,office E/M,2,1,None,False,86,313.72,1,10,172.96,False,None,172.96
+90576,48183,1,office visit,laboratory,7,1,None,False,91,8.84,4,8,7.68,False,None,7.68
+90844,48322,1,lab only,laboratory,21,1,None,False,2,34.0,8,9,6.3,False,None,6.3
+90845,48322,2,lab only,laboratory,29,1,None,False,2,44.2,8,9,8.19,False,None,8.19
+90846,48322,3,lab only,laboratory,21,1,None,False,2,34.0,8,9,6.3,False,None,6.3
+90847,48322,4,lab only,laboratory,4,1,None,False,2,37.4,8,9,6.93,False,None,6.93
+90848,48322,5,lab only,laboratory,4,1,None,False,2,37.4,8,9,6.93,False,None,6.93
+91452,48635,1,telehealth visit,telehealth E/M,14,1,95,False,58,312.48,5,9,78.12,False,None,78.12
+91610,48726,1,office visit,office E/M,6,1,None,False,1,446.71,1,5,131.0,False,None,131.0
+91611,48726,2,office visit,office E/M,11,1,None,False,1,627.44,1,5,184.0,False,None,184.0
+91699,48775,1,imaging,imaging,35,1,None,False,78,494.05,3,1,159.9,False,None,159.9
+91700,48775,2,imaging,imaging,16,1,LT,False,78,506.1,3,1,163.8,False,None,163.8
+91723,48790,1,lab only,laboratory,4,1,None,False,62,24.31,4,6,15.18,False,None,15.18
+91724,48790,2,lab only,laboratory,4,1,None,False,62,24.31,4,6,15.18,False,None,15.18
+92185,49048,1,office visit,laboratory,21,1,None,False,69,30.1,2,1,7.8,False,None,7.8
+92186,49048,2,office visit,office E/M,10,1,None,True,69,394.31,2,1,102.18,True,4.0,0.0
+92187,49048,3,office visit,office E/M,2,1,None,False,69,276.92,2,1,71.76,False,None,71.76
+92188,49048,4,office visit,office E/M,10,1,25,False,69,394.31,2,1,102.18,False,None,102.18
+92189,49048,5,office visit,office E/M,11,1,None,False,69,553.84,2,1,143.52,False,None,143.52
+92190,49048,6,office visit,office E/M,11,1,None,False,69,553.84,2,1,143.52,False,None,143.52
+92439,49177,1,telehealth visit,telehealth E/M,9,1,95,False,2,299.2,8,7,88.88,False,None,88.88
+92450,49184,1,imaging,imaging,16,1,LT,False,41,714.0,8,7,212.1,False,None,212.1
+92470,49196,1,office visit,office E/M,2,1,None,False,2,312.8,8,5,92.0,False,None,92.0
+92471,49196,2,office visit,laboratory,15,1,None,False,2,27.2,8,5,8.0,False,None,8.0
+92472,49196,3,office visit,office E/M,11,1,None,False,2,625.6,8,5,184.0,False,None,184.0
+92573,49257,1,office visit,office E/M,2,1,None,False,31,221.72,3,8,176.64,False,None,176.64
+92574,49257,2,office visit,injection or vaccine,34,1,LT,False,31,154.24,3,8,122.88,False,None,122.88
+92954,49451,1,office visit,laboratory,15,1,None,False,4,28.8,7,10,15.04,False,None,15.04
+93104,49528,1,office visit,office E/M,8,1,None,False,4,619.2,7,5,172.0,False,None,172.0
+93105,49529,1,telehealth visit,telehealth E/M,9,1,95,False,15,316.8,7,10,165.44,False,None,165.44
+93106,49529,2,telehealth visit,telehealth E/M,9,1,95,False,15,316.8,7,10,165.44,False,None,165.44
+93107,49529,3,telehealth visit,telehealth E/M,14,1,95,False,15,446.4,7,10,233.12,False,None,233.12
+93108,49529,4,telehealth visit,telehealth E/M,9,1,95,False,15,316.8,7,10,165.44,False,None,165.44
+93112,49531,1,physical therapy,therapy,33,2,GP,False,33,208.8,7,1,45.24,False,None,45.24
+93113,49531,2,physical therapy,therapy,17,1,None,True,33,378.0,7,1,81.9,True,4.0,0.0
+93114,49531,3,physical therapy,therapy,33,2,GP,False,33,208.8,7,1,45.24,False,None,45.24
+93115,49531,4,physical therapy,therapy,30,2,GP,False,33,223.2,7,1,48.36,False,None,48.36
+93269,49615,1,office visit,office E/M,10,1,25,False,68,394.31,2,1,102.18,False,None,102.18
+93377,49679,1,office visit,laboratory,7,1,None,False,4,14.4,7,8,7.68,False,None,7.68
+93378,49679,2,office visit,office E/M,2,1,None,False,4,331.2,7,8,176.64,False,None,176.64
+93427,49703,1,lab only,laboratory,29,1,None,False,23,31.33,3,2,27.43,False,None,27.43
+93428,49703,2,lab only,laboratory,21,1,None,False,23,24.1,3,2,21.1,False,None,21.1
+93429,49703,3,lab only,laboratory,15,1,None,False,23,19.28,3,2,16.88,False,None,16.88
+93430,49703,4,lab only,laboratory,7,1,None,False,23,9.64,3,2,8.44,False,None,8.44
+93431,49703,5,lab only,laboratory,15,1,None,False,23,19.28,3,2,16.88,False,None,16.88
+93432,49703,6,lab only,laboratory,7,1,None,False,23,9.64,3,2,8.44,False,None,8.44
+93433,49703,7,lab only,laboratory,21,1,None,False,23,24.1,3,2,21.1,False,None,21.1
+93597,49799,1,office visit,office E/M,11,1,None,False,41,625.6,8,4,268.64,False,None,268.64
+93914,49965,1,office visit,office E/M,11,1,None,False,104,625.6,8,3,193.2,False,None,193.2
+94167,50107,1,imaging,imaging,26,1,RT,False,138,136.8,7,7,38.38,False,None,38.38
+94340,50198,1,emergency,emergency E/M,36,1,None,False,96,494.45,1,10,272.6,False,None,272.6
+94412,50243,1,emergency,emergency E/M,20,1,None,False,72,982.8,5,4,569.4,False,None,569.4
+94413,50243,2,emergency,emergency E/M,20,1,None,False,72,982.8,5,4,569.4,False,None,569.4
+94723,50405,1,office visit,office E/M,8,1,None,False,2,584.8,8,9,108.36,False,None,108.36
+94836,50466,1,office visit,injection or vaccine,28,1,None,False,4,86.4,7,1,18.72,False,None,18.72
+95096,50606,1,telehealth visit,telehealth E/M,9,1,95,False,71,194.48,4,7,88.88,False,None,88.88
+95097,50606,2,telehealth visit,telehealth E/M,9,1,95,False,71,194.48,4,7,88.88,False,None,88.88
+95098,50606,3,telehealth visit,telehealth E/M,9,1,95,False,71,194.48,4,7,88.88,False,None,88.88
+95099,50606,4,telehealth visit,telehealth E/M,9,1,None,True,71,194.48,4,7,88.88,True,4.0,0.0
+95395,50757,1,lab only,laboratory,21,1,None,False,69,30.1,2,9,6.3,False,None,6.3
+95396,50757,2,lab only,laboratory,15,1,None,False,69,24.08,2,9,5.04,False,None,5.04
+95461,50788,1,office visit,office E/M,11,1,None,False,112,406.64,4,4,268.64,False,None,268.64
+95462,50788,2,office visit,laboratory,29,1,None,False,112,28.73,4,4,18.98,False,None,18.98
+95510,50814,1,imaging,imaging,16,1,RT,False,102,506.1,3,2,443.1,False,None,443.1
+96081,51126,1,telehealth visit,telehealth E/M,14,1,95,False,49,421.6,8,1,96.72,False,None,96.72
+96342,51269,1,office visit,laboratory,7,1,None,False,96,13.64,1,7,4.04,False,None,4.04
+96379,51289,1,telehealth visit,telehealth E/M,14,1,95,False,43,443.92,6,4,181.04,False,None,181.04
+96512,51364,1,office visit,injection or vaccine,27,1,None,False,4,151.2,7,10,78.96,False,None,78.96
+96513,51364,2,office visit,office E/M,5,1,None,False,4,594.0,7,10,310.2,False,None,310.2
+96514,51364,3,office visit,injection or vaccine,34,1,LT,False,4,230.4,7,10,120.32,False,None,120.32
+96552,51388,1,physical therapy,therapy,33,3,None,True,48,219.24,5,2,183.57,True,4.0,0.0
+96731,51486,1,office visit,laboratory,21,1,None,False,134,24.1,3,7,10.1,False,None,10.1
+97520,51907,1,imaging,imaging,35,1,None,False,4,738.0,7,1,159.9,False,None,159.9
+97863,52093,1,office visit,office E/M,11,1,None,False,68,553.84,2,3,193.2,False,None,193.2
+97978,52151,1,office visit,office E/M,6,1,None,False,5,315.71,3,1,102.18,False,None,102.18
+98098,52216,1,lab only,laboratory,7,1,None,False,128,9.64,3,7,4.04,False,None,4.04
+98507,52448,1,office visit,office E/M,5,1,None,False,5,397.65,3,8,316.8,False,None,316.8
+98508,52448,2,office visit,office E/M,2,1,None,False,5,221.72,3,8,176.64,False,None,176.64
+98545,52465,1,office visit,office E/M,8,1,None,False,61,433.44,5,7,173.72,False,None,173.72
+98546,52465,2,office visit,laboratory,4,1,None,False,61,27.72,5,7,11.11,False,None,11.11
+98547,52465,3,office visit,office E/M,10,1,25,False,61,330.12,5,7,132.31,False,None,132.31
+98585,52483,1,imaging,imaging,35,1,None,False,3,453.05,4,10,385.4,False,None,385.4
+98586,52483,2,imaging,imaging,26,1,LT,False,3,83.98,4,10,71.44,False,None,71.44
+98587,52483,3,imaging,imaging,35,1,None,False,3,453.05,4,10,385.4,False,None,385.4
+98588,52483,4,imaging,imaging,26,1,LT,False,3,83.98,4,10,71.44,False,None,71.44
+98688,52535,1,lab only,laboratory,29,1,None,False,74,28.73,4,2,27.43,False,None,27.43
+98885,52637,1,telehealth visit,telehealth E/M,9,1,95,False,5,212.08,3,3,92.4,False,None,92.4
+98886,52637,2,telehealth visit,telehealth E/M,9,1,95,False,5,212.08,3,3,92.4,False,None,92.4
+98904,52649,1,outpatient procedure,procedure,1,1,None,False,87,1173.9,2,10,733.2,False,None,733.2
+98905,52649,2,outpatient procedure,procedure,31,1,LT,False,87,1685.6,2,10,1052.8,False,None,1052.8
+98906,52649,3,outpatient procedure,procedure,12,1,None,False,87,1384.6,2,10,864.8,False,None,864.8
+99025,52714,1,outpatient procedure,procedure,13,1,None,False,131,729.3,4,6,455.4,False,None,455.4
+99183,52793,1,imaging,imaging,3,1,None,False,53,486.0,7,9,85.05,False,None,85.05
+99787,53118,1,office visit,laboratory,4,1,None,False,86,37.51,1,10,20.68,False,None,20.68
+99788,53118,2,office visit,laboratory,7,1,None,False,86,13.64,1,10,7.52,False,None,7.52
+99919,53182,1,office visit,office E/M,8,1,None,False,48,433.44,5,10,323.36,False,None,323.36
+100022,53243,1,office visit,office E/M,5,1,None,False,99,561.0,8,1,128.7,False,None,128.7
+100023,53243,2,office visit,laboratory,22,1,None,False,99,57.8,8,1,13.26,False,None,13.26
+100436,53471,1,office visit,office E/M,11,1,None,False,124,443.44,3,5,184.0,False,None,184.0
+100570,53540,1,lab only,laboratory,4,1,None,False,3,24.31,4,4,16.06,False,None,16.06
+100672,53589,1,outpatient procedure,procedure,13,1,None,False,5,795.3,3,1,257.4,False,None,257.4
+100673,53589,2,outpatient procedure,procedure,24,1,None,False,5,602.5,3,1,195.0,False,None,195.0
+100674,53589,3,outpatient procedure,procedure,13,1,None,False,5,795.3,3,1,257.4,False,None,257.4
+100675,53589,4,outpatient procedure,procedure,13,1,None,False,5,795.3,3,1,257.4,False,None,257.4
+101175,53852,1,office visit,office E/M,2,1,None,False,127,221.72,3,2,194.12,False,None,194.12
+101176,53852,2,office visit,laboratory,29,1,None,False,127,31.33,3,2,27.43,False,None,27.43
+101389,53956,1,imaging,imaging,23,1,None,False,56,733.15,1,4,313.9,False,None,313.9
+101390,53956,2,imaging,imaging,16,1,RT,False,56,716.1,1,4,306.6,False,None,306.6
+101551,54055,1,lab only,laboratory,21,1,None,False,90,25.2,5,7,10.1,False,None,10.1
+101718,54143,1,lab only,laboratory,7,1,None,False,17,14.32,6,2,8.44,False,None,8.44
+101722,54146,1,telehealth visit,telehealth E/M,9,1,95,False,24,264.88,2,2,185.68,False,None,185.68
+101898,54231,1,outpatient procedure,laboratory,29,1,None,False,4,46.8,7,9,8.19,False,None,8.19
+101999,54285,1,lab only,laboratory,7,1,None,False,40,8.84,4,7,4.04,False,None,4.04
+102000,54285,2,lab only,laboratory,22,1,None,False,40,37.57,4,7,17.17,False,None,17.17
+102001,54285,3,lab only,laboratory,7,1,None,False,40,8.84,4,7,4.04,False,None,4.04
+102819,54714,1,office visit,laboratory,15,1,None,False,138,28.8,7,3,8.4,False,None,8.4
+102820,54714,2,office visit,office E/M,6,1,None,False,138,471.6,7,3,137.55,False,None,137.55
+102821,54714,3,office visit,office E/M,11,1,None,False,138,662.4,7,3,193.2,False,None,193.2
+102822,54714,4,office visit,laboratory,21,1,None,False,138,36.0,7,3,10.5,False,None,10.5
+102954,54786,1,office visit,office E/M,5,1,None,False,43,590.7,6,1,128.7,Pending,None,0.0
+102955,54786,2,office visit,office E/M,5,1,None,False,43,590.7,6,1,128.7,Pending,None,0.0
+102981,54800,1,office visit,laboratory,22,1,None,False,105,37.57,4,10,31.96,False,None,31.96
+103759,55224,1,office visit,office E/M,10,1,25,False,133,289.51,4,9,82.53,False,None,82.53
+103760,55224,2,office visit,laboratory,15,1,None,False,133,17.68,4,9,5.04,False,None,5.04
+103989,55353,1,imaging,imaging,26,1,LT,False,19,129.58,1,6,52.44,False,None,52.44
+104534,55644,1,office visit,office E/M,6,1,None,False,5,315.71,3,6,180.78,False,None,180.78
+104535,55644,2,office visit,office E/M,11,1,None,False,5,443.44,3,6,253.92,False,None,253.92
+104593,55677,1,office visit,office E/M,8,1,None,False,6,586.52,1,2,362.92,False,None,362.92
+104594,55677,2,office visit,office E/M,10,1,25,False,6,446.71,1,2,276.41,False,None,276.41
+104595,55677,3,office visit,laboratory,15,1,None,False,6,27.28,1,2,16.88,False,None,16.88
+104693,55730,1,emergency,laboratory,7,1,None,False,63,9.64,3,1,3.12,False,None,3.12
+104694,55730,2,emergency,emergency E/M,20,1,None,False,63,939.9,3,1,304.2,False,None,304.2
+104738,55750,1,office visit,laboratory,22,1,None,False,67,42.84,5,8,32.64,False,None,32.64
+105020,55906,1,physical therapy,therapy,33,2,GP,False,87,174.58,2,2,122.38,False,None,122.38
+105103,55953,1,lab only,laboratory,22,1,None,False,4,61.2,7,4,24.82,False,None,24.82
+105104,55953,2,lab only,laboratory,29,1,None,False,4,46.8,7,4,18.98,False,None,18.98
+105375,56084,1,office visit,office E/M,6,1,None,False,65,468.98,6,2,276.41,False,None,276.41
+105517,56158,1,office visit,office E/M,8,1,None,False,4,619.2,7,7,173.72,False,None,173.72
+105518,56158,2,office visit,office E/M,8,1,None,False,4,619.2,7,7,173.72,False,None,173.72
+105634,56219,1,office visit,office E/M,6,1,None,False,135,468.98,6,2,276.41,False,None,276.41
+105971,56411,1,office visit,office E/M,11,1,None,False,79,658.72,6,9,115.92,False,None,115.92
+106048,56451,1,imaging,imaging,32,1,None,False,85,77.12,3,7,32.32,False,None,32.32
+106049,56451,2,imaging,imaging,18,1,None,False,85,698.9,3,7,292.9,False,None,292.9
+106065,56460,1,telehealth visit,telehealth E/M,9,1,95,False,18,316.8,7,6,121.44,False,None,121.44
+106101,56480,1,office visit,injection or vaccine,27,1,None,False,47,105.84,5,2,88.62,False,None,88.62
+106102,56480,2,office visit,office E/M,10,1,25,False,47,330.12,5,2,276.41,False,None,276.41
+106103,56480,3,office visit,office E/M,2,1,None,False,47,231.84,5,2,194.12,False,None,194.12
+106104,56480,4,office visit,office E/M,6,1,None,False,47,330.12,5,2,276.41,False,None,276.41
+106287,56570,1,office visit,office E/M,11,1,None,False,66,443.44,3,10,345.92,False,None,345.92
+106288,56570,2,office visit,office E/M,5,1,None,False,66,397.65,3,10,310.2,False,None,310.2
+106390,56631,1,office visit,office E/M,11,1,None,False,125,658.72,6,9,115.92,False,None,115.92
+106914,56904,1,office visit,office E/M,5,1,None,False,4,594.0,7,10,310.2,False,None,310.2
+106949,56925,1,office visit,office E/M,11,1,None,False,112,406.64,4,3,193.2,False,None,193.2
+106950,56925,2,office visit,office E/M,8,1,None,False,112,380.12,4,3,180.6,False,None,180.6
+106951,56925,3,office visit,office E/M,11,1,None,False,112,406.64,4,3,193.2,False,None,193.2
+107143,57026,1,lab only,laboratory,29,1,None,False,32,44.33,1,5,13.0,False,None,13.0
+107179,57050,1,office visit,office E/M,10,1,25,False,79,468.98,6,4,191.26,False,None,191.26
+107190,57057,1,imaging,imaging,35,1,None,False,5,494.05,3,9,129.15,False,None,129.15
+107191,57057,2,imaging,imaging,32,1,None,False,5,77.12,3,9,20.16,False,None,20.16
+107192,57057,3,imaging,imaging,16,1,RT,False,5,506.1,3,9,132.3,False,None,132.3
+107193,57057,4,imaging,imaging,16,1,None,True,5,506.1,3,9,132.3,True,4.0,0.0
+107200,57062,1,physical therapy,therapy,33,2,GP,False,4,208.8,7,10,109.04,False,None,109.04
+107362,57151,1,imaging,imaging,26,1,RT,False,80,91.58,3,10,71.44,False,None,71.44
+107548,57255,1,physical therapy,therapy,30,4,GP,False,135,443.92,6,8,238.08,False,None,238.08
+107549,57255,2,physical therapy,therapy,17,1,GP,False,135,375.9,6,8,201.6,False,None,201.6
+107550,57255,3,physical therapy,therapy,30,3,GP,False,135,332.94,6,8,178.56,False,None,178.56
+107728,57350,1,telehealth visit,telehealth E/M,9,1,95,False,73,300.08,1,8,168.96,False,None,168.96
+107730,57352,1,office visit,office E/M,8,1,None,False,11,619.2,7,10,323.36,False,None,323.36
+107936,57460,1,lab only,laboratory,7,1,None,False,4,14.4,7,2,8.44,False,None,8.44
+107963,57474,1,telehealth visit,telehealth E/M,14,1,95,False,137,274.04,4,10,233.12,False,None,233.12
+107964,57474,2,telehealth visit,telehealth E/M,14,1,95,False,137,274.04,4,10,233.12,False,None,233.12
+108144,57560,1,imaging,imaging,26,1,LT,False,85,91.58,3,4,55.48,False,None,55.48
+108145,57560,2,imaging,imaging,18,1,None,False,85,698.9,3,4,423.4,False,None,423.4
+108191,57588,1,office visit,office E/M,8,1,None,False,99,584.8,8,5,172.0,False,None,172.0
+108192,57588,2,office visit,office E/M,5,1,None,False,99,561.0,8,5,165.0,False,None,165.0
+108193,57588,3,office visit,office E/M,5,1,None,False,99,561.0,8,5,165.0,False,None,165.0
+108194,57588,4,office visit,office E/M,5,1,None,False,99,561.0,8,5,165.0,False,None,165.0
+108195,57588,5,office visit,injection or vaccine,27,1,None,False,99,142.8,8,5,42.0,False,None,42.0
+108291,57641,1,office visit,office E/M,2,1,None,False,52,313.72,1,9,57.96,False,None,57.96
+108459,57719,1,imaging,imaging,16,1,RT,False,117,751.8,6,1,163.8,False,None,163.8
+108592,57798,1,office visit,office E/M,8,1,None,False,20,517.72,2,9,108.36,False,None,108.36
+108703,57853,1,lab only,laboratory,15,1,None,False,85,19.28,3,4,11.68,False,None,11.68
+108721,57862,1,physical therapy,therapy,30,3,GP,False,72,234.36,5,7,93.93,False,None,93.93
+109152,58079,1,office visit,laboratory,7,1,None,False,25,12.04,2,10,7.52,False,None,7.52
+109153,58079,2,office visit,office E/M,2,1,None,False,25,276.92,2,10,172.96,False,None,172.96
+109211,58117,1,office visit,injection or vaccine,27,1,None,False,119,143.22,1,1,32.76,False,None,32.76
+109381,58202,1,imaging,imaging,18,1,None,False,95,986.0,8,1,226.2,False,None,226.2
+109507,58275,1,outpatient procedure,laboratory,15,1,None,False,37,20.16,5,1,6.24,False,None,6.24
+109508,58275,2,outpatient procedure,procedure,1,1,None,False,37,982.8,5,1,304.2,False,None,304.2
+109691,58375,1,office visit,laboratory,15,1,None,False,99,27.2,8,10,15.04,False,None,15.04
+109692,58375,2,office visit,office E/M,2,1,None,False,99,312.8,8,10,172.96,False,None,172.96
+109693,58375,3,office visit,office E/M,6,1,None,False,99,445.4,8,10,246.28,False,None,246.28
+109710,58382,1,office visit,laboratory,22,1,None,False,121,57.97,1,9,10.71,False,None,10.71
+109711,58382,2,office visit,laboratory,21,1,None,False,121,34.1,1,9,6.3,False,None,6.3
+109865,58468,1,imaging,imaging,23,1,None,False,6,733.15,1,10,404.2,False,None,404.2
+109866,58468,2,imaging,imaging,18,1,None,False,6,988.9,1,10,545.2,False,None,545.2
+109867,58468,3,imaging,imaging,23,1,None,False,6,733.15,1,10,404.2,False,None,404.2
+110052,58558,1,outpatient procedure,procedure,13,1,None,False,132,795.3,3,2,696.3,False,None,696.3
+110053,58558,2,outpatient procedure,procedure,24,1,None,False,132,602.5,3,2,527.5,False,None,527.5
+110124,58600,1,office visit,office E/M,5,1,None,False,117,590.7,6,3,173.25,False,None,173.25
+110295,58692,1,imaging,imaging,18,1,None,False,68,872.9,2,8,556.8,False,None,556.8
+110312,58700,1,office visit,injection or vaccine,34,1,RT,False,92,192.64,2,6,88.32,Pending,None,0.0
+110313,58700,2,office visit,office E/M,10,1,25,False,92,394.31,2,6,180.78,Pending,None,0.0
+110347,58723,1,office visit,injection or vaccine,28,1,None,False,119,81.84,1,10,45.12,False,None,45.12
+110526,58806,1,office visit,office E/M,8,1,None,False,94,619.2,7,3,180.6,False,None,180.6
+110528,58808,1,office visit,office E/M,2,1,None,False,136,276.92,2,1,71.76,Pending,None,0.0
+110575,58835,1,office visit,office E/M,6,1,None,False,4,471.6,7,2,276.41,False,None,276.41
+110756,58930,1,lab only,laboratory,29,1,None,False,58,32.76,5,10,24.44,False,None,24.44
+110757,58930,2,lab only,laboratory,21,1,None,False,58,25.2,5,10,18.8,False,None,18.8
+110991,59056,1,office visit,office E/M,10,1,25,False,6,446.71,1,6,180.78,False,None,180.78
+111016,59067,1,lab only,laboratory,29,1,None,False,116,46.54,6,6,17.94,False,None,17.94
+111017,59067,2,lab only,laboratory,21,1,None,False,116,35.8,6,6,13.8,False,None,13.8
+111132,59133,1,telehealth visit,telehealth E/M,9,1,None,True,38,194.48,4,9,55.44,True,4.0,0.0
+111333,59243,1,office visit,laboratory,7,1,None,False,25,12.04,2,6,5.52,False,None,5.52
+111334,59243,2,office visit,office E/M,6,1,None,False,25,394.31,2,6,180.78,False,None,180.78
+111444,59298,1,imaging,imaging,16,1,LT,False,31,506.1,3,6,289.8,False,None,289.8
+111494,59326,1,lab only,laboratory,4,1,None,False,107,37.4,8,4,16.06,False,None,16.06
+111495,59326,2,lab only,laboratory,4,1,None,False,107,37.4,8,4,16.06,False,None,16.06
+111505,59333,1,outpatient procedure,procedure,1,1,None,False,13,1396.2,6,9,245.7,False,None,245.7
+111619,59390,1,office visit,office E/M,8,1,None,False,82,433.44,5,9,108.36,False,None,108.36
+111622,59392,1,office visit,office E/M,8,1,None,False,35,380.12,4,10,323.36,False,None,323.36
+111694,59430,1,office visit,laboratory,22,1,None,False,68,51.17,2,9,10.71,False,None,10.71
+111695,59430,2,office visit,laboratory,7,1,None,False,68,12.04,2,9,2.52,False,None,2.52
+111696,59430,3,office visit,office E/M,2,1,None,False,68,276.92,2,9,57.96,False,None,57.96
+111991,59593,1,emergency,laboratory,4,1,None,False,27,26.51,3,4,16.06,False,None,16.06
+111992,59593,2,emergency,imaging,32,1,None,False,27,77.12,3,4,46.72,False,None,46.72
+111993,59593,3,emergency,imaging,3,1,None,False,27,325.35,3,4,197.1,False,None,197.1
+112044,59618,1,office visit,office E/M,8,1,None,False,37,433.44,5,2,362.92,False,None,362.92
+112045,59618,2,office visit,injection or vaccine,28,1,None,False,37,60.48,5,2,50.64,False,None,50.64
+112046,59618,3,office visit,office E/M,6,1,None,False,37,330.12,5,2,276.41,False,None,276.41
+112182,59682,1,outpatient procedure,procedure,24,1,None,False,12,900.0,7,9,157.5,False,None,157.5
+112241,59718,1,office visit,office E/M,10,1,None,True,51,471.6,7,9,82.53,True,4.0,0.0
+112279,59739,1,imaging,imaging,18,1,None,False,30,1044.0,7,1,226.2,False,None,226.2
+112280,59739,2,imaging,imaging,3,1,None,False,30,486.0,7,1,105.3,False,None,105.3
+112366,59791,1,imaging,imaging,18,1,None,False,116,1038.2,6,3,304.5,False,None,304.5
+112458,59842,1,physical therapy,therapy,30,1,GP,False,26,74.71,3,8,59.52,False,None,59.52
+112459,59842,2,physical therapy,therapy,33,3,GP,False,26,209.67,3,8,167.04,False,None,167.04
+112639,59941,1,office visit,office E/M,10,1,25,False,77,471.6,7,1,102.18,False,None,102.18
+112640,59941,2,office visit,office E/M,8,1,None,False,77,619.2,7,1,134.16,False,None,134.16
+112730,59992,1,telehealth visit,telehealth E/M,14,1,95,False,60,422.84,1,1,96.72,False,None,96.72
+112789,60034,1,office visit,office E/M,6,1,None,False,11,471.6,7,1,102.18,False,None,102.18
+112790,60034,2,office visit,office E/M,10,1,25,False,11,471.6,7,1,102.18,False,None,102.18
+112846,60062,1,office visit,office E/M,2,1,None,False,98,313.72,1,1,71.76,False,None,71.76
+112866,60074,1,imaging,imaging,23,1,None,False,78,518.15,3,7,217.15,False,None,217.15
+113016,60158,1,lab only,laboratory,22,1,None,False,55,40.97,3,1,13.26,False,None,13.26
+113017,60158,2,lab only,laboratory,7,1,None,False,55,9.64,3,1,3.12,False,None,3.12
+113018,60158,3,lab only,laboratory,4,1,None,False,55,26.51,3,1,8.58,False,None,8.58
+113109,60206,1,outpatient procedure,procedure,24,1,None,False,128,602.5,3,8,480.0,False,None,480.0
+113215,60255,1,lab only,laboratory,22,1,None,False,58,42.84,5,6,23.46,False,None,23.46
+113216,60255,2,lab only,laboratory,15,1,None,False,58,20.16,5,6,11.04,False,None,11.04
+113525,60415,1,telehealth visit,telehealth E/M,14,1,95,False,49,421.6,8,1,96.72,False,None,96.72
+113625,60473,1,telehealth visit,telehealth E/M,14,1,95,False,93,373.24,2,2,261.64,False,None,261.64
+113714,60520,1,imaging,imaging,18,1,None,False,47,730.8,5,1,226.2,False,None,226.2
+113745,60537,1,office visit,injection or vaccine,27,1,None,False,69,126.42,2,3,44.1,False,None,44.1
+113767,60551,1,imaging,imaging,23,1,None,False,89,475.15,4,4,313.9,False,None,313.9
+113778,60560,1,lab only,laboratory,15,1,None,False,7,28.64,6,9,5.04,False,None,5.04
+113779,60560,2,lab only,laboratory,4,1,None,False,7,39.38,6,9,6.93,False,None,6.93
+114011,60680,1,office visit,laboratory,29,1,None,False,110,28.73,4,4,18.98,False,None,18.98
+114012,60680,2,office visit,office E/M,8,1,None,False,110,380.12,4,4,251.12,False,None,251.12
+114013,60680,3,office visit,injection or vaccine,28,1,None,False,110,53.04,4,4,35.04,False,None,35.04
+114014,60680,4,office visit,office E/M,6,1,None,False,110,289.51,4,4,191.26,False,None,191.26
+114163,60768,1,emergency,laboratory,4,1,None,False,7,39.38,6,9,6.93,False,None,6.93
+114164,60768,2,emergency,imaging,26,1,LT,False,7,136.04,6,9,23.94,False,None,23.94
+114165,60768,3,emergency,emergency E/M,19,1,None,False,7,816.24,6,9,143.64,False,None,143.64
+114166,60769,1,office visit,office E/M,2,1,None,False,136,276.92,2,3,96.6,False,None,96.6
+114303,60840,1,office visit,office E/M,10,1,25,False,47,330.12,5,9,82.53,False,None,82.53
+114377,60880,1,lab only,laboratory,15,1,None,False,106,27.28,1,8,15.36,False,None,15.36
+114378,60880,2,lab only,laboratory,15,1,None,False,106,27.28,1,8,15.36,False,None,15.36
+114578,60991,1,physical therapy,therapy,30,5,GP,False,125,554.9,6,7,156.55,False,None,156.55
+114579,60991,2,physical therapy,therapy,30,3,GP,False,125,332.94,6,7,93.93,False,None,93.93
+114580,60991,3,physical therapy,therapy,17,1,GP,False,125,375.9,6,7,106.05,False,None,106.05
+114581,60991,4,physical therapy,therapy,30,4,GP,False,125,443.92,6,7,125.24,False,None,125.24
+114582,60991,5,physical therapy,therapy,30,2,GP,False,125,221.96,6,7,62.62,False,None,62.62
+115119,61276,1,outpatient procedure,procedure,25,1,LT,False,26,1662.9,3,6,952.2,False,None,952.2
+115397,61416,1,office visit,laboratory,15,1,None,False,11,28.8,7,8,15.36,False,None,15.36
+115398,61416,2,office visit,office E/M,10,1,25,False,11,471.6,7,8,251.52,False,None,251.52
+115399,61416,3,office visit,laboratory,22,1,None,False,11,61.2,7,8,32.64,False,None,32.64
+115400,61416,4,office visit,office E/M,8,1,None,False,11,619.2,7,8,330.24,False,None,330.24
+115401,61416,5,office visit,laboratory,15,1,None,False,11,28.8,7,8,15.36,False,None,15.36
+115580,61515,1,lab only,laboratory,21,1,None,False,73,34.1,1,6,13.8,False,None,13.8
+115581,61515,2,lab only,laboratory,21,1,None,False,73,34.1,1,6,13.8,False,None,13.8
+115585,61518,1,office visit,office E/M,11,1,None,False,70,662.4,7,2,388.24,False,None,388.24
+115763,61616,1,emergency,imaging,23,1,None,False,95,731.0,8,9,135.45,False,None,135.45
+115764,61616,2,emergency,emergency E/M,19,1,None,False,95,775.2,8,9,143.64,False,None,143.64
+115765,61616,3,emergency,emergency E/M,19,1,None,False,95,775.2,8,9,143.64,False,None,143.64
+115766,61616,4,emergency,emergency E/M,36,1,None,False,95,493.0,8,9,91.35,False,None,91.35
+116068,61787,1,imaging,imaging,18,1,None,False,44,988.9,1,10,545.2,False,None,545.2
+116069,61787,2,imaging,imaging,16,1,RT,False,44,716.1,1,10,394.8,False,None,394.8
+116275,61892,1,office visit,office E/M,6,1,None,False,78,315.71,3,1,102.18,Pending,None,0.0
+116276,61892,2,office visit,injection or vaccine,28,1,None,False,78,57.84,3,1,18.72,Pending,None,0.0
+116298,61905,1,office visit,laboratory,4,1,None,False,100,37.4,8,6,15.18,False,None,15.18
+116393,61959,1,office visit,office E/M,6,1,None,False,28,315.71,3,6,180.78,False,None,180.78
+116450,61995,1,lab only,laboratory,29,1,None,False,29,28.73,4,7,13.13,False,None,13.13
+116506,62028,1,lab only,laboratory,15,1,None,False,76,28.8,7,8,15.36,False,None,15.36
+116710,62149,1,office visit,office E/M,2,1,None,False,52,313.72,1,6,126.96,False,None,126.96
+116764,62174,1,telehealth visit,telehealth E/M,14,1,95,False,99,421.6,8,1,96.72,False,None,96.72
+116951,62278,1,physical therapy,therapy,33,2,None,True,122,207.64,6,1,45.24,True,4.0,0.0
+117251,62443,1,office visit,laboratory,7,1,None,False,67,10.08,5,10,7.52,False,None,7.52
+117252,62443,2,office visit,injection or vaccine,28,1,None,False,67,60.48,5,10,45.12,False,None,45.12
+117514,62581,1,imaging,imaging,32,1,None,False,60,109.12,1,1,24.96,False,None,24.96
+117515,62581,2,imaging,imaging,32,1,None,False,60,109.12,1,1,24.96,False,None,24.96
+117516,62581,3,imaging,imaging,32,1,None,False,60,109.12,1,1,24.96,False,None,24.96
+117517,62581,4,imaging,imaging,16,1,RT,False,60,716.1,1,1,163.8,False,None,163.8
+117650,62653,1,office visit,laboratory,29,1,None,False,133,28.73,4,1,10.14,False,None,10.14
+117651,62653,2,office visit,office E/M,10,1,25,False,133,289.51,4,1,102.18,False,None,102.18
+117688,62674,1,office visit,office E/M,5,1,None,False,126,415.8,5,8,316.8,False,None,316.8
+117994,62841,1,outpatient procedure,procedure,31,1,LT,False,101,2016.0,7,1,436.8,False,None,436.8
+117995,62841,2,outpatient procedure,procedure,25,1,RT,False,101,2484.0,7,1,538.2,False,None,538.2
+117996,62841,3,outpatient procedure,procedure,12,1,None,False,101,1656.0,7,1,358.8,False,None,358.8
+118066,62877,1,outpatient procedure,procedure,1,1,None,False,95,1326.0,8,2,822.9,False,None,822.9
+118118,62908,1,office visit,laboratory,29,1,None,False,48,32.76,5,10,24.44,False,None,24.44
+118167,62934,1,telehealth visit,telehealth E/M,9,1,95,False,63,212.08,3,10,165.44,False,None,165.44
+118212,62955,1,office visit,office E/M,6,1,None,False,14,289.51,4,5,131.0,False,None,131.0
+118264,62981,1,office visit,office E/M,5,1,None,False,76,594.0,7,8,316.8,False,None,316.8
+118265,62981,2,office visit,office E/M,11,1,None,False,76,662.4,7,8,353.28,False,None,353.28
+118266,62981,3,office visit,office E/M,10,1,25,False,76,471.6,7,8,251.52,False,None,251.52
+118732,63231,1,outpatient procedure,procedure,24,1,None,False,30,900.0,7,8,480.0,False,None,480.0
+118733,63231,2,outpatient procedure,procedure,1,1,None,False,30,1404.0,7,8,748.8,False,None,748.8
+118734,63231,3,outpatient procedure,procedure,24,1,None,False,30,900.0,7,8,480.0,False,None,480.0
+118879,63316,1,lab only,laboratory,21,1,None,False,101,36.0,7,3,10.5,False,None,10.5
+118880,63316,2,lab only,laboratory,29,1,None,False,101,46.8,7,3,13.65,False,None,13.65
+118881,63316,3,lab only,laboratory,4,1,None,False,101,39.6,7,3,11.55,False,None,11.55
+118951,63356,1,office visit,laboratory,15,1,None,False,117,28.64,6,9,5.04,False,None,5.04
+118952,63356,2,office visit,office E/M,6,1,None,False,117,468.98,6,9,82.53,False,None,82.53
+118953,63356,3,office visit,office E/M,5,1,None,False,117,590.7,6,9,103.95,False,None,103.95
+119102,63443,1,lab only,laboratory,22,1,None,False,12,61.2,7,10,31.96,False,None,31.96
+119103,63443,2,lab only,laboratory,29,1,None,False,12,46.8,7,10,24.44,False,None,24.44
+119104,63443,3,lab only,laboratory,7,1,None,False,12,14.4,7,10,7.52,False,None,7.52
+119105,63443,4,lab only,laboratory,29,1,None,False,12,46.8,7,10,24.44,False,None,24.44
+119157,63471,1,physical therapy,therapy,33,2,GP,False,7,207.64,6,6,80.04,False,None,80.04
+119158,63471,2,physical therapy,therapy,33,2,GP,False,7,207.64,6,6,80.04,False,None,80.04
+119159,63471,3,physical therapy,therapy,17,1,GP,False,7,375.9,6,6,144.9,False,None,144.9
+119160,63471,4,physical therapy,therapy,33,1,GP,False,7,103.82,6,6,40.02,False,None,40.02
+119752,63776,1,telehealth visit,telehealth E/M,9,1,95,False,47,221.76,5,4,128.48,False,None,128.48
+119783,63796,1,office visit,office E/M,8,1,None,False,76,619.2,7,1,134.16,False,None,134.16
+119784,63796,2,office visit,office E/M,11,1,None,False,76,662.4,7,1,143.52,False,None,143.52
+119841,63828,1,telehealth visit,telehealth E/M,14,1,95,False,83,446.4,7,5,124.0,False,None,124.0
+119842,63828,2,telehealth visit,telehealth E/M,9,1,95,False,83,316.8,7,5,88.0,False,None,88.0
+119843,63828,3,telehealth visit,telehealth E/M,9,1,95,False,83,316.8,7,5,88.0,False,None,88.0
+120043,63930,1,imaging,imaging,3,1,None,False,74,298.35,4,2,284.85,False,None,284.85
+120066,63941,1,office visit,office E/M,5,1,None,False,134,397.65,3,5,165.0,False,None,165.0
+120067,63941,2,office visit,laboratory,7,1,None,False,134,9.64,3,5,4.0,False,None,4.0
+120072,63945,1,emergency,emergency E/M,19,1,None,False,12,820.8,7,9,143.64,False,None,143.64
+120399,64109,1,emergency,laboratory,29,1,None,False,7,46.54,6,5,13.0,False,None,13.0
+120834,64340,1,telehealth visit,telehealth E/M,9,1,95,False,49,299.2,8,7,88.88,False,None,88.88
+120955,64405,1,office visit,office E/M,11,1,None,False,63,443.44,3,10,345.92,Pending,None,0.0
+120956,64405,2,office visit,laboratory,21,1,None,False,63,24.1,3,10,18.8,Pending,None,0.0
+120957,64405,3,office visit,office E/M,2,1,None,False,63,221.72,3,10,172.96,Pending,None,0.0
+120985,64418,1,office visit,office E/M,11,1,None,False,66,443.44,3,8,353.28,False,None,353.28
+120986,64418,2,office visit,office E/M,5,1,None,False,66,397.65,3,8,316.8,False,None,316.8
+120987,64418,3,office visit,laboratory,22,1,None,False,66,40.97,3,8,32.64,False,None,32.64
+121037,64439,1,imaging,imaging,23,1,None,False,29,475.15,4,3,225.75,False,None,225.75
+121038,64439,2,imaging,imaging,16,1,RT,False,29,464.1,4,3,220.5,False,None,220.5
+121241,64540,1,office visit,office E/M,5,1,None,False,89,364.65,4,6,227.7,False,None,227.7
+121242,64540,2,office visit,office E/M,2,1,None,False,89,203.32,4,6,126.96,False,None,126.96
+121243,64540,3,office visit,office E/M,11,1,None,False,89,406.64,4,6,253.92,False,None,253.92
+121244,64540,4,office visit,office E/M,2,1,None,False,89,203.32,4,6,126.96,False,None,126.96
+121245,64540,5,office visit,office E/M,8,1,None,False,89,380.12,4,6,237.36,False,None,237.36
+121396,64627,1,lab only,laboratory,15,1,None,False,80,19.28,3,9,5.04,False,None,5.04
+121409,64635,1,emergency,emergency E/M,36,1,None,False,44,494.45,1,6,200.1,False,None,200.1
+121410,64635,2,emergency,emergency E/M,20,1,None,False,44,1329.9,1,6,538.2,False,None,538.2
+121643,64753,1,imaging,imaging,35,1,None,False,49,697.0,8,7,207.05,False,None,207.05
+122018,64948,1,imaging,imaging,35,1,None,False,111,494.05,3,2,432.55,False,None,432.55
+122019,64949,1,office visit,office E/M,5,1,None,False,37,415.8,5,4,240.9,False,None,240.9
+122020,64949,2,office visit,office E/M,11,1,None,False,37,463.68,5,4,268.64,False,None,268.64
+122269,65076,1,office visit,office E/M,11,1,None,False,64,406.64,4,5,184.0,False,None,184.0
+122947,65432,1,imaging,imaging,23,1,None,False,17,769.7,6,2,453.65,False,None,453.65
+123079,65506,1,physical therapy,therapy,33,2,GP,False,7,207.64,6,8,111.36,False,None,111.36
+123447,65691,1,office visit,office E/M,2,1,None,False,55,221.72,3,10,172.96,False,None,172.96
+123448,65691,2,office visit,laboratory,7,1,None,False,55,9.64,3,10,7.52,False,None,7.52
+123449,65691,3,office visit,office E/M,6,1,None,False,55,315.71,3,10,246.28,False,None,246.28
+123450,65691,4,office visit,office E/M,11,1,None,False,55,443.44,3,10,345.92,False,None,345.92
+123451,65691,5,office visit,office E/M,6,1,None,False,55,315.71,3,10,246.28,False,None,246.28
+123456,65694,1,lab only,laboratory,15,1,None,False,107,27.2,8,9,5.04,False,None,5.04
+123682,65820,1,emergency,laboratory,22,1,None,False,66,40.97,3,9,10.71,False,None,10.71
+123683,65820,2,emergency,imaging,16,1,LT,False,66,506.1,3,9,132.3,False,None,132.3
+123712,65834,1,emergency,emergency E/M,19,1,None,False,116,816.24,6,4,332.88,False,None,332.88
+123713,65835,1,emergency,laboratory,7,1,None,False,18,14.4,7,1,3.12,False,None,3.12
+123714,65835,2,emergency,emergency E/M,20,1,None,False,18,1404.0,7,1,304.2,False,None,304.2
+123715,65835,3,emergency,emergency E/M,19,1,None,False,18,820.8,7,1,177.84,False,None,177.84
+123716,65835,4,emergency,laboratory,22,1,None,False,18,61.2,7,1,13.26,False,None,13.26
+123824,65891,1,office visit,office E/M,2,1,None,False,99,312.8,8,10,172.96,False,None,172.96
+123867,65918,1,office visit,office E/M,2,1,None,False,123,329.36,6,4,134.32,False,None,134.32
+123868,65918,2,office visit,office E/M,5,1,None,False,123,590.7,6,4,240.9,False,None,240.9
+123869,65918,3,office visit,laboratory,15,1,None,False,123,28.64,6,4,11.68,False,None,11.68
+123870,65918,4,office visit,injection or vaccine,28,1,None,False,123,85.92,6,4,35.04,False,None,35.04
+123923,65951,1,outpatient procedure,laboratory,15,1,None,False,131,17.68,4,5,8.0,False,None,8.0
+123932,65957,1,office visit,office E/M,6,1,None,False,6,446.71,1,7,132.31,False,None,132.31
+123933,65957,2,office visit,office E/M,6,1,None,False,6,446.71,1,7,132.31,False,None,132.31
+123934,65957,3,office visit,office E/M,11,1,None,False,6,627.44,1,7,185.84,False,None,185.84
+123938,65959,1,physical therapy,therapy,33,1,GP,False,68,87.29,2,9,18.27,False,None,18.27
+123939,65959,2,physical therapy,therapy,33,2,GP,False,68,174.58,2,9,36.54,False,None,36.54
+123940,65959,3,physical therapy,therapy,17,1,GP,False,68,316.05,2,9,66.15,False,None,66.15
+123970,65977,1,lab only,laboratory,22,1,None,False,133,37.57,4,5,17.0,False,None,17.0
+123990,65988,1,office visit,office E/M,8,1,None,False,54,414.52,3,10,323.36,False,None,323.36
+124127,66063,1,office visit,office E/M,2,1,None,False,134,221.72,3,1,71.76,False,None,71.76
+124128,66063,2,office visit,injection or vaccine,27,1,None,False,134,101.22,3,1,32.76,False,None,32.76
+124214,66111,1,office visit,office E/M,6,1,None,False,73,446.71,1,10,246.28,False,None,246.28
+124215,66111,2,office visit,office E/M,8,1,None,False,73,586.52,1,10,323.36,False,None,323.36
+124260,66136,1,physical therapy,therapy,30,1,GP,False,59,110.98,6,2,65.41,False,None,65.41
+124261,66136,2,physical therapy,therapy,33,2,GP,False,59,207.64,6,2,122.38,False,None,122.38
+124262,66136,3,physical therapy,therapy,17,1,GP,False,59,375.9,6,2,221.55,False,None,221.55
+124309,66165,1,telehealth visit,telehealth E/M,14,1,95,False,136,373.24,2,9,78.12,False,None,78.12
+124310,66165,2,telehealth visit,telehealth E/M,14,1,95,False,136,373.24,2,9,78.12,False,None,78.12
+124330,66175,1,imaging,imaging,26,1,LT,False,84,136.04,6,8,72.96,False,None,72.96
+124331,66175,2,imaging,imaging,23,1,None,False,84,769.7,6,8,412.8,False,None,412.8
+124332,66175,3,imaging,imaging,26,1,None,True,84,136.04,6,8,72.96,True,4.0,0.0
+124333,66175,4,imaging,imaging,3,1,None,False,84,483.3,6,8,259.2,False,None,259.2
+124610,66318,1,outpatient procedure,laboratory,7,1,None,False,124,9.64,3,1,3.12,False,None,3.12
+124710,66370,1,office visit,office E/M,5,1,None,False,99,561.0,8,8,316.8,False,None,316.8
+125434,66763,1,office visit,office E/M,11,1,None,False,25,553.84,2,10,345.92,False,None,345.92
+125435,66763,2,office visit,laboratory,29,1,None,False,25,39.13,2,10,24.44,False,None,24.44
+125477,66784,1,imaging,imaging,32,1,None,False,107,108.8,8,6,44.16,False,None,44.16
+125478,66784,2,imaging,imaging,3,1,None,False,107,459.0,8,6,186.3,False,None,186.3
+125622,66858,1,office visit,injection or vaccine,34,1,RT,False,6,218.24,1,2,135.04,False,None,135.04
+125784,66945,1,office visit,office E/M,5,1,None,False,6,562.65,1,6,227.7,False,None,227.7
+125785,66945,2,office visit,office E/M,2,1,None,False,6,313.72,1,6,126.96,False,None,126.96
+125786,66945,3,office visit,office E/M,11,1,None,False,6,627.44,1,6,253.92,False,None,253.92
+125787,66945,4,office visit,office E/M,6,1,None,False,6,446.71,1,6,180.78,False,None,180.78
+126480,67326,1,emergency,imaging,18,1,None,False,71,640.9,4,7,292.9,False,None,292.9
+126598,67379,1,office visit,injection or vaccine,34,1,LT,False,94,230.4,7,5,64.0,False,None,64.0
+127427,67805,1,office visit,injection or vaccine,34,1,LT,False,58,161.28,5,8,122.88,False,None,122.88
+127497,67844,1,imaging,imaging,35,1,None,False,25,617.05,2,6,282.9,False,None,282.9
+127498,67844,2,imaging,imaging,32,1,None,False,25,96.32,2,6,44.16,False,None,44.16
+127660,67936,1,emergency,imaging,23,1,None,False,32,733.15,1,8,412.8,False,None,412.8
+127893,68056,1,telehealth visit,telehealth E/M,14,1,95,False,81,274.04,4,3,130.2,False,None,130.2
+127894,68057,1,outpatient procedure,procedure,1,1,None,False,7,1396.2,6,2,822.9,False,None,822.9
+127895,68057,2,outpatient procedure,procedure,31,1,RT,False,7,2004.8,6,2,1181.6,False,None,1181.6
+127904,68063,1,physical therapy,therapy,30,1,None,True,11,111.6,7,2,65.41,True,4.0,0.0
+127926,68074,1,emergency,emergency E/M,36,1,None,False,133,320.45,4,1,113.1,False,None,113.1
+127927,68074,2,emergency,emergency E/M,36,1,None,False,133,320.45,4,1,113.1,False,None,113.1
+128009,68117,1,lab only,laboratory,29,1,None,False,129,46.54,6,3,13.65,False,None,13.65
+128155,68194,1,imaging,imaging,3,1,None,False,72,340.2,5,7,136.35,False,None,136.35
+128185,68209,1,office visit,laboratory,29,1,None,False,51,46.8,7,6,17.94,False,None,17.94
+128186,68209,2,office visit,laboratory,7,1,None,False,51,14.4,7,6,5.52,False,None,5.52
+128187,68209,3,office visit,office E/M,11,1,None,False,51,662.4,7,6,253.92,False,None,253.92
+128188,68209,4,office visit,office E/M,10,1,25,False,51,471.6,7,6,180.78,False,None,180.78
+128189,68209,5,office visit,office E/M,10,1,25,False,51,471.6,7,6,180.78,False,None,180.78
+128190,68209,6,office visit,injection or vaccine,34,1,LT,False,51,230.4,7,6,88.32,False,None,88.32
+128285,68261,1,office visit,office E/M,10,1,25,False,85,315.71,3,1,102.18,Pending,None,0.0
+128286,68261,2,office visit,office E/M,8,1,None,False,85,414.52,3,1,134.16,Pending,None,0.0
+128287,68261,3,office visit,laboratory,22,1,None,False,85,40.97,3,1,13.26,Pending,None,0.0
+128334,68285,1,office visit,laboratory,21,1,None,False,47,25.2,5,2,21.1,False,None,21.1
+128711,68499,1,office visit,injection or vaccine,34,1,RT,False,51,230.4,7,8,122.88,False,None,122.88
+128712,68499,2,office visit,office E/M,10,1,25,False,51,471.6,7,8,251.52,False,None,251.52
+128713,68499,3,office visit,laboratory,7,1,None,False,51,14.4,7,8,7.68,False,None,7.68
+128714,68499,4,office visit,office E/M,8,1,None,False,51,619.2,7,8,330.24,False,None,330.24
+128795,68545,1,telehealth visit,telehealth E/M,9,1,95,False,120,300.08,1,9,55.44,False,None,55.44
+128796,68545,2,telehealth visit,telehealth E/M,9,1,95,False,120,300.08,1,9,55.44,False,None,55.44
+128797,68545,3,telehealth visit,telehealth E/M,9,1,95,False,120,300.08,1,9,55.44,False,None,55.44
+129179,68745,1,telehealth visit,telehealth E/M,9,1,95,False,68,264.88,2,1,68.64,False,None,68.64
+129180,68745,2,telehealth visit,telehealth E/M,14,1,95,False,68,373.24,2,1,96.72,False,None,96.72
+129181,68745,3,telehealth visit,telehealth E/M,14,1,95,False,68,373.24,2,1,96.72,False,None,96.72
+129377,68836,1,office visit,laboratory,29,1,None,False,88,46.54,6,1,10.14,False,None,10.14
+129782,69052,1,lab only,laboratory,4,1,None,False,41,37.4,8,9,6.93,False,None,6.93
+129783,69052,2,lab only,laboratory,21,1,None,False,41,34.0,8,9,6.3,False,None,6.3
+129790,69059,1,imaging,imaging,23,1,None,False,47,541.8,5,8,412.8,False,None,412.8
+129791,69059,2,imaging,imaging,18,1,None,False,47,730.8,5,8,556.8,False,None,556.8
+129792,69059,3,imaging,imaging,18,1,None,False,47,730.8,5,8,556.8,False,None,556.8
+129793,69059,4,imaging,imaging,32,1,None,False,47,80.64,5,8,61.44,False,None,61.44
+129992,69171,1,telehealth visit,telehealth E/M,9,1,None,True,136,264.88,2,5,88.0,True,4.0,0.0
+130013,69181,1,lab only,laboratory,7,1,None,False,25,12.04,2,2,8.44,False,None,8.44
+130014,69181,2,lab only,laboratory,15,1,None,False,25,24.08,2,2,16.88,False,None,16.88
+130015,69181,3,lab only,laboratory,22,1,None,False,25,51.17,2,2,35.87,False,None,35.87
+130016,69181,4,lab only,laboratory,21,1,None,False,25,30.1,2,2,21.1,False,None,21.1
+130018,69183,1,office visit,office E/M,5,1,None,False,24,496.65,2,10,310.2,False,None,310.2
+130019,69183,2,office visit,office E/M,8,1,None,False,24,517.72,2,10,323.36,False,None,323.36
+130074,69209,1,imaging,imaging,16,1,RT,False,94,756.0,7,1,163.8,False,None,163.8
+130084,69215,1,outpatient procedure,laboratory,21,1,None,False,84,35.8,6,6,13.8,False,None,13.8
+130254,69302,1,office visit,office E/M,10,1,25,False,103,394.31,2,3,137.55,False,None,137.55
+130284,69317,1,lab only,laboratory,22,1,None,False,37,42.84,5,9,10.71,False,None,10.71
+130668,69512,1,office visit,injection or vaccine,34,1,LT,False,119,218.24,1,9,40.32,False,None,40.32
+131026,69714,1,outpatient procedure,laboratory,22,1,None,False,53,61.2,7,8,32.64,False,None,32.64
+131027,69714,2,outpatient procedure,laboratory,15,1,None,False,53,28.8,7,8,15.36,False,None,15.36
+131436,69935,1,office visit,injection or vaccine,27,1,None,False,127,101.22,3,1,32.76,False,None,32.76
+131437,69935,2,office visit,office E/M,2,1,None,False,127,221.72,3,1,71.76,False,None,71.76
+131552,69999,1,office visit,office E/M,10,1,25,False,73,446.71,1,8,251.52,False,None,251.52
+132152,70320,1,office visit,office E/M,6,1,None,False,136,394.31,2,10,246.28,False,None,246.28
+132153,70321,1,office visit,office E/M,2,1,None,False,118,276.92,2,5,92.0,False,None,92.0
+132154,70321,2,office visit,office E/M,8,1,None,False,118,517.72,2,5,172.0,False,None,172.0
+132264,70375,1,office visit,laboratory,22,1,None,False,50,57.8,8,2,35.87,False,None,35.87
+132265,70375,2,office visit,office E/M,10,1,25,False,50,445.4,8,2,276.41,False,None,276.41
+132266,70375,3,office visit,office E/M,5,1,None,False,50,561.0,8,2,348.15,False,None,348.15
+132311,70399,1,office visit,office E/M,6,1,None,False,75,330.12,5,8,251.52,False,None,251.52
+132312,70399,2,office visit,office E/M,2,1,None,False,75,231.84,5,8,176.64,False,None,176.64
+132313,70399,3,office visit,office E/M,2,1,None,False,75,231.84,5,8,176.64,False,None,176.64
+132314,70399,4,office visit,office E/M,10,1,25,False,75,330.12,5,8,251.52,False,None,251.52
+132315,70399,5,office visit,office E/M,6,1,None,False,75,330.12,5,8,251.52,False,None,251.52
+132329,70407,1,office visit,office E/M,5,1,None,False,80,397.65,3,1,128.7,False,None,128.7
+132330,70407,2,office visit,injection or vaccine,27,1,None,False,80,101.22,3,1,32.76,False,None,32.76
+132331,70407,3,office visit,office E/M,11,1,None,False,80,443.44,3,1,143.52,False,None,143.52
+132386,70436,1,office visit,office E/M,8,1,None,False,120,586.52,1,10,323.36,False,None,323.36
+132387,70436,2,office visit,laboratory,22,1,None,False,120,57.97,1,10,31.96,False,None,31.96
+132477,70484,1,imaging,imaging,32,1,None,False,50,108.8,8,4,46.72,False,None,46.72
+132829,70663,1,telehealth visit,telehealth E/M,14,1,95,False,60,422.84,1,8,238.08,False,None,238.08
+133093,70814,1,office visit,laboratory,15,1,None,False,90,20.16,5,1,6.24,False,None,6.24
+133126,70828,1,office visit,laboratory,15,1,None,False,42,24.08,2,6,11.04,False,None,11.04
+133127,70828,2,office visit,office E/M,5,1,None,False,42,496.65,2,6,227.7,False,None,227.7
+133148,70841,1,office visit,office E/M,5,1,None,False,130,561.0,8,1,128.7,Pending,None,0.0
+133159,70849,1,office visit,office E/M,5,1,None,False,55,397.65,3,9,103.95,False,None,103.95
+133188,70867,1,imaging,imaging,3,1,None,False,76,486.0,7,9,85.05,False,None,85.05
+133189,70867,2,imaging,imaging,26,1,RT,False,76,136.8,7,9,23.94,False,None,23.94
+133434,70983,1,imaging,imaging,3,1,None,False,27,325.35,3,4,197.1,False,None,197.1
+133435,70983,2,imaging,imaging,26,1,LT,False,27,91.58,3,4,55.48,False,None,55.48
+133616,71083,1,emergency,emergency E/M,19,1,None,False,121,777.48,1,8,437.76,False,None,437.76
+133635,71095,1,lab only,laboratory,7,1,None,False,12,14.4,7,10,7.52,False,None,7.52
+133637,71097,1,lab only,laboratory,15,1,None,False,96,27.28,1,8,15.36,False,None,15.36
+133696,71121,1,emergency,laboratory,22,1,None,False,68,51.17,2,10,31.96,False,None,31.96
+133697,71121,2,emergency,emergency E/M,36,1,None,False,68,436.45,2,10,272.6,False,None,272.6
+133698,71121,3,emergency,laboratory,29,1,None,False,68,39.13,2,10,24.44,False,None,24.44
+133699,71121,4,emergency,emergency E/M,36,1,None,False,68,436.45,2,10,272.6,False,None,272.6
+133700,71121,5,emergency,emergency E/M,20,1,None,False,68,1173.9,2,10,733.2,False,None,733.2
+133708,71126,1,office visit,office E/M,2,1,None,False,101,331.2,7,4,134.32,False,None,134.32
+133709,71126,2,office visit,office E/M,10,1,25,False,101,471.6,7,4,191.26,False,None,191.26
+133723,71134,1,physical therapy,therapy,33,5,GP,False,123,519.1,6,5,145.0,False,None,145.0
+133724,71134,2,physical therapy,therapy,33,4,GP,False,123,415.28,6,5,116.0,False,None,116.0
+133725,71134,3,physical therapy,therapy,30,1,GP,False,123,110.98,6,5,31.0,False,None,31.0
+133744,71143,1,telehealth visit,telehealth E/M,9,1,95,False,67,221.76,5,6,121.44,False,None,121.44
+133950,71258,1,outpatient procedure,laboratory,4,1,None,False,56,37.51,1,9,6.93,False,None,6.93
+134209,71411,1,emergency,emergency E/M,20,1,None,False,12,1404.0,7,2,822.9,False,None,822.9
+134309,71461,1,emergency,imaging,35,1,None,False,96,699.05,1,10,385.4,False,None,385.4
+134891,71748,1,lab only,laboratory,22,1,None,False,50,57.8,8,9,10.71,False,None,10.71
+134961,71787,1,office visit,office E/M,2,1,None,False,73,313.72,1,2,194.12,False,None,194.12
+134962,71787,2,office visit,laboratory,15,1,None,False,73,27.28,1,2,16.88,False,None,16.88
+135002,71810,1,telehealth visit,telehealth E/M,14,1,95,False,133,274.04,4,9,78.12,False,None,78.12
+135341,71974,1,outpatient procedure,procedure,12,1,None,False,79,1646.8,6,2,970.6,False,None,970.6
+135342,71974,2,outpatient procedure,laboratory,29,1,None,False,79,46.54,6,2,27.43,False,None,27.43
+135866,72260,1,lab only,laboratory,22,1,None,False,18,61.2,7,6,23.46,False,None,23.46
+135977,72316,1,emergency,emergency E/M,19,1,None,False,78,549.48,3,2,481.08,False,None,481.08
+135978,72316,2,emergency,emergency E/M,20,1,None,False,78,939.9,3,2,822.9,False,None,822.9
+135979,72316,3,emergency,emergency E/M,19,1,None,False,78,549.48,3,2,481.08,False,None,481.08
+136656,72664,1,outpatient procedure,procedure,24,1,None,False,64,552.5,4,1,195.0,False,None,195.0
+136670,72675,1,lab only,laboratory,15,1,None,False,28,19.28,3,9,5.04,False,None,5.04
+136706,72697,1,office visit,injection or vaccine,28,1,None,False,20,72.24,2,2,50.64,False,None,50.64
+137009,72855,1,office visit,laboratory,22,1,None,False,78,40.97,3,9,10.71,False,None,10.71
+137010,72855,2,office visit,office E/M,6,1,None,False,78,315.71,3,9,82.53,False,None,82.53
+137022,72865,1,office visit,office E/M,2,1,None,False,13,329.36,6,6,126.96,False,None,126.96
+137023,72865,2,office visit,laboratory,22,1,None,False,13,60.86,6,6,23.46,False,None,23.46
+137108,72915,1,office visit,office E/M,10,1,25,False,111,315.71,3,3,137.55,False,None,137.55
+137205,72965,1,telehealth visit,telehealth E/M,9,1,95,False,132,212.08,3,9,55.44,False,None,55.44
+137206,72965,2,telehealth visit,telehealth E/M,9,1,95,False,132,212.08,3,9,55.44,False,None,55.44
+137207,72965,3,telehealth visit,telehealth E/M,14,1,95,False,132,298.84,3,9,78.12,False,None,78.12
+137344,73038,1,imaging,imaging,16,1,RT,False,99,714.0,8,3,220.5,False,None,220.5
+137345,73038,2,imaging,imaging,16,1,RT,False,99,714.0,8,3,220.5,False,None,220.5
+137534,73149,1,office visit,office E/M,8,1,None,False,108,414.52,3,4,251.12,False,None,251.12
+137535,73149,2,office visit,office E/M,11,1,None,False,108,443.44,3,4,268.64,False,None,268.64
+137562,73159,1,office visit,office E/M,8,1,None,False,67,433.44,5,3,180.6,False,None,180.6
+137563,73159,2,office visit,office E/M,11,1,None,False,67,463.68,5,3,193.2,False,None,193.2
+137682,73218,1,imaging,imaging,18,1,None,False,123,1038.2,6,9,182.7,Pending,None,0.0
+137713,73234,1,lab only,laboratory,7,1,None,False,47,10.08,5,8,7.68,False,None,7.68
+137714,73234,2,lab only,laboratory,15,1,None,False,47,20.16,5,8,15.36,False,None,15.36
+137715,73234,3,lab only,laboratory,29,1,None,False,47,32.76,5,8,24.96,False,None,24.96
+137722,73238,1,imaging,imaging,26,1,RT,False,25,114.38,2,9,23.94,False,None,23.94
+137758,73255,1,emergency,emergency E/M,36,1,None,False,34,519.1,6,6,200.1,False,None,200.1
+137884,73321,1,physical therapy,therapy,30,2,GP,False,123,221.96,6,6,85.56,False,None,85.56
+137885,73321,2,physical therapy,therapy,30,1,GP,False,123,110.98,6,6,42.78,False,None,42.78
+137886,73321,3,physical therapy,therapy,33,3,GP,False,123,311.46,6,6,120.06,False,None,120.06
+138075,73428,1,office visit,office E/M,5,1,None,False,45,364.65,4,8,316.8,False,None,316.8
+138206,73507,1,office visit,office E/M,10,1,25,False,31,315.71,3,1,102.18,Pending,None,0.0
+138445,73629,1,office visit,office E/M,5,1,None,False,99,561.0,8,9,103.95,False,None,103.95
+138446,73629,2,office visit,office E/M,2,1,None,False,99,312.8,8,9,57.96,False,None,57.96
+138447,73629,3,office visit,laboratory,15,1,None,False,99,27.2,8,9,5.04,False,None,5.04
+138518,73666,1,imaging,imaging,3,1,None,False,12,486.0,7,9,85.05,Pending,None,0.0
+138519,73666,2,imaging,imaging,3,1,None,False,12,486.0,7,9,85.05,Pending,None,0.0
+138520,73666,3,imaging,imaging,16,1,LT,False,12,756.0,7,9,132.3,Pending,None,0.0
+138528,73670,1,office visit,laboratory,7,1,None,False,103,12.04,2,3,4.2,False,None,4.2
+138901,73871,1,lab only,laboratory,21,1,None,False,63,24.1,3,1,7.8,Pending,None,0.0
+138919,73878,1,office visit,laboratory,21,1,None,False,19,34.1,1,1,7.8,False,None,7.8
+138931,73886,1,office visit,office E/M,2,1,None,False,114,221.72,3,10,172.96,False,None,172.96
+139027,73944,1,office visit,office E/M,5,1,None,False,85,397.65,3,7,166.65,False,None,166.65
+139028,73944,2,office visit,office E/M,5,1,None,False,85,397.65,3,7,166.65,False,None,166.65
+139622,74279,1,outpatient procedure,procedure,31,1,LT,False,107,1904.0,8,2,1181.6,False,None,1181.6
+139623,74279,2,outpatient procedure,procedure,24,1,None,False,107,850.0,8,2,527.5,False,None,527.5
+139624,74279,3,outpatient procedure,procedure,24,1,None,False,107,850.0,8,2,527.5,False,None,527.5
+139625,74279,4,outpatient procedure,procedure,24,1,None,False,107,850.0,8,2,527.5,False,None,527.5
+139680,74311,1,office visit,laboratory,29,1,None,False,60,44.33,1,7,13.13,False,None,13.13
+139926,74440,1,physical therapy,therapy,17,1,GP,False,111,253.05,3,9,66.15,False,None,66.15
+139927,74440,2,physical therapy,therapy,30,1,GP,False,111,74.71,3,9,19.53,False,None,19.53
+139928,74440,3,physical therapy,therapy,30,3,GP,False,111,224.13,3,9,58.59,False,None,58.59
+140170,74560,1,lab only,laboratory,21,1,None,False,33,36.0,7,6,13.8,False,None,13.8
+140171,74560,2,lab only,laboratory,4,1,None,False,33,39.6,7,6,15.18,False,None,15.18
+140172,74560,3,lab only,laboratory,15,1,None,False,33,28.8,7,6,11.04,False,None,11.04
+140446,74713,1,telehealth visit,telehealth E/M,9,1,95,False,8,299.2,8,4,128.48,False,None,128.48
+140447,74713,2,telehealth visit,telehealth E/M,14,1,95,False,8,421.6,8,4,181.04,False,None,181.04
+140560,74760,1,lab only,laboratory,7,1,None,False,42,12.04,2,9,2.52,Pending,None,0.0
+140905,74945,1,office visit,laboratory,4,1,None,False,57,24.31,4,1,8.58,Pending,None,0.0
+140906,74945,2,office visit,office E/M,8,1,None,False,57,380.12,4,1,134.16,Pending,None,0.0
+141047,75017,1,telehealth visit,telehealth E/M,9,1,95,False,36,300.08,1,8,168.96,False,None,168.96
+141048,75017,2,telehealth visit,telehealth E/M,14,1,95,False,36,422.84,1,8,238.08,False,None,238.08
+141111,75051,1,physical therapy,therapy,17,1,GP,False,119,358.05,1,10,197.4,False,None,197.4
+141657,75330,1,outpatient procedure,laboratory,15,1,None,False,125,28.64,6,6,11.04,False,None,11.04
+141658,75330,2,outpatient procedure,procedure,25,1,RT,False,125,2470.2,6,6,952.2,False,None,952.2
+141659,75330,3,outpatient procedure,procedure,12,1,None,False,125,1646.8,6,6,634.8,False,None,634.8
+141660,75330,4,outpatient procedure,procedure,12,1,None,False,125,1646.8,6,6,634.8,False,None,634.8
+141661,75330,5,outpatient procedure,procedure,12,1,None,False,125,1646.8,6,6,634.8,False,None,634.8
+141852,75430,1,lab only,laboratory,15,1,None,False,49,27.2,8,5,8.0,False,None,8.0
+142092,75552,1,telehealth visit,telehealth E/M,9,1,95,False,73,300.08,1,6,121.44,False,None,121.44
+142477,75742,1,imaging,imaging,3,1,None,False,136,406.35,2,4,197.1,False,None,197.1
+142478,75742,2,imaging,imaging,35,1,None,False,136,617.05,2,4,299.3,False,None,299.3
+142479,75742,3,imaging,imaging,16,1,RT,False,136,632.1,2,4,306.6,False,None,306.6
+142480,75742,4,imaging,imaging,26,1,RT,False,136,114.38,2,4,55.48,False,None,55.48
+142641,75840,1,office visit,office E/M,6,1,None,False,130,445.4,8,8,251.52,False,None,251.52
+142676,75857,1,imaging,imaging,32,1,None,False,120,109.12,1,6,44.16,False,None,44.16
+142679,75860,1,lab only,laboratory,29,1,None,False,32,44.33,1,7,13.13,False,None,13.13
+142780,75916,1,office visit,laboratory,15,1,None,False,83,28.8,7,10,15.04,False,None,15.04
+142878,75967,1,outpatient procedure,procedure,31,1,LT,False,38,1237.6,4,10,1052.8,False,None,1052.8
+142909,75982,1,emergency,imaging,32,1,None,False,19,109.12,1,7,32.32,False,None,32.32
+142910,75982,2,emergency,laboratory,4,1,None,False,19,37.51,1,7,11.11,False,None,11.11
+143039,76060,1,office visit,office E/M,10,1,25,False,59,468.98,6,4,191.26,False,None,191.26
+143382,76246,1,telehealth visit,telehealth E/M,14,1,None,True,65,443.92,6,10,233.12,False,None,233.12
+143497,76301,1,imaging,imaging,32,1,None,False,119,109.12,1,6,44.16,Pending,None,0.0
+143498,76301,2,imaging,imaging,18,1,None,False,119,988.9,1,6,400.2,Pending,None,0.0
+143507,76308,1,lab only,laboratory,29,1,None,False,60,44.33,1,3,13.65,Pending,None,0.0
+143508,76308,2,lab only,laboratory,4,1,None,False,60,37.51,1,3,11.55,Pending,None,0.0
+143618,76366,1,telehealth visit,telehealth E/M,14,1,95,False,16,274.04,4,6,171.12,False,None,171.12
+143722,76422,1,emergency,emergency E/M,36,1,None,False,109,349.45,3,9,91.35,Pending,None,0.0
+143723,76422,2,emergency,emergency E/M,36,1,None,False,109,349.45,3,9,91.35,Pending,None,0.0
+143724,76422,3,emergency,laboratory,22,1,None,False,109,40.97,3,9,10.71,Pending,None,0.0
+143725,76422,4,emergency,emergency E/M,36,1,None,False,109,349.45,3,9,91.35,Pending,None,0.0
+143726,76422,5,emergency,emergency E/M,36,1,None,False,109,349.45,3,9,91.35,Pending,None,0.0
+143830,76484,1,office visit,office E/M,5,1,None,False,9,496.65,2,7,166.65,False,None,166.65
+143914,76520,1,imaging,imaging,16,1,LT,False,71,464.1,4,7,212.1,False,None,212.1
+144069,76602,1,office visit,office E/M,11,1,None,False,36,627.44,1,4,268.64,False,None,268.64
+144070,76602,2,office visit,office E/M,2,1,None,False,36,313.72,1,4,134.32,False,None,134.32
+144071,76602,3,office visit,office E/M,8,1,None,False,36,586.52,1,4,251.12,False,None,251.12
+144474,76827,1,lab only,laboratory,7,1,None,False,75,10.08,5,6,5.52,Pending,None,0.0
+144475,76827,2,lab only,laboratory,29,1,None,False,75,32.76,5,6,17.94,Pending,None,0.0
+144476,76827,3,lab only,laboratory,7,1,None,False,75,10.08,5,6,5.52,Pending,None,0.0
+144682,76937,1,office visit,laboratory,4,1,None,False,8,37.4,8,1,8.58,Pending,None,0.0
+144817,77011,1,lab only,laboratory,21,1,None,False,54,24.1,3,5,10.0,False,None,10.0
+144843,77028,1,lab only,laboratory,15,1,None,False,9,24.08,2,4,11.68,False,None,11.68
+144938,77083,1,office visit,office E/M,5,1,None,False,43,590.7,6,6,227.7,Pending,None,0.0
+144970,77100,1,office visit,office E/M,5,1,None,False,46,562.65,1,10,310.2,False,None,310.2
+144994,77114,1,office visit,office E/M,10,1,25,False,20,394.31,2,8,251.52,False,None,251.52
+144995,77114,2,office visit,injection or vaccine,28,1,None,False,20,72.24,2,8,46.08,False,None,46.08
+145221,77229,1,office visit,office E/M,11,1,None,False,10,463.68,5,8,353.28,False,None,353.28
+145333,77284,1,office visit,laboratory,4,1,None,False,106,37.51,1,8,21.12,False,None,21.12
+145334,77284,2,office visit,office E/M,11,1,None,False,106,627.44,1,8,353.28,False,None,353.28
+145335,77284,3,office visit,laboratory,21,1,None,False,106,34.1,1,8,19.2,False,None,19.2
+145336,77284,4,office visit,office E/M,2,1,None,False,106,313.72,1,8,176.64,False,None,176.64
+145375,77309,1,physical therapy,therapy,17,1,GP,False,10,264.6,5,10,197.4,False,None,197.4
+145453,77348,1,telehealth visit,telehealth E/M,14,1,95,False,128,298.84,3,9,78.12,Pending,None,0.0
+145454,77348,2,telehealth visit,telehealth E/M,14,1,95,False,128,298.84,3,9,78.12,Pending,None,0.0
+145460,77351,1,telehealth visit,telehealth E/M,14,1,95,False,129,443.92,6,4,181.04,Pending,None,0.0
+145575,77412,1,office visit,office E/M,6,1,None,False,111,315.71,3,4,191.26,False,None,191.26
+145576,77412,2,office visit,office E/M,2,1,None,False,111,221.72,3,4,134.32,False,None,134.32
+145828,77537,1,emergency,imaging,26,1,LT,False,23,91.58,3,9,23.94,Pending,None,0.0
+145962,77613,1,office visit,office E/M,6,1,None,False,60,446.71,1,3,137.55,Pending,None,0.0
+145963,77613,2,office visit,office E/M,8,1,None,False,60,586.52,1,3,180.6,Pending,None,0.0
+145964,77613,3,office visit,laboratory,21,1,None,False,60,34.1,1,3,10.5,Pending,None,0.0
+146196,77740,1,office visit,office E/M,10,1,25,False,9,394.31,2,4,191.26,False,None,191.26
+146197,77740,2,office visit,office E/M,2,1,None,False,9,276.92,2,4,134.32,False,None,134.32
+147061,78182,1,office visit,office E/M,10,1,None,True,10,330.12,5,10,246.28,True,4.0,0.0
+147090,78200,1,outpatient procedure,procedure,12,1,None,False,8,1564.0,8,2,970.6,Pending,None,0.0
+147142,78231,1,imaging,imaging,23,1,None,False,118,647.15,2,5,215.0,False,None,215.0
+147211,78271,1,imaging,imaging,18,1,None,False,131,640.9,4,6,400.2,False,None,400.2
+147221,78277,1,office visit,injection or vaccine,27,1,None,False,50,142.8,8,7,42.42,Pending,None,0.0
+147274,78306,1,office visit,office E/M,5,1,None,False,139,496.65,2,1,128.7,Pending,None,0.0
+147275,78306,2,office visit,office E/M,10,1,25,False,139,394.31,2,1,102.18,Pending,None,0.0
+147286,78311,1,office visit,laboratory,4,1,None,False,9,33.11,2,2,23.21,False,None,23.21
+147287,78311,2,office visit,injection or vaccine,28,1,None,False,9,72.24,2,2,50.64,False,None,50.64
+147288,78311,3,office visit,office E/M,6,1,None,False,9,394.31,2,2,276.41,False,None,276.41
+147289,78311,4,office visit,laboratory,4,1,None,False,9,33.11,2,2,23.21,False,None,23.21
+147327,78333,1,office visit,laboratory,15,1,None,False,9,24.08,2,9,5.04,Pending,None,0.0
+147328,78333,2,office visit,office E/M,8,1,None,False,9,517.72,2,9,108.36,Pending,None,0.0
+147512,78435,1,imaging,imaging,32,1,None,False,58,80.64,5,6,44.16,Pending,None,0.0
+147721,78550,1,office visit,office E/M,11,1,None,False,9,553.84,2,9,115.92,Pending,None,0.0
+147722,78550,2,office visit,office E/M,8,1,None,False,9,517.72,2,9,108.36,Pending,None,0.0
+147826,78613,1,office visit,office E/M,5,1,None,False,8,561.0,8,8,316.8,Pending,None,0.0
+147827,78613,2,office visit,office E/M,11,1,None,False,8,625.6,8,8,353.28,Pending,None,0.0
+147828,78613,3,office visit,office E/M,2,1,None,False,8,312.8,8,8,176.64,Pending,None,0.0
+147829,78613,4,office visit,laboratory,22,1,None,False,8,57.8,8,8,32.64,Pending,None,0.0
+147839,78618,1,office visit,laboratory,21,1,None,False,114,24.1,3,1,7.8,Pending,None,0.0
+147840,78618,2,office visit,office E/M,11,1,None,False,114,443.44,3,1,143.52,Pending,None,0.0
+148039,78721,1,imaging,imaging,32,1,None,False,50,108.8,8,9,20.16,Pending,None,0.0
+148040,78721,2,imaging,imaging,18,1,None,False,50,986.0,8,9,182.7,Pending,None,0.0
+148041,78721,3,imaging,imaging,3,1,None,False,50,459.0,8,9,85.05,Pending,None,0.0
+148042,78721,4,imaging,imaging,23,1,None,False,50,731.0,8,9,135.45,Pending,None,0.0
+148242,78830,1,outpatient procedure,laboratory,22,1,None,False,20,51.17,2,8,32.64,False,None,32.64
+148243,78830,2,outpatient procedure,procedure,1,1,None,False,20,1173.9,2,8,748.8,False,None,748.8
+148259,78839,1,physical therapy,therapy,33,3,GP,False,9,261.87,2,1,67.86,False,None,67.86
+148260,78839,2,physical therapy,therapy,30,2,GP,False,9,186.62,2,1,48.36,False,None,48.36
+148261,78839,3,physical therapy,therapy,17,1,GP,False,9,316.05,2,1,81.9,False,None,81.9
+148419,78923,1,lab only,laboratory,21,1,None,False,125,35.8,6,5,10.0,False,None,10.0
+148420,78923,2,lab only,laboratory,29,1,None,False,125,46.54,6,5,13.0,False,None,13.0
+148421,78923,3,lab only,laboratory,4,1,None,False,125,39.38,6,5,11.0,False,None,11.0
+148468,78949,1,office visit,office E/M,10,1,25,False,130,445.4,8,6,180.78,Pending,None,0.0
+148469,78949,2,office visit,office E/M,6,1,None,False,130,445.4,8,6,180.78,Pending,None,0.0
+148470,78949,3,office visit,office E/M,11,1,None,False,130,625.6,8,6,253.92,Pending,None,0.0
+148471,78949,4,office visit,laboratory,4,1,None,False,130,37.4,8,6,15.18,Pending,None,0.0
+148501,78962,1,lab only,laboratory,7,1,None,False,10,10.08,5,6,5.52,False,None,5.52
+148502,78962,2,lab only,laboratory,21,1,None,False,10,25.2,5,6,13.8,False,None,13.8
+148858,79148,1,lab only,laboratory,7,1,None,False,26,9.64,3,1,3.12,Pending,None,0.0
+148859,79148,2,lab only,laboratory,15,1,None,False,26,19.28,3,1,6.24,Pending,None,0.0
+149012,79229,1,outpatient procedure,laboratory,7,1,None,False,47,10.08,5,6,5.52,Pending,None,0.0
+149043,79246,1,emergency,laboratory,29,1,None,False,48,32.76,5,5,13.0,False,None,13.0
+149046,79248,1,emergency,emergency E/M,20,1,None,False,9,1173.9,2,5,390.0,False,None,390.0
+149047,79248,2,emergency,emergency E/M,20,1,None,False,9,1173.9,2,5,390.0,False,None,390.0
+149143,79297,1,office visit,office E/M,8,1,None,False,91,380.12,4,6,237.36,False,None,237.36
+149146,79300,1,office visit,office E/M,6,1,None,False,27,315.71,3,10,246.28,False,None,246.28
+149791,79650,1,office visit,office E/M,11,1,None,False,93,553.84,2,1,143.52,Pending,None,0.0
+149792,79650,2,office visit,office E/M,10,1,25,False,93,394.31,2,1,102.18,Pending,None,0.0
+149984,79758,1,office visit,laboratory,7,1,None,False,9,12.04,2,1,3.12,Pending,None,0.0
+149985,79758,2,office visit,injection or vaccine,28,1,None,False,9,72.24,2,1,18.72,Pending,None,0.0
+150024,79779,1,outpatient procedure,procedure,31,1,RT,False,67,1411.2,5,1,436.8,Pending,None,0.0
+150173,79861,1,office visit,office E/M,6,1,None,False,56,446.71,1,1,102.18,Pending,None,0.0
+150174,79861,2,office visit,injection or vaccine,34,1,RT,False,56,218.24,1,1,49.92,Pending,None,0.0
+150683,80115,1,office visit,office E/M,5,1,None,False,12,594.0,7,5,165.0,False,None,165.0
+150684,80115,2,office visit,office E/M,8,1,None,False,12,619.2,7,5,172.0,False,None,172.0
+150813,80190,1,outpatient procedure,procedure,31,1,LT,False,39,1237.6,4,1,436.8,Pending,None,0.0
+150814,80190,2,outpatient procedure,laboratory,7,1,None,False,39,8.84,4,1,3.12,Pending,None,0.0
+150878,80225,1,office visit,laboratory,4,1,None,False,130,37.4,8,3,11.55,Pending,None,0.0
+150879,80225,2,office visit,injection or vaccine,28,1,None,False,130,81.6,8,3,25.2,Pending,None,0.0
+151186,80384,1,emergency,emergency E/M,19,1,None,False,15,820.8,7,8,437.76,Pending,None,0.0
+151583,80589,1,office visit,office E/M,5,1,None,False,41,561.0,8,1,128.7,Pending,None,0.0
+151891,80741,1,office visit,office E/M,10,1,25,False,130,445.4,8,4,191.26,Pending,None,0.0
+152040,80828,1,office visit,laboratory,22,1,None,False,8,57.8,8,3,17.85,Pending,None,0.0
+152041,80828,2,office visit,laboratory,4,1,None,False,8,37.4,8,3,11.55,Pending,None,0.0
+152042,80828,3,office visit,laboratory,4,1,None,False,8,37.4,8,3,11.55,Pending,None,0.0
+152128,80873,1,telehealth visit,telehealth E/M,14,1,95,False,58,312.48,5,10,233.12,False,None,233.12
+152129,80873,2,telehealth visit,telehealth E/M,9,1,95,False,58,221.76,5,10,165.44,False,None,165.44
+152148,80887,1,imaging,imaging,23,1,None,False,55,518.15,3,7,217.15,Pending,None,0.0
+152149,80887,2,imaging,imaging,32,1,None,False,55,77.12,3,7,32.32,Pending,None,0.0
+152384,81015,1,lab only,laboratory,15,1,None,False,36,27.28,1,6,11.04,Pending,None,0.0
+152385,81015,2,lab only,laboratory,29,1,None,False,36,44.33,1,6,17.94,Pending,None,0.0
+152432,81042,1,office visit,office E/M,6,1,None,False,9,394.31,2,4,191.26,Pending,None,0.0
+152698,81176,1,telehealth visit,telehealth E/M,9,1,95,False,38,194.48,4,8,168.96,False,None,168.96
+152699,81176,2,telehealth visit,telehealth E/M,14,1,95,False,38,274.04,4,8,238.08,False,None,238.08
+152852,81260,1,imaging,imaging,18,1,None,False,8,986.0,8,7,292.9,Pending,None,0.0
+152866,81268,1,telehealth visit,telehealth E/M,14,1,95,False,32,422.84,1,1,96.72,Pending,None,0.0
+152867,81268,2,telehealth visit,telehealth E/M,9,1,95,False,32,300.08,1,1,68.64,Pending,None,0.0
+152868,81268,3,telehealth visit,telehealth E/M,14,1,95,False,32,422.84,1,1,96.72,Pending,None,0.0
+152966,81320,1,office visit,laboratory,7,1,None,False,8,13.6,8,6,5.52,Pending,None,0.0
+153288,81497,1,office visit,office E/M,2,1,None,False,104,312.8,8,4,134.32,Pending,None,0.0
+153423,81576,1,telehealth visit,telehealth E/M,14,1,95,False,90,312.48,5,1,96.72,Pending,None,0.0
+153424,81576,2,telehealth visit,telehealth E/M,9,1,95,False,90,221.76,5,1,68.64,Pending,None,0.0
+153564,81648,1,office visit,laboratory,29,1,None,False,129,46.54,6,2,27.43,Pending,None,0.0
+153565,81648,2,office visit,office E/M,8,1,None,False,129,615.76,6,2,362.92,Pending,None,0.0
+153566,81648,3,office visit,office E/M,10,1,25,False,129,468.98,6,2,276.41,Pending,None,0.0
+153730,81727,1,office visit,injection or vaccine,28,1,None,False,42,72.24,2,2,50.64,Pending,None,0.0
+153936,81834,1,office visit,office E/M,10,1,25,False,116,468.98,6,1,102.18,Pending,None,0.0
+153937,81834,2,office visit,office E/M,11,1,None,False,116,658.72,6,1,143.52,Pending,None,0.0
+154274,82000,1,outpatient procedure,procedure,25,1,RT,False,9,2076.9,2,10,1297.2,Pending,None,0.0
+154318,82023,1,office visit,laboratory,21,1,None,False,90,25.2,5,2,21.1,Pending,None,0.0
+154537,82136,1,lab only,laboratory,15,1,None,False,10,20.16,5,3,8.4,Pending,None,0.0
+154538,82136,2,lab only,laboratory,22,1,None,False,10,42.84,5,3,17.85,Pending,None,0.0
+154539,82136,3,lab only,laboratory,7,1,None,False,10,10.08,5,3,4.2,Pending,None,0.0
+154540,82136,4,lab only,laboratory,29,1,None,False,10,32.76,5,3,13.65,Pending,None,0.0
+154541,82136,5,lab only,laboratory,7,1,None,False,10,10.08,5,3,4.2,Pending,None,0.0
+154728,82245,1,office visit,laboratory,21,1,None,False,87,30.1,2,6,13.8,Pending,None,0.0
+154914,82345,1,lab only,laboratory,29,1,None,False,10,32.76,5,6,17.94,Pending,None,0.0
+154973,82377,1,imaging,imaging,16,1,RT,False,121,716.1,1,10,394.8,Pending,None,0.0
+154974,82377,2,imaging,imaging,3,1,None,False,121,460.35,1,10,253.8,Pending,None,0.0
+155157,82483,1,imaging,imaging,23,1,None,False,110,475.15,4,1,167.7,Pending,None,0.0
+155320,82576,1,office visit,office E/M,11,1,None,False,124,443.44,3,4,268.64,Pending,None,0.0
+155321,82576,2,office visit,office E/M,8,1,None,False,124,414.52,3,4,251.12,Pending,None,0.0
+155401,82620,1,emergency,emergency E/M,19,1,None,False,9,686.28,2,10,428.64,Pending,None,0.0
+155402,82620,2,emergency,emergency E/M,36,1,None,False,9,436.45,2,10,272.6,Pending,None,0.0
+155528,82689,1,office visit,office E/M,6,1,None,False,10,330.12,5,8,251.52,Pending,None,0.0
+155588,82724,1,office visit,laboratory,22,1,None,False,43,60.86,6,2,35.87,Pending,None,0.0
+156228,83079,1,emergency,laboratory,22,1,None,False,51,61.2,7,8,32.64,Pending,None,0.0
+156229,83079,2,emergency,imaging,26,1,LT,False,51,136.8,7,8,72.96,Pending,None,0.0
+156334,83140,1,telehealth visit,telehealth E/M,9,1,95,False,113,300.08,1,4,128.48,Pending,None,0.0
+156335,83140,2,telehealth visit,telehealth E/M,9,1,95,False,113,300.08,1,4,128.48,Pending,None,0.0
+156367,83157,1,emergency,laboratory,7,1,None,False,125,14.32,6,7,4.04,Pending,None,0.0
+156392,83170,1,office visit,office E/M,6,1,None,False,47,330.12,5,9,82.53,Pending,None,0.0
+156393,83170,2,office visit,office E/M,8,1,None,False,47,433.44,5,9,108.36,Pending,None,0.0
+156444,83194,1,imaging,imaging,26,1,None,True,118,114.38,2,8,72.96,Pending,None,0.0
+156445,83194,2,imaging,imaging,18,1,None,False,118,872.9,2,8,556.8,Pending,None,0.0
+156446,83194,3,imaging,imaging,35,1,None,False,118,617.05,2,8,393.6,Pending,None,0.0
+156447,83194,4,imaging,imaging,32,1,None,False,118,96.32,2,8,61.44,Pending,None,0.0
+156448,83194,5,imaging,imaging,35,1,None,False,118,617.05,2,8,393.6,Pending,None,0.0
+156449,83194,6,imaging,imaging,3,1,None,False,118,406.35,2,8,259.2,Pending,None,0.0
+156496,83218,1,office visit,office E/M,5,1,None,False,20,496.65,2,5,165.0,Pending,None,0.0
+156497,83218,2,office visit,office E/M,5,1,None,False,20,496.65,2,5,165.0,Pending,None,0.0
+156906,83446,1,telehealth visit,telehealth E/M,9,1,95,False,80,212.08,3,5,88.0,Pending,None,0.0
+156907,83446,2,telehealth visit,telehealth E/M,14,1,95,False,80,298.84,3,5,124.0,Pending,None,0.0
+157115,83560,1,office visit,office E/M,6,1,None,False,8,445.4,8,10,246.28,Pending,None,0.0
+157116,83560,2,office visit,laboratory,4,1,None,False,8,37.4,8,10,20.68,Pending,None,0.0
+157117,83560,3,office visit,office E/M,8,1,None,False,8,584.8,8,10,323.36,Pending,None,0.0
+157118,83560,4,office visit,laboratory,4,1,None,False,8,37.4,8,10,20.68,Pending,None,0.0
+157234,83623,1,office visit,office E/M,6,1,None,False,130,445.4,8,10,246.28,Pending,None,0.0
+157235,83623,2,office visit,laboratory,22,1,None,False,130,57.8,8,10,31.96,Pending,None,0.0
+157236,83623,3,office visit,office E/M,2,1,None,False,130,312.8,8,10,172.96,Pending,None,0.0
+157858,83964,1,emergency,emergency E/M,20,1,None,False,9,1173.9,2,10,733.2,Pending,None,0.0
+157859,83964,2,emergency,emergency E/M,36,1,None,False,9,436.45,2,10,272.6,Pending,None,0.0
+157886,83978,1,emergency,emergency E/M,19,1,None,False,53,820.8,7,10,428.64,Pending,None,0.0
+157996,84034,1,telehealth visit,telehealth E/M,9,1,95,False,130,299.2,8,4,128.48,Pending,None,0.0
+157997,84034,2,telehealth visit,telehealth E/M,9,1,95,False,130,299.2,8,4,128.48,Pending,None,0.0
+157998,84034,3,telehealth visit,telehealth E/M,9,1,95,False,130,299.2,8,4,128.48,Pending,None,0.0
+158236,84156,1,office visit,office E/M,2,1,None,False,70,331.2,7,9,57.96,Pending,None,0.0
+159146,84646,1,office visit,office E/M,8,1,None,False,70,619.2,7,1,134.16,Pending,None,0.0
+159645,84899,1,lab only,laboratory,7,1,None,False,94,14.4,7,2,8.44,Pending,None,0.0
+159646,84899,2,lab only,laboratory,7,1,None,False,94,14.4,7,2,8.44,Pending,None,0.0
+159647,84899,3,lab only,laboratory,15,1,None,False,94,28.8,7,2,16.88,Pending,None,0.0
+159648,84899,4,lab only,laboratory,7,1,None,False,94,14.4,7,2,8.44,Pending,None,0.0
+159958,85079,1,telehealth visit,telehealth E/M,9,1,95,False,111,212.08,3,5,88.0,Pending,None,0.0
+160161,85182,1,lab only,laboratory,21,1,None,False,10,25.2,5,7,10.1,Pending,None,0.0
+160162,85182,2,lab only,laboratory,29,1,None,False,10,32.76,5,7,13.13,Pending,None,0.0
+160335,85274,1,imaging,imaging,23,1,None,False,84,769.7,6,6,296.7,Pending,None,0.0
+160649,85432,1,outpatient procedure,procedure,25,1,RT,False,57,1524.9,4,1,538.2,Pending,None,0.0
+160702,85460,1,office visit,office E/M,8,1,None,False,79,615.76,6,1,134.16,Pending,None,0.0
+160804,85511,1,office visit,office E/M,6,1,None,False,38,289.51,4,3,137.55,Pending,None,0.0
+160965,85591,1,lab only,laboratory,21,1,None,False,10,25.2,5,1,7.8,Pending,None,0.0
+160966,85591,2,lab only,laboratory,4,1,None,False,10,27.72,5,1,8.58,Pending,None,0.0
+160967,85591,3,lab only,laboratory,15,1,None,False,10,20.16,5,1,6.24,Pending,None,0.0
+161094,85656,1,office visit,office E/M,8,1,None,False,140,586.52,1,1,134.16,Pending,None,0.0

@@ -1,0 +1,1014 @@
+encounter_id,patient_id,provider_id,facility_id,payer_id,encounter_type,visit_rhythm,service_at,service_date,expected_dx_category,dx_coded_wrong,dx_category,primary_dx_code,needs_prior_auth,prior_auth_obtained
+215,18259,90,5,3,office visit,clinic,2025-01-02 15:09:28,2025-01-02,chronic condition,False,chronic condition,J45.909,False,Not required
+276,5581,68,2,1,office visit,clinic,2025-01-02 17:58:54,2025-01-02,chronic condition,False,chronic condition,F41.1,False,Not required
+290,9494,120,1,2,emergency,emergency,2025-01-02 19:16:04,2025-01-02,acute illness or injury,False,acute illness or injury,J18.9,False,Not required
+312,234,77,7,8,lab only,clinic,2025-01-03 08:27:42,2025-01-03,chronic condition,False,chronic condition,E66.9,False,Not required
+323,11496,60,1,2,office visit,clinic,2025-01-03 09:09:52,2025-01-03,chronic condition,False,chronic condition,E66.9,False,Not required
+342,15431,65,6,10,imaging,clinic,2025-01-03 09:47:50,2025-01-03,musculoskeletal,False,musculoskeletal,M17.11,True,True
+415,11685,11,7,8,physical therapy,clinic,2025-01-03 12:27:58,2025-01-03,musculoskeletal,False,musculoskeletal,M54.50,True,True
+471,6587,36,1,4,lab only,clinic,2025-01-03 14:25:57,2025-01-03,chronic condition,False,chronic condition,F32.A,False,Not required
+563,8579,87,2,2,lab only,clinic,2025-01-04 08:40:02,2025-01-04,chronic condition,False,chronic condition,J45.909,False,Not required
+634,999,126,5,10,office visit,clinic,2025-01-06 07:03:13,2025-01-06,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+677,22023,119,1,4,outpatient procedure,clinic,2025-01-06 09:35:55,2025-01-06,digestive or eye (procedural),False,digestive or eye (procedural),Z12.11,True,True
+729,11677,93,2,7,office visit,clinic,2025-01-06 10:56:41,2025-01-06,preventive or screening,False,preventive or screening,Z23,False,Not required
+736,16433,95,8,7,office visit,clinic,2025-01-06 11:09:09,2025-01-06,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+776,17599,68,2,4,office visit,clinic,2025-01-06 12:40:08,2025-01-06,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+886,4331,81,4,1,telehealth visit,clinic,2025-01-06 15:50:03,2025-01-06,chronic condition,False,chronic condition,E66.9,False,Not required
+890,22023,95,8,4,office visit,clinic,2025-01-06 15:55:32,2025-01-06,chronic condition,False,chronic condition,J45.909,False,Not required
+892,15816,11,7,5,imaging,clinic,2025-01-06 16:02:09,2025-01-06,preventive or screening,False,preventive or screening,Z23,False,Not required
+1015,18743,17,6,6,lab only,clinic,2025-01-07 09:45:51,2025-01-07,chronic condition,False,chronic condition,F32.A,False,Not required
+1048,16433,85,3,7,office visit,clinic,2025-01-07 10:40:20,2025-01-07,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+1336,16433,87,2,7,outpatient procedure,clinic,2025-01-08 09:39:16,2025-01-08,digestive or eye (procedural),False,digestive or eye (procedural),Z12.11,True,False
+1442,22579,130,8,9,office visit,clinic,2025-01-08 12:34:41,2025-01-08,chronic condition,False,chronic condition,J45.909,False,Not required
+1699,18743,136,2,6,lab only,clinic,2025-01-09 10:49:58,2025-01-09,chronic condition,False,chronic condition,J45.909,False,Not required
+1773,22023,72,5,4,lab only,clinic,2025-01-09 13:05:14,2025-01-09,chronic condition,False,chronic condition,E66.9,False,Not required
+1829,999,108,3,10,imaging,clinic,2025-01-09 14:44:06,2025-01-09,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,True,True
+1830,4351,73,1,8,outpatient procedure,clinic,2025-01-09 14:44:34,2025-01-09,digestive or eye (procedural),False,digestive or eye (procedural),K57.30,True,True
+1931,5240,140,1,3,emergency,emergency,2025-01-10 06:39:11,2025-01-10,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,False,Not required
+2046,17599,33,7,4,outpatient procedure,clinic,2025-01-10 11:55:56,2025-01-10,digestive or eye (procedural),False,digestive or eye (procedural),Z12.11,True,True
+2259,4696,65,6,10,emergency,emergency,2025-01-11 16:00:22,2025-01-11,acute illness or injury,False,acute illness or injury,S01.81XA,False,Not required
+2339,13183,103,2,2,lab only,clinic,2025-01-13 09:24:35,2025-01-13,preventive or screening,True,acute illness or injury,J18.9,False,Not required
+2373,22099,18,7,5,telehealth visit,clinic,2025-01-13 10:15:28,2025-01-13,chronic condition,False,chronic condition,K21.9,False,Not required
+2436,6828,114,3,10,lab only,clinic,2025-01-13 11:53:24,2025-01-13,chronic condition,False,chronic condition,F32.A,False,Not required
+2460,12577,33,7,2,emergency,emergency,2025-01-13 13:10:12,2025-01-13,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,False,Not required
+2469,13167,74,4,9,office visit,clinic,2025-01-13 13:25:14,2025-01-13,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+2546,19078,49,8,7,office visit,clinic,2025-01-13 15:22:41,2025-01-13,chronic condition,False,chronic condition,K21.9,False,Not required
+2634,2723,87,2,8,telehealth visit,clinic,2025-01-14 08:37:04,2025-01-14,chronic condition,False,chronic condition,E66.9,False,Not required
+2929,9946,24,2,8,outpatient procedure,clinic,2025-01-15 08:26:07,2025-01-15,musculoskeletal,False,musculoskeletal,M25.511,True,True
+3066,13183,75,5,2,imaging,clinic,2025-01-15 13:50:00,2025-01-15,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,True,True
+3218,16433,79,6,7,lab only,clinic,2025-01-16 08:31:23,2025-01-16,chronic condition,False,chronic condition,E66.9,False,Not required
+3260,11367,65,6,7,office visit,clinic,2025-01-16 09:44:04,2025-01-16,chronic condition,False,chronic condition,F41.1,False,Not required
+3268,13247,18,7,9,office visit,clinic,2025-01-16 09:54:44,2025-01-16,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+3298,9874,49,8,5,office visit,clinic,2025-01-16 10:58:37,2025-01-16,chronic condition,False,chronic condition,E11.9,False,Not required
+3314,22101,69,2,8,telehealth visit,clinic,2025-01-16 11:24:24,2025-01-16,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+3330,4208,69,2,8,imaging,clinic,2025-01-16 12:10:52,2025-01-16,preventive or screening,True,chronic condition,E11.9,True,True
+3525,22184,128,3,2,imaging,clinic,2025-01-17 08:51:16,2025-01-17,musculoskeletal,False,musculoskeletal,M25.561,True,True
+3652,5506,13,6,8,telehealth visit,clinic,2025-01-17 14:14:31,2025-01-17,chronic condition,False,chronic condition,E11.9,False,Not required
+3670,4510,68,2,10,outpatient procedure,clinic,2025-01-17 14:35:42,2025-01-17,digestive or eye (procedural),False,digestive or eye (procedural),K63.5,False,Not required
+3946,4208,100,8,8,telehealth visit,clinic,2025-01-21 10:24:01,2025-01-21,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+3960,17599,75,5,4,telehealth visit,clinic,2025-01-21 10:36:31,2025-01-21,chronic condition,False,chronic condition,K21.9,False,Not required
+3974,19698,127,3,1,office visit,clinic,2025-01-21 11:08:03,2025-01-21,chronic condition,False,chronic condition,E66.9,False,Not required
+4062,8117,101,7,10,lab only,clinic,2025-01-21 14:36:13,2025-01-21,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+4091,6587,102,3,4,telehealth visit,clinic,2025-01-21 15:31:32,2025-01-21,chronic condition,False,chronic condition,E11.9,False,Not required
+4138,9838,67,5,1,office visit,clinic,2025-01-21 17:24:26,2025-01-21,chronic condition,False,chronic condition,K21.9,False,Not required
+4316,4696,124,3,10,office visit,clinic,2025-01-22 12:05:51,2025-01-22,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+4383,1107,65,6,1,physical therapy,clinic,2025-01-22 14:23:58,2025-01-22,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+4424,1051,71,4,6,outpatient procedure,clinic,2025-01-22 15:34:00,2025-01-22,digestive or eye (procedural),False,digestive or eye (procedural),K63.5,False,Not required
+4512,23579,32,1,8,office visit,clinic,2025-01-23 09:02:07,2025-01-23,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+4544,23380,71,4,10,imaging,clinic,2025-01-23 09:52:21,2025-01-23,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+4566,11496,97,7,2,office visit,clinic,2025-01-23 10:22:46,2025-01-23,chronic condition,False,chronic condition,F32.A,False,Not required
+4697,18259,14,4,3,office visit,clinic,2025-01-23 15:04:53,2025-01-23,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+4750,11367,14,4,7,lab only,clinic,2025-01-23 16:51:51,2025-01-23,chronic condition,False,chronic condition,J45.909,False,Not required
+4849,12577,104,8,2,telehealth visit,clinic,2025-01-24 10:26:46,2025-01-24,chronic condition,False,chronic condition,I10,False,Not required
+4859,13375,53,7,2,lab only,clinic,2025-01-24 10:48:50,2025-01-24,chronic condition,False,chronic condition,K21.9,False,Not required
+4867,317,94,7,10,lab only,clinic,2025-01-24 11:01:10,2025-01-24,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+4907,7463,97,7,10,office visit,clinic,2025-01-24 12:53:34,2025-01-24,chronic condition,False,chronic condition,I10,False,Not required
+4908,23707,82,5,2,physical therapy,clinic,2025-01-24 13:00:45,2025-01-24,musculoskeletal,False,musculoskeletal,M54.2,True,True
+5019,13167,36,1,9,office visit,clinic,2025-01-24 16:51:35,2025-01-24,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+5068,20042,100,8,6,telehealth visit,clinic,2025-01-25 10:13:15,2025-01-25,chronic condition,False,chronic condition,E78.5,False,Not required
+5133,11334,126,5,1,lab only,clinic,2025-01-27 08:27:17,2025-01-27,chronic condition,False,chronic condition,E11.9,False,Not required
+5161,11813,126,5,9,office visit,clinic,2025-01-27 09:22:31,2025-01-27,chronic condition,False,chronic condition,F41.1,False,Not required
+5323,22099,101,7,5,lab only,clinic,2025-01-27 15:04:34,2025-01-27,preventive or screening,False,preventive or screening,Z23,False,Not required
+5409,1107,13,6,1,office visit,clinic,2025-01-28 07:37:35,2025-01-28,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+5437,20067,41,8,3,imaging,clinic,2025-01-28 09:00:48,2025-01-28,musculoskeletal,False,musculoskeletal,M25.511,True,True
+5565,2049,90,5,6,lab only,clinic,2025-01-28 13:23:31,2025-01-28,chronic condition,False,chronic condition,F41.1,False,Not required
+5583,5244,33,7,2,imaging,clinic,2025-01-28 13:52:35,2025-01-28,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,False,Not required
+5617,11685,14,4,8,imaging,clinic,2025-01-28 14:51:20,2025-01-28,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+5673,7463,87,2,10,office visit,clinic,2025-01-28 16:34:08,2025-01-28,chronic condition,False,chronic condition,F41.1,False,Not required
+5748,22579,139,2,9,lab only,clinic,2025-01-29 09:16:39,2025-01-29,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+5799,23380,60,1,10,telehealth visit,clinic,2025-01-29 10:43:46,2025-01-29,chronic condition,False,chronic condition,I10,False,Not required
+5857,14589,130,8,10,office visit,clinic,2025-01-29 13:00:08,2025-01-29,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,False,Not required
+5906,11813,135,6,9,outpatient procedure,clinic,2025-01-29 14:39:03,2025-01-29,digestive or eye (procedural),False,digestive or eye (procedural),K63.5,False,Not required
+6047,7602,29,4,10,telehealth visit,clinic,2025-01-30 08:49:14,2025-01-30,chronic condition,False,chronic condition,F32.A,False,Not required
+6073,21982,22,5,10,office visit,clinic,2025-01-30 09:30:54,2025-01-30,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+6089,15440,48,5,1,office visit,clinic,2025-01-30 09:55:10,2025-01-30,chronic condition,False,chronic condition,F32.A,False,Not required
+6150,23155,122,6,6,imaging,clinic,2025-01-30 11:34:25,2025-01-30,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+6311,6867,72,5,1,lab only,clinic,2025-01-30 16:36:45,2025-01-30,chronic condition,False,chronic condition,E11.9,False,Not required
+6330,1107,129,6,1,office visit,clinic,2025-01-30 17:36:38,2025-01-30,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+6421,6828,76,7,10,telehealth visit,clinic,2025-01-31 10:35:50,2025-01-31,chronic condition,False,chronic condition,E66.9,False,Not required
+6439,11813,140,1,9,imaging,clinic,2025-01-31 11:16:26,2025-01-31,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,True,True
+6620,9946,132,3,8,outpatient procedure,clinic,2025-02-01 09:19:06,2025-02-01,digestive or eye (procedural),False,digestive or eye (procedural),K57.30,True,True
+6656,11642,118,2,4,emergency,emergency,2025-02-01 19:49:03,2025-02-01,acute illness or injury,False,acute illness or injury,N39.0,False,Not required
+6890,17050,97,7,7,lab only,clinic,2025-02-03 13:45:41,2025-02-03,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+6900,5261,79,6,6,office visit,clinic,2025-02-03 13:56:56,2025-02-03,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+7132,8564,122,6,9,imaging,clinic,2025-02-04 10:30:51,2025-02-04,preventive or screening,False,preventive or screening,Z00.129,True,True
+7173,11944,133,4,5,imaging,clinic,2025-02-04 12:01:29,2025-02-04,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+7223,9946,50,8,8,office visit,clinic,2025-02-04 14:03:52,2025-02-04,chronic condition,False,chronic condition,J45.909,False,Not required
+7281,1107,96,1,1,imaging,clinic,2025-02-04 15:50:37,2025-02-04,musculoskeletal,False,musculoskeletal,M54.2,True,True
+7441,5261,67,5,6,telehealth visit,clinic,2025-02-05 11:14:30,2025-02-05,chronic condition,False,chronic condition,E66.9,False,Not required
+7578,23155,18,7,6,telehealth visit,clinic,2025-02-05 15:33:27,2025-02-05,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+7661,11496,101,7,2,physical therapy,clinic,2025-02-06 08:20:34,2025-02-06,musculoskeletal,False,musculoskeletal,M54.2,True,True
+8048,5261,84,6,6,lab only,clinic,2025-02-07 11:30:53,2025-02-07,chronic condition,False,chronic condition,K21.9,False,Not required
+8144,23155,34,6,6,imaging,clinic,2025-02-07 15:06:11,2025-02-07,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+8147,20602,15,7,7,office visit,clinic,2025-02-07 15:07:33,2025-02-07,chronic condition,False,chronic condition,I10,False,Not required
+8248,11813,85,3,9,lab only,clinic,2025-02-08 11:56:27,2025-02-08,chronic condition,False,chronic condition,F41.1,False,Not required
+8251,5581,89,4,1,outpatient procedure,clinic,2025-02-08 12:06:31,2025-02-08,digestive or eye (procedural),False,digestive or eye (procedural),K63.5,True,True
+8256,13406,91,4,1,lab only,clinic,2025-02-08 12:35:06,2025-02-08,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+8475,13375,100,8,2,outpatient procedure,clinic,2025-02-10 13:54:04,2025-02-10,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+8493,23579,11,7,8,lab only,clinic,2025-02-10 14:19:59,2025-02-10,chronic condition,False,chronic condition,J45.909,False,Not required
+8527,23155,99,8,6,telehealth visit,clinic,2025-02-10 15:00:30,2025-02-10,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+8574,18693,86,1,1,office visit,clinic,2025-02-10 16:20:04,2025-02-10,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+8624,16928,88,6,1,office visit,clinic,2025-02-11 07:59:55,2025-02-11,chronic condition,False,chronic condition,F41.1,False,Not required
+8735,6867,121,1,1,telehealth visit,clinic,2025-02-11 11:26:24,2025-02-11,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+8746,21982,136,2,10,emergency,emergency,2025-02-11 12:04:48,2025-02-11,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+8796,20042,63,3,6,office visit,clinic,2025-02-11 14:11:59,2025-02-11,chronic condition,False,chronic condition,E11.9,False,Not required
+8907,17050,76,7,7,emergency,emergency,2025-02-12 01:59:42,2025-02-12,acute illness or injury,False,acute illness or injury,R51.9,False,Not required
+8908,10086,80,3,3,imaging,clinic,2025-02-12 07:00:51,2025-02-12,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,True,True
+8949,11813,23,3,9,office visit,clinic,2025-02-12 09:09:26,2025-02-12,chronic condition,False,chronic condition,F41.1,False,Not required
+9016,18891,100,8,5,outpatient procedure,clinic,2025-02-12 11:06:45,2025-02-12,digestive or eye (procedural),False,digestive or eye (procedural),H25.9,False,Not required
+9031,23754,93,2,9,office visit,clinic,2025-02-12 11:37:29,2025-02-12,chronic condition,False,chronic condition,F41.1,False,Not required
+9065,23754,80,3,9,outpatient procedure,clinic,2025-02-12 12:53:19,2025-02-12,digestive or eye (procedural),False,digestive or eye (procedural),Z12.11,False,Not required
+9070,21307,107,8,2,office visit,clinic,2025-02-12 13:00:40,2025-02-12,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,False,Not required
+9090,603,48,5,2,office visit,clinic,2025-02-12 13:45:41,2025-02-12,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+9213,19316,20,2,6,imaging,clinic,2025-02-13 07:53:31,2025-02-13,musculoskeletal,False,musculoskeletal,M25.511,True,False
+9290,16809,58,5,4,lab only,clinic,2025-02-13 10:37:39,2025-02-13,chronic condition,False,chronic condition,K21.9,False,Not required
+9407,7602,97,7,10,lab only,clinic,2025-02-13 14:30:09,2025-02-13,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+9447,8405,99,8,6,outpatient procedure,clinic,2025-02-13 15:30:31,2025-02-13,digestive or eye (procedural),False,digestive or eye (procedural),K80.20,True,True
+9659,4109,67,5,10,lab only,clinic,2025-02-14 13:32:30,2025-02-14,chronic condition,False,chronic condition,E11.9,False,Not required
+9916,23094,46,1,5,emergency,emergency,2025-02-18 09:00:35,2025-02-18,acute illness or injury,False,acute illness or injury,R10.9,False,Not required
+10025,21982,139,2,10,office visit,clinic,2025-02-18 12:40:49,2025-02-18,chronic condition,False,chronic condition,J45.909,False,Not required
+10030,5581,64,4,1,telehealth visit,clinic,2025-02-18 12:49:47,2025-02-18,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+10099,17436,68,2,3,lab only,clinic,2025-02-18 14:58:15,2025-02-18,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+10155,18443,41,8,9,outpatient procedure,clinic,2025-02-18 16:35:16,2025-02-18,musculoskeletal,False,musculoskeletal,M25.561,True,True
+10163,20067,50,8,3,outpatient procedure,clinic,2025-02-18 16:58:54,2025-02-18,digestive or eye (procedural),False,digestive or eye (procedural),K57.30,True,True
+10168,5372,50,8,6,office visit,clinic,2025-02-18 17:14:52,2025-02-18,chronic condition,False,chronic condition,F32.A,False,Not required
+10184,16928,125,6,1,emergency,emergency,2025-02-18 19:59:41,2025-02-18,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+10222,5506,41,8,8,lab only,clinic,2025-02-19 08:54:36,2025-02-19,chronic condition,False,chronic condition,E66.9,False,Not required
+10305,11334,123,6,1,imaging,clinic,2025-02-19 11:17:38,2025-02-19,musculoskeletal,False,musculoskeletal,M25.511,True,True
+10415,3163,25,2,5,lab only,clinic,2025-02-19 14:55:59,2025-02-19,preventive or screening,False,preventive or screening,Z23,False,Not required
+10452,8378,77,7,6,office visit,clinic,2025-02-19 15:56:05,2025-02-19,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+10453,14049,42,2,6,lab only,clinic,2025-02-19 15:56:12,2025-02-19,chronic condition,False,chronic condition,F41.1,False,Not required
+10472,2249,139,2,5,office visit,clinic,2025-02-19 16:21:25,2025-02-19,chronic condition,False,chronic condition,E78.5,False,Not required
+10505,11488,132,3,8,lab only,clinic,2025-02-19 17:36:30,2025-02-19,chronic condition,False,chronic condition,K21.9,False,Not required
+10763,14049,31,3,6,office visit,clinic,2025-02-20 14:57:43,2025-02-20,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+10992,3979,105,4,7,office visit,clinic,2025-02-21 12:04:20,2025-02-21,chronic condition,False,chronic condition,E78.5,False,Not required
+11073,234,118,2,8,physical therapy,clinic,2025-02-21 15:27:53,2025-02-21,musculoskeletal,True,cardiorespiratory symptom,R07.9,True,True
+11116,22184,43,6,2,emergency,emergency,2025-02-21 18:27:55,2025-02-21,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,False,Not required
+11117,202,131,4,2,emergency,emergency,2025-02-21 18:38:51,2025-02-21,acute illness or injury,False,acute illness or injury,N20.0,False,Not required
+11128,10509,108,3,10,lab only,clinic,2025-02-22 08:15:20,2025-02-22,chronic condition,False,chronic condition,I10,False,Not required
+11150,6118,36,1,5,physical therapy,clinic,2025-02-22 10:38:10,2025-02-22,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+11240,13367,121,1,7,lab only,clinic,2025-02-24 08:44:57,2025-02-24,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+11364,23754,32,1,9,emergency,emergency,2025-02-24 12:13:35,2025-02-24,acute illness or injury,False,acute illness or injury,N39.0,False,Not required
+11374,6905,115,3,9,office visit,clinic,2025-02-24 12:48:26,2025-02-24,chronic condition,False,chronic condition,E78.5,False,Not required
+11486,10883,24,2,7,telehealth visit,clinic,2025-02-24 16:18:48,2025-02-24,chronic condition,False,chronic condition,E78.5,False,Not required
+11523,1051,21,1,6,office visit,clinic,2025-02-24 18:59:58,2025-02-24,chronic condition,False,chronic condition,F41.1,False,Not required
+11535,2595,69,2,2,emergency,emergency,2025-02-25 05:20:54,2025-02-25,acute illness or injury,False,acute illness or injury,R51.9,False,Not required
+11740,22184,59,6,2,lab only,clinic,2025-02-25 15:22:05,2025-02-25,preventive or screening,False,preventive or screening,Z23,False,Not required
+11932,14457,128,3,8,office visit,clinic,2025-02-26 11:13:07,2025-02-26,chronic condition,False,chronic condition,F32.A,False,Not required
+12016,21644,132,3,9,lab only,clinic,2025-02-26 13:55:48,2025-02-26,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+12120,14670,98,1,5,office visit,clinic,2025-02-26 16:40:52,2025-02-26,chronic condition,False,chronic condition,J45.909,False,Not required
+12128,8450,36,1,9,imaging,clinic,2025-02-26 16:48:24,2025-02-26,musculoskeletal,False,musculoskeletal,M54.2,True,True
+12191,4208,57,4,8,outpatient procedure,clinic,2025-02-27 08:54:27,2025-02-27,digestive or eye (procedural),True,chronic condition,F41.1,True,True
+12352,119,30,7,6,office visit,clinic,2025-02-27 14:10:02,2025-02-27,chronic condition,False,chronic condition,E78.5,False,Not required
+12393,21110,84,6,2,lab only,clinic,2025-02-27 15:08:07,2025-02-27,chronic condition,False,chronic condition,E66.9,False,Not required
+12481,15742,132,3,4,imaging,clinic,2025-02-28 07:43:44,2025-02-28,musculoskeletal,False,musculoskeletal,M54.2,True,True
+12488,18743,11,7,6,office visit,clinic,2025-02-28 08:15:37,2025-02-28,chronic condition,False,chronic condition,J45.909,False,Not required
+12713,23754,120,1,9,imaging,clinic,2025-02-28 16:40:13,2025-02-28,musculoskeletal,False,musculoskeletal,M17.11,True,True
+12833,19232,46,1,8,office visit,clinic,2025-03-03 08:21:31,2025-03-03,chronic condition,False,chronic condition,I10,False,Not required
+13092,21628,77,7,8,telehealth visit,clinic,2025-03-03 16:37:36,2025-03-03,chronic condition,False,chronic condition,E66.9,False,Not required
+13174,22101,132,3,8,office visit,clinic,2025-03-04 09:54:44,2025-03-04,chronic condition,False,chronic condition,E78.5,False,Not required
+13186,5506,15,7,8,imaging,clinic,2025-03-04 10:05:05,2025-03-04,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+13237,22023,116,6,4,outpatient procedure,clinic,2025-03-04 11:29:49,2025-03-04,digestive or eye (procedural),False,digestive or eye (procedural),K63.5,False,Not required
+13287,11677,130,8,7,office visit,clinic,2025-03-04 13:11:21,2025-03-04,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+13319,22751,46,1,4,physical therapy,clinic,2025-03-04 14:14:55,2025-03-04,musculoskeletal,False,musculoskeletal,M25.511,True,False
+13578,22579,133,4,9,office visit,clinic,2025-03-05 12:30:19,2025-03-05,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+13844,11813,104,8,9,imaging,clinic,2025-03-06 11:08:16,2025-03-06,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,False,Not required
+13947,16029,72,5,8,office visit,clinic,2025-03-06 14:24:49,2025-03-06,chronic condition,False,chronic condition,E11.9,False,Not required
+13987,22184,20,2,2,imaging,clinic,2025-03-06 15:43:00,2025-03-06,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,False,Not required
+14285,12577,15,7,2,office visit,clinic,2025-03-07 16:39:18,2025-03-07,chronic condition,False,chronic condition,E11.9,False,Not required
+14310,16433,13,6,7,office visit,clinic,2025-03-08 08:52:51,2025-03-08,chronic condition,False,chronic condition,E11.9,False,Not required
+14384,3979,75,5,7,physical therapy,clinic,2025-03-10 08:23:59,2025-03-10,musculoskeletal,False,musculoskeletal,M54.2,True,True
+14588,9909,46,1,4,office visit,clinic,2025-03-10 15:18:30,2025-03-10,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+14663,4696,87,2,10,office visit,clinic,2025-03-11 07:12:49,2025-03-11,chronic condition,False,chronic condition,J45.909,False,Not required
+14780,317,106,1,10,office visit,clinic,2025-03-11 11:25:29,2025-03-11,chronic condition,False,chronic condition,F32.A,False,Not required
+14832,20224,12,7,10,lab only,clinic,2025-03-11 13:16:38,2025-03-11,preventive or screening,False,preventive or screening,Z23,False,Not required
+14995,17050,85,3,7,lab only,clinic,2025-03-12 08:38:45,2025-03-12,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+15106,2723,104,8,8,office visit,clinic,2025-03-12 11:53:23,2025-03-12,chronic condition,False,chronic condition,K21.9,False,Not required
+15228,14082,25,2,5,telehealth visit,clinic,2025-03-12 15:45:41,2025-03-12,chronic condition,False,chronic condition,E78.5,False,Not required
+15432,2049,57,4,6,imaging,clinic,2025-03-13 11:49:39,2025-03-13,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,True,True
+15467,21904,58,5,2,physical therapy,clinic,2025-03-13 13:12:02,2025-03-13,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+15482,2249,109,3,5,office visit,clinic,2025-03-13 13:41:50,2025-03-13,chronic condition,False,chronic condition,E11.9,False,Not required
+15629,6587,85,3,4,office visit,clinic,2025-03-14 08:26:35,2025-03-14,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+15833,21904,61,5,2,physical therapy,clinic,2025-03-14 16:18:52,2025-03-14,musculoskeletal,False,musculoskeletal,M25.561,True,True
+15835,527,129,6,9,lab only,clinic,2025-03-14 16:21:29,2025-03-14,chronic condition,False,chronic condition,J45.909,False,Not required
+15844,4942,129,6,6,office visit,clinic,2025-03-14 16:35:32,2025-03-14,chronic condition,False,chronic condition,I10,False,Not required
+16026,4208,84,6,8,office visit,clinic,2025-03-17 10:08:24,2025-03-17,chronic condition,False,chronic condition,F32.A,False,Not required
+16043,15816,23,3,5,telehealth visit,clinic,2025-03-17 10:38:26,2025-03-17,chronic condition,False,chronic condition,F41.1,False,Not required
+16058,14049,91,4,6,telehealth visit,clinic,2025-03-17 10:55:57,2025-03-17,chronic condition,False,chronic condition,E66.9,False,Not required
+16201,23155,120,1,6,office visit,clinic,2025-03-17 15:54:18,2025-03-17,chronic condition,False,chronic condition,F41.1,False,Not required
+16374,21644,70,7,9,lab only,clinic,2025-03-18 12:32:35,2025-03-18,chronic condition,False,chronic condition,E66.9,False,Not required
+16443,23707,79,6,2,office visit,clinic,2025-03-18 14:28:26,2025-03-18,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+16601,1051,81,4,6,imaging,clinic,2025-03-19 10:00:17,2025-03-19,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+16679,13450,99,8,1,office visit,clinic,2025-03-19 12:49:26,2025-03-19,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+16711,3020,75,5,3,outpatient procedure,clinic,2025-03-19 14:16:26,2025-03-19,musculoskeletal,True,chronic condition,F32.A,True,True
+16740,22579,124,3,9,office visit,clinic,2025-03-19 15:19:01,2025-03-19,chronic condition,False,chronic condition,E66.9,False,Not required
+16755,14049,79,6,6,physical therapy,clinic,2025-03-19 15:39:52,2025-03-19,musculoskeletal,False,musculoskeletal,M25.561,True,True
+16839,603,87,2,2,telehealth visit,clinic,2025-03-20 09:00:31,2025-03-20,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+16867,7463,126,5,10,physical therapy,clinic,2025-03-20 10:04:48,2025-03-20,musculoskeletal,False,musculoskeletal,M54.2,True,False
+16982,22365,57,4,2,office visit,clinic,2025-03-20 14:19:55,2025-03-20,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+17000,15375,118,2,2,telehealth visit,clinic,2025-03-20 14:46:12,2025-03-20,chronic condition,False,chronic condition,F41.1,False,Not required
+17034,10898,72,5,7,office visit,clinic,2025-03-20 15:40:23,2025-03-20,chronic condition,False,chronic condition,F41.1,False,Not required
+17043,286,63,3,9,telehealth visit,clinic,2025-03-20 15:58:11,2025-03-20,chronic condition,False,chronic condition,F41.1,False,Not required
+17410,6587,51,7,4,office visit,clinic,2025-03-22 11:58:45,2025-03-22,chronic condition,False,chronic condition,E11.9,False,Not required
+17685,19698,69,2,1,office visit,clinic,2025-03-24 14:47:36,2025-03-24,chronic condition,False,chronic condition,F41.1,False,Not required
+17868,21628,115,3,8,office visit,clinic,2025-03-25 10:32:15,2025-03-25,chronic condition,False,chronic condition,J45.909,False,Not required
+17944,23380,131,4,10,office visit,clinic,2025-03-25 12:46:02,2025-03-25,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+17962,19213,111,3,10,office visit,clinic,2025-03-25 13:23:00,2025-03-25,chronic condition,False,chronic condition,J45.909,False,Not required
+18029,7340,92,2,8,office visit,clinic,2025-03-25 15:28:04,2025-03-25,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+18044,234,83,7,8,office visit,clinic,2025-03-25 15:55:37,2025-03-25,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+18159,7463,65,6,10,office visit,clinic,2025-03-26 09:28:43,2025-03-26,chronic condition,False,chronic condition,F41.1,False,Not required
+18214,19213,20,2,10,telehealth visit,clinic,2025-03-26 10:59:31,2025-03-26,chronic condition,False,chronic condition,K21.9,False,Not required
+18255,23754,94,7,9,office visit,clinic,2025-03-26 12:41:33,2025-03-26,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,False,Not required
+18330,496,47,5,1,office visit,clinic,2025-03-26 15:11:24,2025-03-26,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,False,Not required
+18336,23573,57,4,5,telehealth visit,clinic,2025-03-26 15:21:49,2025-03-26,chronic condition,False,chronic condition,E11.9,False,Not required
+18415,18743,61,5,6,office visit,clinic,2025-03-27 07:06:13,2025-03-27,chronic condition,False,chronic condition,K21.9,False,Not required
+18469,23579,43,6,8,telehealth visit,clinic,2025-03-27 09:34:50,2025-03-27,chronic condition,False,chronic condition,J45.909,False,Not required
+18558,23754,15,7,9,imaging,clinic,2025-03-27 12:49:55,2025-03-27,musculoskeletal,False,musculoskeletal,M25.511,True,True
+18690,3046,136,2,1,office visit,clinic,2025-03-27 17:41:55,2025-03-27,chronic condition,False,chronic condition,J45.909,False,Not required
+18756,22,123,6,3,office visit,clinic,2025-03-28 09:52:07,2025-03-28,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+18774,603,91,4,2,lab only,clinic,2025-03-28 10:31:31,2025-03-28,chronic condition,False,chronic condition,K21.9,False,Not required
+18844,2723,80,3,8,lab only,clinic,2025-03-28 13:04:34,2025-03-28,chronic condition,False,chronic condition,E11.9,False,Not required
+18874,23022,82,5,6,imaging,clinic,2025-03-28 14:09:48,2025-03-28,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+18887,8378,68,2,6,office visit,clinic,2025-03-28 14:25:44,2025-03-28,chronic condition,False,chronic condition,E66.9,False,Not required
+18915,2647,93,2,9,office visit,clinic,2025-03-28 14:59:36,2025-03-28,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+19035,21982,57,4,10,emergency,emergency,2025-03-29 14:58:46,2025-03-29,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+19107,14670,41,8,5,office visit,clinic,2025-03-31 08:58:09,2025-03-31,chronic condition,False,chronic condition,F32.A,False,Not required
+19219,22023,119,1,4,imaging,clinic,2025-03-31 12:10:49,2025-03-31,musculoskeletal,False,musculoskeletal,M25.511,True,True
+19399,10583,74,4,4,lab only,clinic,2025-04-01 07:50:27,2025-04-01,chronic condition,False,chronic condition,E66.9,False,Not required
+19483,18562,69,2,10,office visit,clinic,2025-04-01 10:32:15,2025-04-01,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+19588,14049,67,5,6,lab only,clinic,2025-04-01 14:29:55,2025-04-01,chronic condition,False,chronic condition,J45.909,False,Not required
+19706,1107,25,2,1,office visit,clinic,2025-04-02 08:45:07,2025-04-02,chronic condition,False,chronic condition,I10,False,Not required
+19741,14238,38,4,6,office visit,clinic,2025-04-02 09:27:24,2025-04-02,chronic condition,False,chronic condition,I10,False,Not required
+19793,932,54,3,4,office visit,clinic,2025-04-02 11:15:12,2025-04-02,chronic condition,False,chronic condition,J45.909,False,Not required
+19820,18796,96,1,1,outpatient procedure,clinic,2025-04-02 12:18:31,2025-04-02,digestive or eye (procedural),False,digestive or eye (procedural),H25.9,True,False
+19845,9991,98,1,2,lab only,clinic,2025-04-02 13:04:57,2025-04-02,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+19851,22751,29,4,4,telehealth visit,clinic,2025-04-02 13:14:18,2025-04-02,chronic condition,False,chronic condition,E78.5,False,Not required
+19960,20462,68,2,9,imaging,clinic,2025-04-02 16:12:18,2025-04-02,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+20063,20804,140,1,3,office visit,clinic,2025-04-03 10:14:00,2025-04-03,chronic condition,False,chronic condition,F41.1,False,Not required
+20220,17436,44,1,3,office visit,clinic,2025-04-03 15:27:16,2025-04-03,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+20253,14049,11,7,6,office visit,clinic,2025-04-03 17:10:02,2025-04-03,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+20305,11496,117,6,2,office visit,clinic,2025-04-04 09:01:42,2025-04-04,chronic condition,False,chronic condition,F32.A,False,Not required
+20313,11334,98,1,1,office visit,clinic,2025-04-04 09:18:25,2025-04-04,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+20332,22579,59,6,9,office visit,clinic,2025-04-04 10:18:08,2025-04-04,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+20348,18693,22,5,1,office visit,clinic,2025-04-04 10:55:19,2025-04-04,chronic condition,False,chronic condition,F32.A,False,Not required
+20391,286,19,1,9,office visit,clinic,2025-04-04 12:39:35,2025-04-04,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+20434,19316,35,4,6,outpatient procedure,clinic,2025-04-04 14:20:06,2025-04-04,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+20497,6828,95,8,10,office visit,clinic,2025-04-04 16:16:30,2025-04-04,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+20505,234,17,6,8,office visit,clinic,2025-04-04 16:56:11,2025-04-04,chronic condition,False,chronic condition,F41.1,False,Not required
+20648,23707,82,5,2,outpatient procedure,clinic,2025-04-07 09:19:51,2025-04-07,digestive or eye (procedural),False,digestive or eye (procedural),K80.20,False,Not required
+20668,19213,53,7,10,office visit,clinic,2025-04-07 09:54:27,2025-04-07,chronic condition,False,chronic condition,J45.909,False,Not required
+20738,14670,82,5,5,office visit,clinic,2025-04-07 11:54:44,2025-04-07,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,False,Not required
+20795,20224,133,4,10,lab only,clinic,2025-04-07 14:10:08,2025-04-07,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+20920,4351,69,2,8,physical therapy,clinic,2025-04-08 08:05:37,2025-04-08,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+20987,13021,122,6,1,imaging,clinic,2025-04-08 10:11:14,2025-04-08,preventive or screening,False,preventive or screening,Z13.1,True,True
+21015,22099,65,6,5,office visit,clinic,2025-04-08 11:08:01,2025-04-08,chronic condition,False,chronic condition,E66.9,False,Not required
+21033,14049,49,8,6,imaging,clinic,2025-04-08 11:37:15,2025-04-08,musculoskeletal,False,musculoskeletal,M54.2,True,True
+21057,17265,87,2,2,office visit,clinic,2025-04-08 12:31:07,2025-04-08,chronic condition,False,chronic condition,E66.9,False,Not required
+21145,23707,129,6,2,office visit,clinic,2025-04-08 15:18:04,2025-04-08,chronic condition,False,chronic condition,E11.9,False,Not required
+21168,17430,76,7,1,outpatient procedure,clinic,2025-04-08 16:04:58,2025-04-08,digestive or eye (procedural),False,digestive or eye (procedural),K63.5,True,False
+21215,19698,123,6,1,office visit,clinic,2025-04-09 07:32:19,2025-04-09,chronic condition,False,chronic condition,E11.9,False,Not required
+21220,21982,50,8,10,office visit,clinic,2025-04-09 07:39:59,2025-04-09,chronic condition,False,chronic condition,E66.9,False,Not required
+21347,2595,104,8,2,office visit,clinic,2025-04-09 11:56:38,2025-04-09,chronic condition,False,chronic condition,K21.9,False,Not required
+21376,13367,99,8,7,office visit,clinic,2025-04-09 13:15:40,2025-04-09,chronic condition,False,chronic condition,J45.909,False,Not required
+21400,21904,54,3,2,office visit,clinic,2025-04-09 14:04:26,2025-04-09,chronic condition,False,chronic condition,E66.9,False,Not required
+21514,4109,134,3,10,telehealth visit,clinic,2025-04-10 07:40:49,2025-04-10,chronic condition,False,chronic condition,F41.1,False,Not required
+21630,6587,106,1,4,telehealth visit,clinic,2025-04-10 11:42:57,2025-04-10,chronic condition,False,chronic condition,F32.A,False,Not required
+21659,11982,66,3,4,physical therapy,clinic,2025-04-10 13:06:48,2025-04-10,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+21682,12440,35,4,8,office visit,clinic,2025-04-10 13:55:04,2025-04-10,chronic condition,False,chronic condition,E11.9,False,Not required
+21747,8117,46,1,10,office visit,clinic,2025-04-10 15:48:13,2025-04-10,chronic condition,False,chronic condition,J45.909,False,Not required
+21778,4109,99,8,10,office visit,clinic,2025-04-10 16:50:41,2025-04-10,chronic condition,False,chronic condition,I10,False,Not required
+21791,23754,121,1,9,emergency,emergency,2025-04-10 17:31:31,2025-04-10,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,False,Not required
+22249,5506,56,1,8,office visit,clinic,2025-04-14 09:39:26,2025-04-14,chronic condition,False,chronic condition,I10,False,Not required
+22255,22099,106,1,5,office visit,clinic,2025-04-14 09:48:24,2025-04-14,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+22536,7340,49,8,8,telehealth visit,clinic,2025-04-15 09:09:59,2025-04-15,chronic condition,False,chronic condition,E11.9,False,Not required
+22641,20804,115,3,3,office visit,clinic,2025-04-15 12:21:51,2025-04-15,chronic condition,False,chronic condition,F32.A,False,Not required
+22724,15667,118,2,1,office visit,clinic,2025-04-15 15:04:26,2025-04-15,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+22776,19731,135,6,1,office visit,clinic,2025-04-15 16:57:10,2025-04-15,chronic condition,False,chronic condition,K21.9,False,Not required
+22819,21644,135,6,9,emergency,emergency,2025-04-16 08:02:35,2025-04-16,acute illness or injury,False,acute illness or injury,S93.401A,False,Not required
+22921,1372,38,4,4,outpatient procedure,clinic,2025-04-16 10:36:11,2025-04-16,digestive or eye (procedural),False,digestive or eye (procedural),K80.20,True,True
+23106,317,55,3,10,emergency,emergency,2025-04-16 16:19:18,2025-04-16,acute illness or injury,False,acute illness or injury,R10.9,False,Not required
+23378,6118,48,5,5,office visit,clinic,2025-04-17 14:11:08,2025-04-17,chronic condition,False,chronic condition,J45.909,False,Not required
+23457,15816,95,8,5,office visit,clinic,2025-04-17 16:58:25,2025-04-17,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+23520,305,67,5,8,imaging,clinic,2025-04-18 09:18:55,2025-04-18,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+23680,15079,116,6,8,lab only,clinic,2025-04-18 14:54:03,2025-04-18,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+23855,1107,133,4,1,imaging,clinic,2025-04-21 08:25:00,2025-04-21,preventive or screening,False,preventive or screening,Z00.00,True,True
+23990,2723,120,1,8,emergency,emergency,2025-04-21 12:22:02,2025-04-21,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+24032,22184,84,6,2,outpatient procedure,clinic,2025-04-21 13:50:44,2025-04-21,digestive or eye (procedural),False,digestive or eye (procedural),K80.20,True,True
+24168,13406,130,8,1,office visit,clinic,2025-04-22 07:16:23,2025-04-22,chronic condition,False,chronic condition,I10,False,Not required
+24313,999,70,7,10,office visit,clinic,2025-04-22 12:30:28,2025-04-22,chronic condition,False,chronic condition,F32.A,False,Not required
+24380,11685,75,5,8,office visit,clinic,2025-04-22 14:23:55,2025-04-22,chronic condition,False,chronic condition,E11.9,False,Not required
+24639,16930,69,2,3,imaging,clinic,2025-04-23 13:33:39,2025-04-23,cardiorespiratory symptom,True,chronic condition,K21.9,True,False
+24761,16936,18,7,9,imaging,clinic,2025-04-23 16:55:35,2025-04-23,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+24771,22579,63,3,9,emergency,emergency,2025-04-23 17:38:14,2025-04-23,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,False,Not required
+24925,22023,20,2,4,office visit,clinic,2025-04-24 11:45:14,2025-04-24,chronic condition,False,chronic condition,J45.909,False,Not required
+25290,10176,68,2,1,imaging,clinic,2025-04-25 13:55:53,2025-04-25,musculoskeletal,False,musculoskeletal,M25.561,True,True
+25428,4208,121,1,8,office visit,clinic,2025-04-26 12:44:01,2025-04-26,preventive or screening,False,preventive or screening,Z23,False,Not required
+25438,8860,79,6,10,emergency,emergency,2025-04-27 07:23:45,2025-04-27,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,False,Not required
+25546,16928,95,8,1,outpatient procedure,clinic,2025-04-28 10:00:23,2025-04-28,digestive or eye (procedural),False,digestive or eye (procedural),K57.30,True,True
+25580,16029,130,8,8,office visit,clinic,2025-04-28 10:41:04,2025-04-28,chronic condition,False,chronic condition,K21.9,False,Not required
+25787,3252,63,3,4,telehealth visit,clinic,2025-04-29 08:12:03,2025-04-29,chronic condition,False,chronic condition,E66.9,False,Not required
+26123,8117,129,6,10,office visit,clinic,2025-04-30 08:36:31,2025-04-30,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+26329,5581,24,2,1,physical therapy,clinic,2025-04-30 14:57:27,2025-04-30,musculoskeletal,False,musculoskeletal,M25.561,True,True
+26367,18998,62,4,7,office visit,clinic,2025-04-30 16:11:40,2025-04-30,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+26508,6828,18,7,10,imaging,clinic,2025-05-01 11:37:15,2025-05-01,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,True,True
+26549,13167,119,1,9,physical therapy,clinic,2025-05-01 13:13:17,2025-05-01,musculoskeletal,False,musculoskeletal,M17.11,True,False
+26710,11552,104,8,1,office visit,clinic,2025-05-02 08:03:20,2025-05-02,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+26731,5506,38,4,8,lab only,clinic,2025-05-02 09:09:53,2025-05-02,chronic condition,False,chronic condition,E66.9,False,Not required
+26856,9287,126,5,9,office visit,clinic,2025-05-02 13:06:17,2025-05-02,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+26874,19078,96,1,7,physical therapy,clinic,2025-05-02 13:51:45,2025-05-02,musculoskeletal,False,musculoskeletal,M25.511,True,True
+26901,9494,28,3,2,office visit,clinic,2025-05-02 14:56:39,2025-05-02,chronic condition,False,chronic condition,F32.A,False,Not required
+26954,3252,107,8,4,office visit,clinic,2025-05-02 16:55:29,2025-05-02,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,False,Not required
+27042,13367,12,7,7,emergency,emergency,2025-05-03 22:31:26,2025-05-03,acute illness or injury,False,acute illness or injury,J18.9,False,Not required
+27136,21307,80,3,2,outpatient procedure,clinic,2025-05-05 10:00:45,2025-05-05,digestive or eye (procedural),False,digestive or eye (procedural),K80.20,False,Not required
+27157,14238,73,1,6,physical therapy,clinic,2025-05-05 10:30:54,2025-05-05,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+27166,22579,98,1,9,office visit,clinic,2025-05-05 10:57:43,2025-05-05,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+27243,6828,15,7,10,emergency,emergency,2025-05-05 13:34:32,2025-05-05,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,False,Not required
+27384,19078,41,8,7,office visit,clinic,2025-05-06 08:01:42,2025-05-06,chronic condition,False,chronic condition,J45.909,False,Not required
+27452,14049,65,6,6,office visit,clinic,2025-05-06 10:27:34,2025-05-06,chronic condition,False,chronic condition,F32.A,False,Not required
+27567,15440,139,2,1,office visit,clinic,2025-05-06 14:11:53,2025-05-06,chronic condition,False,chronic condition,E66.9,False,Not required
+27713,6828,32,1,10,physical therapy,clinic,2025-05-07 09:14:14,2025-05-07,musculoskeletal,False,musculoskeletal,M25.511,True,True
+27803,23094,90,5,5,office visit,clinic,2025-05-07 11:56:42,2025-05-07,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+27858,2049,122,6,6,lab only,clinic,2025-05-07 14:09:25,2025-05-07,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+27899,22023,50,8,4,office visit,clinic,2025-05-07 15:33:42,2025-05-07,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+27940,23754,68,2,9,emergency,emergency,2025-05-07 16:56:00,2025-05-07,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,False,Not required
+28205,18998,58,5,7,office visit,clinic,2025-05-08 15:56:18,2025-05-08,chronic condition,False,chronic condition,F41.1,False,Not required
+28674,18998,94,7,7,office visit,clinic,2025-05-12 10:14:00,2025-05-12,chronic condition,False,chronic condition,K21.9,False,Not required
+28714,22099,70,7,5,lab only,clinic,2025-05-12 11:35:06,2025-05-12,chronic condition,False,chronic condition,F41.1,False,Not required
+28815,9909,63,3,4,office visit,clinic,2025-05-12 14:52:48,2025-05-12,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+28971,9909,55,3,4,physical therapy,clinic,2025-05-13 10:05:23,2025-05-13,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+29010,14049,59,6,6,office visit,clinic,2025-05-13 11:12:39,2025-05-13,chronic condition,False,chronic condition,F41.1,False,Not required
+29067,16433,65,6,7,office visit,clinic,2025-05-13 13:28:48,2025-05-13,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+29150,3020,115,3,3,telehealth visit,clinic,2025-05-13 16:15:14,2025-05-13,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+29151,23155,49,8,6,lab only,clinic,2025-05-13 16:19:58,2025-05-13,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+29277,2647,31,3,9,lab only,clinic,2025-05-14 10:32:18,2025-05-14,chronic condition,False,chronic condition,F32.A,False,Not required
+29330,1880,11,7,9,lab only,clinic,2025-05-14 12:46:52,2025-05-14,chronic condition,False,chronic condition,F32.A,False,Not required
+29345,23155,76,7,6,outpatient procedure,clinic,2025-05-14 13:24:40,2025-05-14,musculoskeletal,False,musculoskeletal,M25.561,True,True
+29403,9874,46,1,5,lab only,clinic,2025-05-14 15:08:23,2025-05-14,preventive or screening,True,acute illness or injury,J18.9,False,Not required
+29421,14511,41,8,9,telehealth visit,clinic,2025-05-14 15:41:00,2025-05-14,chronic condition,False,chronic condition,E11.9,False,Not required
+29463,16029,13,6,8,office visit,clinic,2025-05-14 16:50:06,2025-05-14,chronic condition,False,chronic condition,J45.909,False,Not required
+29467,22579,99,8,9,office visit,clinic,2025-05-14 16:55:48,2025-05-14,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+29593,11372,100,8,1,lab only,clinic,2025-05-15 10:43:05,2025-05-15,chronic condition,False,chronic condition,F41.1,False,Not required
+29729,23022,70,7,6,office visit,clinic,2025-05-15 15:27:07,2025-05-15,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+29948,932,92,2,4,office visit,clinic,2025-05-16 13:18:04,2025-05-16,preventive or screening,False,preventive or screening,Z23,False,Not required
+30107,13450,99,8,1,office visit,clinic,2025-05-17 12:45:38,2025-05-17,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+30163,18998,120,1,7,office visit,clinic,2025-05-19 08:20:08,2025-05-19,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+30196,11367,140,1,7,office visit,clinic,2025-05-19 09:44:19,2025-05-19,chronic condition,False,chronic condition,K21.9,False,Not required
+30485,234,122,6,8,office visit,clinic,2025-05-20 09:37:25,2025-05-20,chronic condition,False,chronic condition,E66.9,False,Not required
+30718,11367,81,4,7,office visit,clinic,2025-05-20 17:33:29,2025-05-20,chronic condition,False,chronic condition,E11.9,False,Not required
+30787,13167,51,7,9,lab only,clinic,2025-05-21 09:19:46,2025-05-21,chronic condition,False,chronic condition,I10,False,Not required
+30814,22,86,1,3,imaging,clinic,2025-05-21 10:01:25,2025-05-21,preventive or screening,False,preventive or screening,Z23,True,True
+31014,22099,93,2,5,office visit,clinic,2025-05-21 16:03:03,2025-05-21,chronic condition,False,chronic condition,E78.5,False,Not required
+31025,4109,115,3,10,lab only,clinic,2025-05-21 16:24:47,2025-05-21,chronic condition,False,chronic condition,E11.9,False,Not required
+31082,1199,101,7,5,office visit,clinic,2025-05-22 08:00:28,2025-05-22,chronic condition,False,chronic condition,K21.9,False,Not required
+31167,2049,140,1,6,telehealth visit,clinic,2025-05-22 10:31:24,2025-05-22,chronic condition,False,chronic condition,E78.5,False,Not required
+31197,10509,56,1,10,office visit,clinic,2025-05-22 11:23:21,2025-05-22,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+31244,15816,37,5,5,office visit,clinic,2025-05-22 13:03:05,2025-05-22,chronic condition,False,chronic condition,I10,False,Not required
+31266,11552,69,2,1,outpatient procedure,clinic,2025-05-22 13:46:16,2025-05-22,musculoskeletal,False,musculoskeletal,M54.50,True,True
+31282,14049,69,2,6,office visit,clinic,2025-05-22 14:27:40,2025-05-22,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+31410,8117,29,4,10,emergency,emergency,2025-05-23 09:17:42,2025-05-23,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+31456,234,113,1,8,office visit,clinic,2025-05-23 10:51:31,2025-05-23,chronic condition,False,chronic condition,I10,False,Not required
+31530,16809,49,8,4,office visit,clinic,2025-05-23 14:18:13,2025-05-23,chronic condition,False,chronic condition,I10,False,Not required
+31614,16936,13,6,9,emergency,emergency,2025-05-23 17:01:21,2025-05-23,acute illness or injury,False,acute illness or injury,N20.0,False,Not required
+31825,8564,46,1,9,outpatient procedure,clinic,2025-05-27 11:04:39,2025-05-27,musculoskeletal,False,musculoskeletal,M54.50,True,True
+32041,18998,97,7,7,emergency,emergency,2025-05-27 22:58:28,2025-05-27,acute illness or injury,False,acute illness or injury,R10.9,False,Not required
+32125,11813,91,4,9,lab only,clinic,2025-05-28 10:13:19,2025-05-28,chronic condition,False,chronic condition,I10,False,Not required
+32189,10883,49,8,7,telehealth visit,clinic,2025-05-28 11:54:50,2025-05-28,chronic condition,False,chronic condition,I10,False,Not required
+32291,22023,15,7,4,office visit,clinic,2025-05-28 15:43:27,2025-05-28,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+32325,14049,22,5,6,office visit,clinic,2025-05-28 16:47:13,2025-05-28,chronic condition,False,chronic condition,J45.909,False,Not required
+32376,1051,52,1,6,imaging,clinic,2025-05-29 08:26:27,2025-05-29,musculoskeletal,False,musculoskeletal,M17.11,True,True
+32390,22579,88,6,9,lab only,clinic,2025-05-29 08:49:47,2025-05-29,chronic condition,False,chronic condition,J45.909,False,Not required
+32549,14238,136,2,6,imaging,clinic,2025-05-29 14:19:42,2025-05-29,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,True,True
+32611,22099,31,3,5,office visit,clinic,2025-05-29 15:56:32,2025-05-29,chronic condition,False,chronic condition,F41.1,False,Not required
+32616,16936,57,4,9,lab only,clinic,2025-05-29 16:06:05,2025-05-29,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+32648,23155,33,7,6,office visit,clinic,2025-05-29 17:11:57,2025-05-29,chronic condition,False,chronic condition,E78.5,False,Not required
+32681,9946,89,4,8,telehealth visit,clinic,2025-05-30 08:14:56,2025-05-30,preventive or screening,False,preventive or screening,Z23,False,Not required
+32721,15742,109,3,4,physical therapy,clinic,2025-05-30 09:32:13,2025-05-30,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+32916,3496,43,6,1,office visit,clinic,2025-05-30 15:58:23,2025-05-30,chronic condition,False,chronic condition,E66.9,False,Not required
+32971,10883,131,4,7,office visit,clinic,2025-05-31 09:37:55,2025-05-31,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+33196,14238,89,4,6,office visit,clinic,2025-06-02 13:48:38,2025-06-02,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+33217,11685,107,8,8,physical therapy,clinic,2025-06-02 14:18:05,2025-06-02,musculoskeletal,False,musculoskeletal,M25.561,True,True
+33293,1051,26,3,6,office visit,clinic,2025-06-02 16:20:25,2025-06-02,preventive or screening,False,preventive or screening,Z23,False,Not required
+33368,23754,140,1,9,office visit,clinic,2025-06-03 09:03:23,2025-06-03,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,False,Not required
+33382,11496,75,5,2,office visit,clinic,2025-06-03 09:19:40,2025-06-03,chronic condition,False,chronic condition,F41.1,False,Not required
+33558,17060,116,6,5,physical therapy,clinic,2025-06-03 14:57:21,2025-06-03,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+33587,23754,106,1,9,telehealth visit,clinic,2025-06-03 16:05:08,2025-06-03,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+33601,4109,20,2,10,office visit,clinic,2025-06-03 16:36:05,2025-06-03,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+33659,11367,87,2,7,office visit,clinic,2025-06-04 07:11:10,2025-06-04,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+33695,21644,82,5,9,office visit,clinic,2025-06-04 08:47:47,2025-06-04,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+33886,3979,85,3,7,outpatient procedure,clinic,2025-06-04 15:37:31,2025-06-04,digestive or eye (procedural),False,digestive or eye (procedural),K80.20,True,True
+33891,16029,14,4,8,telehealth visit,clinic,2025-06-04 15:46:12,2025-06-04,chronic condition,False,chronic condition,J45.909,False,Not required
+33919,11488,122,6,8,office visit,clinic,2025-06-04 17:07:55,2025-06-04,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+33959,17050,140,1,7,lab only,clinic,2025-06-05 08:23:47,2025-06-05,chronic condition,True,acute illness or injury,J06.9,False,Not required
+34065,17430,96,1,1,office visit,clinic,2025-06-05 11:25:29,2025-06-05,chronic condition,False,chronic condition,J45.909,False,Not required
+34181,23022,73,1,6,office visit,clinic,2025-06-05 14:51:51,2025-06-05,chronic condition,False,chronic condition,J45.909,False,Not required
+34360,22365,32,1,2,telehealth visit,clinic,2025-06-06 11:00:54,2025-06-06,chronic condition,False,chronic condition,K21.9,False,Not required
+34385,14457,126,5,8,office visit,clinic,2025-06-06 11:51:12,2025-06-06,chronic condition,False,chronic condition,I10,False,Not required
+34419,999,93,2,10,telehealth visit,clinic,2025-06-06 13:12:22,2025-06-06,chronic condition,False,chronic condition,E78.5,False,Not required
+34479,14082,98,1,5,outpatient procedure,clinic,2025-06-06 15:18:48,2025-06-06,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+34540,22579,89,4,9,emergency,emergency,2025-06-06 19:03:05,2025-06-06,acute illness or injury,False,acute illness or injury,S93.401A,False,Not required
+34956,3020,95,8,3,lab only,clinic,2025-06-10 09:06:49,2025-06-10,chronic condition,False,chronic condition,E78.5,False,Not required
+34970,13450,49,8,1,office visit,clinic,2025-06-10 09:19:52,2025-06-10,chronic condition,False,chronic condition,E66.9,False,Not required
+35066,20602,135,6,7,office visit,clinic,2025-06-10 13:04:05,2025-06-10,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+35130,13367,61,5,7,office visit,clinic,2025-06-10 15:32:40,2025-06-10,preventive or screening,False,preventive or screening,Z23,False,Not required
+35134,23573,127,3,5,physical therapy,clinic,2025-06-10 15:34:29,2025-06-10,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+35332,22770,138,7,1,imaging,clinic,2025-06-11 11:54:33,2025-06-11,musculoskeletal,True,chronic condition,K21.9,False,Not required
+35757,22023,99,8,4,office visit,clinic,2025-06-12 15:11:41,2025-06-12,chronic condition,False,chronic condition,J45.909,False,Not required
+35808,3372,139,2,3,office visit,clinic,2025-06-12 16:48:06,2025-06-12,chronic condition,False,chronic condition,F32.A,False,Not required
+35823,14049,45,4,6,imaging,clinic,2025-06-12 17:43:30,2025-06-12,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+35984,11367,114,3,7,telehealth visit,clinic,2025-06-13 13:35:16,2025-06-13,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+36063,17599,110,4,4,office visit,clinic,2025-06-13 15:33:58,2025-06-13,chronic condition,False,chronic condition,J45.909,False,Not required
+36146,9874,137,4,5,office visit,clinic,2025-06-14 11:20:25,2025-06-14,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+36150,13450,125,6,1,office visit,clinic,2025-06-14 11:58:57,2025-06-14,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+36234,23754,109,3,9,telehealth visit,clinic,2025-06-16 09:16:07,2025-06-16,chronic condition,False,chronic condition,J45.909,False,Not required
+36266,22023,76,7,4,telehealth visit,clinic,2025-06-16 10:01:02,2025-06-16,chronic condition,False,chronic condition,K21.9,False,Not required
+36538,21982,92,2,10,office visit,clinic,2025-06-17 08:32:30,2025-06-17,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,False,Not required
+36644,22770,25,2,1,office visit,clinic,2025-06-17 11:51:29,2025-06-17,preventive or screening,False,preventive or screening,Z23,False,Not required
+36707,4109,37,5,10,physical therapy,clinic,2025-06-17 14:08:20,2025-06-17,musculoskeletal,False,musculoskeletal,M54.2,True,True
+36746,18259,95,8,3,lab only,clinic,2025-06-17 15:07:07,2025-06-17,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+36799,22101,130,8,8,physical therapy,clinic,2025-06-17 16:44:39,2025-06-17,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+36810,17599,69,2,4,lab only,clinic,2025-06-17 17:59:19,2025-06-17,chronic condition,False,chronic condition,E66.9,False,Not required
+36890,5581,95,8,1,telehealth visit,clinic,2025-06-18 10:05:31,2025-06-18,chronic condition,False,chronic condition,E78.5,False,Not required
+37067,13375,126,5,2,lab only,clinic,2025-06-18 16:07:49,2025-06-18,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+37071,22023,95,8,4,office visit,clinic,2025-06-18 16:34:18,2025-06-18,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+37083,21949,18,7,6,lab only,clinic,2025-06-18 16:56:53,2025-06-18,chronic condition,True,acute illness or injury,R51.9,False,Not required
+37093,20042,42,2,6,office visit,clinic,2025-06-18 18:03:12,2025-06-18,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+37162,2049,51,7,6,telehealth visit,clinic,2025-06-20 09:29:48,2025-06-20,chronic condition,False,chronic condition,E11.9,False,Not required
+37171,18693,1,1,1,office visit,clinic,2025-06-20 09:44:19,2025-06-20,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+37182,3496,68,2,1,emergency,emergency,2025-06-20 10:03:55,2025-06-20,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+37208,23155,66,3,6,lab only,clinic,2025-06-20 11:02:14,2025-06-20,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+37218,7268,26,3,6,office visit,clinic,2025-06-20 11:16:35,2025-06-20,chronic condition,False,chronic condition,F32.A,False,Not required
+37270,1107,24,2,1,office visit,clinic,2025-06-20 13:16:16,2025-06-20,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,False,Not required
+37336,6587,30,7,4,outpatient procedure,clinic,2025-06-20 15:11:38,2025-06-20,digestive or eye (procedural),False,digestive or eye (procedural),K57.30,True,False
+37376,8564,12,7,9,office visit,clinic,2025-06-20 16:13:20,2025-06-20,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+37639,7602,92,2,10,physical therapy,clinic,2025-06-23 12:59:46,2025-06-23,musculoskeletal,False,musculoskeletal,M25.511,True,False
+37707,20804,1,1,3,office visit,clinic,2025-06-23 14:37:17,2025-06-23,chronic condition,False,chronic condition,F32.A,False,Not required
+37865,18562,108,3,10,imaging,clinic,2025-06-24 09:31:34,2025-06-24,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,True,True
+37956,18743,20,2,6,office visit,clinic,2025-06-24 11:39:48,2025-06-24,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+38013,13367,34,6,7,office visit,clinic,2025-06-24 13:41:27,2025-06-24,chronic condition,False,chronic condition,E78.5,False,Not required
+38084,6118,137,4,5,imaging,clinic,2025-06-24 15:42:05,2025-06-24,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+38238,10086,135,6,3,office visit,clinic,2025-06-25 10:45:37,2025-06-25,chronic condition,False,chronic condition,F32.A,False,Not required
+38244,10583,90,5,4,office visit,clinic,2025-06-25 10:50:25,2025-06-25,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+38245,16809,41,8,4,lab only,clinic,2025-06-25 10:54:09,2025-06-25,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+38296,19316,70,7,6,office visit,clinic,2025-06-25 12:26:23,2025-06-25,chronic condition,False,chronic condition,K21.9,False,Not required
+38484,10984,62,4,4,physical therapy,clinic,2025-06-26 08:26:13,2025-06-26,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+38486,11488,23,3,8,telehealth visit,clinic,2025-06-26 08:29:30,2025-06-26,chronic condition,False,chronic condition,F32.A,False,Not required
+38489,6881,35,4,8,telehealth visit,clinic,2025-06-26 08:36:31,2025-06-26,chronic condition,False,chronic condition,E11.9,False,Not required
+38645,999,65,6,10,lab only,clinic,2025-06-26 13:20:55,2025-06-26,chronic condition,False,chronic condition,E66.9,False,Not required
+38788,14589,49,8,10,outpatient procedure,clinic,2025-06-27 08:06:26,2025-06-27,digestive or eye (procedural),False,digestive or eye (procedural),K63.5,True,True
+38791,22770,100,8,1,telehealth visit,clinic,2025-06-27 08:15:00,2025-06-27,chronic condition,False,chronic condition,E78.5,False,Not required
+38826,1880,50,8,9,outpatient procedure,clinic,2025-06-27 09:26:53,2025-06-27,digestive or eye (procedural),False,digestive or eye (procedural),K63.5,True,True
+39039,5372,37,5,6,office visit,clinic,2025-06-27 16:50:12,2025-06-27,chronic condition,False,chronic condition,I10,False,Not required
+39170,22023,32,1,4,office visit,clinic,2025-06-30 07:58:51,2025-06-30,chronic condition,False,chronic condition,F41.1,False,Not required
+39210,7602,92,2,10,office visit,clinic,2025-06-30 09:45:46,2025-06-30,chronic condition,False,chronic condition,K21.9,False,Not required
+39285,22099,121,1,5,office visit,clinic,2025-06-30 12:12:11,2025-06-30,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+39338,11488,97,7,8,emergency,emergency,2025-06-30 13:48:15,2025-06-30,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,False,Not required
+39394,16928,118,2,1,office visit,clinic,2025-06-30 15:20:58,2025-06-30,chronic condition,False,chronic condition,E11.9,False,Not required
+39410,14457,136,2,8,telehealth visit,clinic,2025-06-30 15:38:23,2025-06-30,chronic condition,False,chronic condition,E66.9,False,Not required
+39422,10583,42,2,4,office visit,clinic,2025-06-30 15:48:04,2025-06-30,chronic condition,False,chronic condition,F32.A,False,Not required
+39438,1880,103,2,9,imaging,clinic,2025-06-30 16:14:31,2025-06-30,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+39466,9909,85,3,4,office visit,clinic,2025-06-30 17:18:28,2025-06-30,chronic condition,False,chronic condition,E66.9,False,Not required
+39590,15440,21,1,1,imaging,clinic,2025-07-01 10:52:20,2025-07-01,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+39645,23155,127,3,6,imaging,clinic,2025-07-01 12:57:08,2025-07-01,musculoskeletal,False,musculoskeletal,M17.11,True,True
+39677,11274,18,7,5,office visit,clinic,2025-07-01 13:58:23,2025-07-01,chronic condition,False,chronic condition,F41.1,False,Not required
+39689,21307,104,8,2,outpatient procedure,clinic,2025-07-01 14:27:59,2025-07-01,digestive or eye (procedural),False,digestive or eye (procedural),K80.20,True,True
+39764,23155,122,6,6,imaging,clinic,2025-07-01 16:52:51,2025-07-01,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+39811,3020,103,2,3,outpatient procedure,clinic,2025-07-02 08:24:14,2025-07-02,digestive or eye (procedural),False,digestive or eye (procedural),K57.30,True,True
+39849,15079,50,8,8,telehealth visit,clinic,2025-07-02 09:40:28,2025-07-02,chronic condition,False,chronic condition,I10,False,Not required
+39859,10509,56,1,10,office visit,clinic,2025-07-02 09:57:41,2025-07-02,chronic condition,False,chronic condition,F32.A,False,Not required
+39945,20042,130,8,6,office visit,clinic,2025-07-02 12:23:03,2025-07-02,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+40104,14457,84,6,8,physical therapy,clinic,2025-07-02 17:35:30,2025-07-02,musculoskeletal,False,musculoskeletal,M25.511,True,False
+40120,5944,100,8,1,lab only,clinic,2025-07-03 07:22:54,2025-07-03,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+40122,15375,83,7,2,imaging,clinic,2025-07-03 07:26:56,2025-07-03,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+40261,21644,17,6,9,office visit,clinic,2025-07-03 12:40:11,2025-07-03,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+40360,4208,37,5,8,office visit,clinic,2025-07-03 15:53:00,2025-07-03,chronic condition,False,chronic condition,E78.5,False,Not required
+40364,23573,105,4,5,imaging,clinic,2025-07-03 15:56:20,2025-07-03,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+40464,15816,73,1,5,lab only,clinic,2025-07-05 09:24:55,2025-07-05,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+40681,2647,83,7,9,office visit,clinic,2025-07-07 12:34:00,2025-07-07,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+40697,23155,133,4,6,office visit,clinic,2025-07-07 13:05:45,2025-07-07,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+40799,13450,92,2,1,office visit,clinic,2025-07-07 15:51:11,2025-07-07,chronic condition,False,chronic condition,E66.9,False,Not required
+41186,7602,107,8,10,outpatient procedure,clinic,2025-07-08 17:13:08,2025-07-08,digestive or eye (procedural),False,digestive or eye (procedural),K63.5,True,True
+41235,8579,86,1,2,office visit,clinic,2025-07-09 08:57:04,2025-07-09,chronic condition,False,chronic condition,E66.9,False,Not required
+41243,21644,126,5,9,imaging,clinic,2025-07-09 09:09:46,2025-07-09,musculoskeletal,False,musculoskeletal,M54.2,True,True
+41340,119,130,8,6,telehealth visit,clinic,2025-07-09 12:03:11,2025-07-09,chronic condition,False,chronic condition,K21.9,False,Not required
+41370,19213,110,4,10,office visit,clinic,2025-07-09 13:17:32,2025-07-09,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+41377,13247,29,4,9,office visit,clinic,2025-07-09 13:29:10,2025-07-09,chronic condition,False,chronic condition,J45.909,False,Not required
+41388,1051,24,2,6,office visit,clinic,2025-07-09 13:41:38,2025-07-09,chronic condition,False,chronic condition,J45.909,False,Not required
+41395,6263,42,2,8,office visit,clinic,2025-07-09 13:54:52,2025-07-09,chronic condition,False,chronic condition,F41.1,False,Not required
+41397,6118,1,1,5,office visit,clinic,2025-07-09 14:01:01,2025-07-09,chronic condition,False,chronic condition,E11.9,False,Not required
+41405,10509,35,4,10,lab only,clinic,2025-07-09 14:17:28,2025-07-09,chronic condition,False,chronic condition,I10,False,Not required
+41577,10883,115,3,7,office visit,clinic,2025-07-10 09:36:09,2025-07-10,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+41610,13247,11,7,9,telehealth visit,clinic,2025-07-10 10:27:23,2025-07-10,chronic condition,False,chronic condition,K21.9,False,Not required
+41646,18891,1,1,5,emergency,emergency,2025-07-10 11:27:44,2025-07-10,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,False,Not required
+41673,20462,84,6,9,emergency,emergency,2025-07-10 12:11:30,2025-07-10,acute illness or injury,False,acute illness or injury,N39.0,False,Not required
+41683,6828,50,8,10,office visit,clinic,2025-07-10 12:39:03,2025-07-10,chronic condition,False,chronic condition,E11.9,False,Not required
+41714,10018,115,3,5,physical therapy,clinic,2025-07-10 13:42:46,2025-07-10,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+41992,13021,92,2,1,office visit,clinic,2025-07-11 12:40:12,2025-07-11,chronic condition,False,chronic condition,E78.5,False,Not required
+42241,13367,19,1,7,outpatient procedure,clinic,2025-07-14 08:50:42,2025-07-14,digestive or eye (procedural),False,digestive or eye (procedural),Z12.11,False,Not required
+42322,19316,26,3,6,office visit,clinic,2025-07-14 11:04:08,2025-07-14,chronic condition,False,chronic condition,K21.9,False,Not required
+42368,9287,94,7,9,office visit,clinic,2025-07-14 12:25:47,2025-07-14,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+42403,20224,96,1,10,office visit,clinic,2025-07-14 13:46:57,2025-07-14,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+42412,5581,58,5,1,office visit,clinic,2025-07-14 13:58:02,2025-07-14,chronic condition,False,chronic condition,J45.909,False,Not required
+42477,11525,117,6,2,office visit,clinic,2025-07-14 15:45:19,2025-07-14,preventive or screening,False,preventive or screening,Z23,False,Not required
+42488,14049,42,2,6,imaging,clinic,2025-07-14 16:01:19,2025-07-14,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+42814,2647,91,4,9,lab only,clinic,2025-07-15 15:23:17,2025-07-15,chronic condition,False,chronic condition,F41.1,False,Not required
+42901,11274,87,2,5,emergency,emergency,2025-07-15 20:26:51,2025-07-15,acute illness or injury,False,acute illness or injury,R10.9,False,Not required
+42914,5944,2,8,1,physical therapy,clinic,2025-07-16 07:17:27,2025-07-16,musculoskeletal,False,musculoskeletal,M17.11,True,True
+43009,13375,121,1,2,office visit,clinic,2025-07-16 10:23:31,2025-07-16,chronic condition,False,chronic condition,E78.5,False,Not required
+43033,21628,126,5,8,office visit,clinic,2025-07-16 10:54:47,2025-07-16,chronic condition,False,chronic condition,F32.A,False,Not required
+43096,23022,96,1,6,office visit,clinic,2025-07-16 12:30:04,2025-07-16,chronic condition,False,chronic condition,E78.5,False,Not required
+43192,12577,96,1,2,lab only,clinic,2025-07-16 15:02:12,2025-07-16,chronic condition,True,acute illness or injury,J06.9,False,Not required
+43211,22099,89,4,5,lab only,clinic,2025-07-16 15:41:47,2025-07-16,chronic condition,False,chronic condition,I10,False,Not required
+43359,18626,95,8,5,office visit,clinic,2025-07-17 09:50:42,2025-07-17,preventive or screening,False,preventive or screening,Z23,False,Not required
+43360,11813,65,6,9,office visit,clinic,2025-07-17 09:52:26,2025-07-17,chronic condition,False,chronic condition,J45.909,False,Not required
+43497,23155,83,7,6,telehealth visit,clinic,2025-07-17 13:45:49,2025-07-17,chronic condition,False,chronic condition,E66.9,False,Not required
+43581,21307,140,1,2,imaging,clinic,2025-07-17 15:51:08,2025-07-17,musculoskeletal,False,musculoskeletal,M17.11,True,True
+43597,21904,42,2,2,office visit,clinic,2025-07-17 16:16:31,2025-07-17,chronic condition,False,chronic condition,F41.1,False,Not required
+43684,21644,32,1,9,office visit,clinic,2025-07-18 09:20:24,2025-07-18,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+43751,4461,95,8,4,lab only,clinic,2025-07-18 11:00:24,2025-07-18,chronic condition,False,chronic condition,F41.1,False,Not required
+43856,202,2,8,2,office visit,clinic,2025-07-18 14:23:14,2025-07-18,chronic condition,False,chronic condition,E78.5,False,Not required
+43943,9909,109,3,4,office visit,clinic,2025-07-18 16:34:59,2025-07-18,chronic condition,False,chronic condition,K21.9,False,Not required
+43991,1199,2,8,5,office visit,clinic,2025-07-19 09:08:41,2025-07-19,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+44045,21904,2,8,2,emergency,emergency,2025-07-20 13:23:33,2025-07-20,acute illness or injury,False,acute illness or injury,S01.81XA,False,Not required
+44087,17436,127,3,3,imaging,clinic,2025-07-21 08:41:39,2025-07-21,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,True,True
+44090,11488,2,8,8,office visit,clinic,2025-07-21 08:53:49,2025-07-21,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+44205,8579,1,1,2,telehealth visit,clinic,2025-07-21 11:46:23,2025-07-21,chronic condition,False,chronic condition,I10,False,Not required
+44275,14049,32,1,6,office visit,clinic,2025-07-21 14:00:32,2025-07-21,chronic condition,False,chronic condition,E11.9,False,Not required
+44311,9946,112,4,8,lab only,clinic,2025-07-21 15:01:20,2025-07-21,chronic condition,False,chronic condition,I10,False,Not required
+44313,8579,114,3,2,telehealth visit,clinic,2025-07-21 15:03:40,2025-07-21,chronic condition,False,chronic condition,F41.1,False,Not required
+44320,4942,111,3,6,imaging,clinic,2025-07-21 15:12:02,2025-07-21,preventive or screening,False,preventive or screening,Z13.1,True,True
+44436,6828,87,2,10,imaging,clinic,2025-07-22 08:24:41,2025-07-22,preventive or screening,False,preventive or screening,Z13.1,True,True
+44469,17588,129,6,2,imaging,clinic,2025-07-22 09:30:41,2025-07-22,cardiorespiratory symptom,True,chronic condition,F41.1,True,False
+44633,22184,108,3,2,office visit,clinic,2025-07-22 13:54:21,2025-07-22,chronic condition,False,chronic condition,K21.9,False,Not required
+44769,2723,2,8,8,emergency,emergency,2025-07-22 18:34:04,2025-07-22,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+44928,11425,2,8,7,lab only,clinic,2025-07-23 11:56:35,2025-07-23,chronic condition,False,chronic condition,I10,False,Not required
+45040,20224,110,4,10,outpatient procedure,clinic,2025-07-23 15:18:51,2025-07-23,digestive or eye (procedural),False,digestive or eye (procedural),Z12.11,True,True
+45061,11677,115,3,7,office visit,clinic,2025-07-23 15:41:39,2025-07-23,chronic condition,False,chronic condition,I10,False,Not required
+45137,20816,139,2,1,emergency,emergency,2025-07-23 23:29:40,2025-07-23,acute illness or injury,False,acute illness or injury,R51.9,False,Not required
+45252,11552,2,8,1,office visit,clinic,2025-07-24 10:54:01,2025-07-24,chronic condition,False,chronic condition,F41.1,False,Not required
+45276,11813,3,4,9,outpatient procedure,clinic,2025-07-24 11:28:27,2025-07-24,digestive or eye (procedural),False,digestive or eye (procedural),Z12.11,True,True
+45293,6587,15,7,4,telehealth visit,clinic,2025-07-24 11:59:11,2025-07-24,chronic condition,False,chronic condition,E78.5,False,Not required
+45401,21644,118,2,9,office visit,clinic,2025-07-24 15:05:56,2025-07-24,chronic condition,False,chronic condition,E11.9,False,Not required
+45754,286,13,6,9,telehealth visit,clinic,2025-07-25 14:10:32,2025-07-25,chronic condition,False,chronic condition,K21.9,False,Not required
+45764,19698,116,6,1,lab only,clinic,2025-07-25 14:33:08,2025-07-25,chronic condition,False,chronic condition,K21.9,False,Not required
+45788,23022,136,2,6,lab only,clinic,2025-07-25 15:10:48,2025-07-25,chronic condition,False,chronic condition,K21.9,False,Not required
+45826,4942,92,2,6,office visit,clinic,2025-07-25 16:08:15,2025-07-25,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+45866,317,119,1,10,office visit,clinic,2025-07-25 17:11:51,2025-07-25,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+45877,5372,118,2,6,imaging,clinic,2025-07-25 17:48:25,2025-07-25,preventive or screening,False,preventive or screening,Z23,False,Not required
+45908,14457,22,5,8,office visit,clinic,2025-07-26 09:29:57,2025-07-26,chronic condition,False,chronic condition,J45.909,False,Not required
+45916,13530,63,3,5,imaging,clinic,2025-07-26 09:49:08,2025-07-26,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+46051,15440,64,4,1,office visit,clinic,2025-07-28 09:15:50,2025-07-28,chronic condition,False,chronic condition,F32.A,False,Not required
+46063,13183,32,1,2,imaging,clinic,2025-07-28 09:35:47,2025-07-28,musculoskeletal,True,chronic condition,F32.A,False,Not required
+46229,16930,19,1,3,lab only,clinic,2025-07-28 14:23:48,2025-07-28,chronic condition,False,chronic condition,F41.1,False,Not required
+46418,14457,48,5,8,office visit,clinic,2025-07-29 09:20:07,2025-07-29,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,False,Not required
+46471,21628,103,2,8,telehealth visit,clinic,2025-07-29 10:32:37,2025-07-29,chronic condition,False,chronic condition,E11.9,False,Not required
+46494,6587,72,5,4,telehealth visit,clinic,2025-07-29 11:08:20,2025-07-29,chronic condition,False,chronic condition,E66.9,False,Not required
+46788,21644,24,2,9,outpatient procedure,clinic,2025-07-30 09:15:55,2025-07-30,musculoskeletal,False,musculoskeletal,M17.11,True,True
+46983,23022,92,2,6,outpatient procedure,clinic,2025-07-30 14:05:00,2025-07-30,digestive or eye (procedural),False,digestive or eye (procedural),K63.5,True,True
+47182,21904,59,6,2,office visit,clinic,2025-07-31 08:31:02,2025-07-31,chronic condition,False,chronic condition,E78.5,False,Not required
+47281,9874,28,3,5,office visit,clinic,2025-07-31 10:32:02,2025-07-31,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+47357,11813,125,6,9,telehealth visit,clinic,2025-07-31 12:20:04,2025-07-31,chronic condition,False,chronic condition,E11.9,False,Not required
+47403,9874,42,2,5,office visit,clinic,2025-07-31 13:36:41,2025-07-31,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+47468,13367,28,3,7,physical therapy,clinic,2025-07-31 14:55:44,2025-07-31,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+47480,15742,2,8,4,imaging,clinic,2025-07-31 15:05:35,2025-07-31,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+47518,13406,2,8,1,office visit,clinic,2025-07-31 15:43:17,2025-07-31,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,False,Not required
+47563,9909,132,3,4,office visit,clinic,2025-07-31 16:42:16,2025-07-31,chronic condition,False,chronic condition,F32.A,False,Not required
+47659,13375,2,8,2,office visit,clinic,2025-08-01 09:19:44,2025-08-01,chronic condition,False,chronic condition,E11.9,False,Not required
+47869,6587,116,6,4,lab only,clinic,2025-08-01 15:22:19,2025-08-01,chronic condition,False,chronic condition,F32.A,False,Not required
+47926,13167,5,3,9,office visit,clinic,2025-08-01 16:47:29,2025-08-01,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+48128,10086,2,8,3,office visit,clinic,2025-08-04 08:54:01,2025-08-04,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+48144,20224,86,1,10,office visit,clinic,2025-08-04 09:15:03,2025-08-04,chronic condition,False,chronic condition,F32.A,False,Not required
+48183,11685,91,4,8,office visit,clinic,2025-08-04 10:20:18,2025-08-04,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+48322,23754,2,8,9,lab only,clinic,2025-08-04 14:15:28,2025-08-04,chronic condition,False,chronic condition,F41.1,False,Not required
+48635,18443,58,5,9,telehealth visit,clinic,2025-08-05 10:54:00,2025-08-05,chronic condition,False,chronic condition,E78.5,False,Not required
+48726,23094,1,1,5,office visit,clinic,2025-08-05 13:12:09,2025-08-05,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+48775,18796,78,3,1,imaging,clinic,2025-08-05 14:09:55,2025-08-05,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,True,True
+48790,2049,62,4,6,lab only,clinic,2025-08-05 14:25:33,2025-08-05,chronic condition,True,acute illness or injury,N39.0,False,Not required
+49048,1107,69,2,1,office visit,clinic,2025-08-06 09:35:05,2025-08-06,chronic condition,False,chronic condition,F41.1,False,Not required
+49177,13367,2,8,7,telehealth visit,clinic,2025-08-06 12:45:50,2025-08-06,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+49184,14994,41,8,7,imaging,clinic,2025-08-06 12:58:00,2025-08-06,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+49196,10018,2,8,5,office visit,clinic,2025-08-06 13:13:12,2025-08-06,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+49257,11488,31,3,8,office visit,clinic,2025-08-06 14:35:53,2025-08-06,chronic condition,False,chronic condition,E78.5,False,Not required
+49451,4510,4,7,10,office visit,clinic,2025-08-07 09:06:25,2025-08-07,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+49528,1199,4,7,5,office visit,clinic,2025-08-07 10:37:43,2025-08-07,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+49529,4696,15,7,10,telehealth visit,clinic,2025-08-07 10:37:57,2025-08-07,chronic condition,False,chronic condition,E78.5,False,Not required
+49531,4331,33,7,1,physical therapy,clinic,2025-08-07 10:39:12,2025-08-07,musculoskeletal,False,musculoskeletal,M54.50,True,False
+49615,18796,68,2,1,office visit,clinic,2025-08-07 12:44:50,2025-08-07,chronic condition,False,chronic condition,E11.9,False,Not required
+49679,19232,4,7,8,office visit,clinic,2025-08-07 14:16:07,2025-08-07,chronic condition,False,chronic condition,E78.5,False,Not required
+49703,8579,23,3,2,lab only,clinic,2025-08-07 15:04:36,2025-08-07,chronic condition,False,chronic condition,J45.909,False,Not required
+49799,6587,41,8,4,office visit,clinic,2025-08-07 18:55:17,2025-08-07,chronic condition,False,chronic condition,I10,False,Not required
+49965,10814,104,8,3,office visit,clinic,2025-08-08 12:14:30,2025-08-08,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+50107,13367,138,7,7,imaging,clinic,2025-08-08 16:21:41,2025-08-08,musculoskeletal,False,musculoskeletal,M25.511,True,True
+50198,999,96,1,10,emergency,emergency,2025-08-09 14:45:16,2025-08-09,acute illness or injury,False,acute illness or injury,J06.9,False,Not required
+50243,9909,72,5,4,emergency,emergency,2025-08-10 17:10:35,2025-08-10,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+50405,1262,2,8,9,office visit,clinic,2025-08-11 11:34:24,2025-08-11,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+50466,11372,4,7,1,office visit,clinic,2025-08-11 13:15:09,2025-08-11,chronic condition,False,chronic condition,I10,False,Not required
+50606,13367,71,4,7,telehealth visit,clinic,2025-08-11 16:41:12,2025-08-11,chronic condition,False,chronic condition,F32.A,False,Not required
+50757,21644,69,2,9,lab only,clinic,2025-08-12 10:24:17,2025-08-12,chronic condition,False,chronic condition,I10,False,Not required
+50788,11642,112,4,4,office visit,clinic,2025-08-12 11:04:54,2025-08-12,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+50814,23707,102,3,2,imaging,clinic,2025-08-12 11:57:02,2025-08-12,musculoskeletal,True,chronic condition,F32.A,True,True
+51126,15440,49,8,1,telehealth visit,clinic,2025-08-13 09:41:40,2025-08-13,chronic condition,False,chronic condition,F41.1,False,Not required
+51269,17050,96,1,7,office visit,clinic,2025-08-13 13:54:30,2025-08-13,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,False,Not required
+51289,10583,43,6,4,telehealth visit,clinic,2025-08-13 14:31:58,2025-08-13,chronic condition,False,chronic condition,F41.1,False,Not required
+51364,7602,4,7,10,office visit,clinic,2025-08-13 16:05:02,2025-08-13,chronic condition,False,chronic condition,F32.A,False,Not required
+51388,22365,48,5,2,physical therapy,clinic,2025-08-13 16:44:33,2025-08-13,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+51486,13367,134,3,7,office visit,clinic,2025-08-14 09:38:15,2025-08-14,chronic condition,False,chronic condition,I10,False,Not required
+51907,15440,4,7,1,imaging,clinic,2025-08-15 11:50:46,2025-08-15,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+52093,18259,68,2,3,office visit,clinic,2025-08-16 11:21:00,2025-08-16,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+52151,15440,5,3,1,office visit,clinic,2025-08-18 08:37:01,2025-08-18,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,False,Not required
+52216,18998,128,3,7,lab only,clinic,2025-08-18 10:14:46,2025-08-18,chronic condition,False,chronic condition,I10,False,Not required
+52448,11488,5,3,8,office visit,clinic,2025-08-18 18:17:48,2025-08-18,chronic condition,False,chronic condition,J45.909,False,Not required
+52465,19078,61,5,7,office visit,clinic,2025-08-19 07:31:08,2025-08-19,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+52483,20385,3,4,10,imaging,clinic,2025-08-19 08:10:27,2025-08-19,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+52535,12577,74,4,2,lab only,clinic,2025-08-19 09:28:43,2025-08-19,preventive or screening,False,preventive or screening,Z23,False,Not required
+52637,18259,5,3,3,telehealth visit,clinic,2025-08-19 11:59:26,2025-08-19,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+52649,6828,87,2,10,outpatient procedure,clinic,2025-08-19 12:18:54,2025-08-19,digestive or eye (procedural),False,digestive or eye (procedural),K80.20,False,Not required
+52714,4942,131,4,6,outpatient procedure,clinic,2025-08-19 14:07:49,2025-08-19,digestive or eye (procedural),False,digestive or eye (procedural),H25.9,True,True
+52793,9287,53,7,9,imaging,clinic,2025-08-19 16:24:01,2025-08-19,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,True,True
+53118,7463,86,1,10,office visit,clinic,2025-08-20 15:21:29,2025-08-20,chronic condition,False,chronic condition,F41.1,False,Not required
+53182,8860,48,5,10,office visit,clinic,2025-08-20 16:43:51,2025-08-20,chronic condition,False,chronic condition,K21.9,False,Not required
+53243,683,99,8,1,office visit,clinic,2025-08-21 08:33:56,2025-08-21,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+53471,23573,124,3,5,office visit,clinic,2025-08-21 14:51:40,2025-08-21,chronic condition,False,chronic condition,F41.1,False,Not required
+53540,23148,3,4,4,lab only,clinic,2025-08-21 17:00:46,2025-08-21,preventive or screening,True,acute illness or injury,S93.401A,False,Not required
+53589,4331,5,3,1,outpatient procedure,clinic,2025-08-22 08:11:51,2025-08-22,digestive or eye (procedural),False,digestive or eye (procedural),H25.9,True,True
+53852,22184,127,3,2,office visit,clinic,2025-08-22 15:21:50,2025-08-22,chronic condition,False,chronic condition,K21.9,False,Not required
+53956,9909,56,1,4,imaging,clinic,2025-08-23 10:10:00,2025-08-23,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+54055,18998,90,5,7,lab only,clinic,2025-08-25 08:45:44,2025-08-25,chronic condition,False,chronic condition,F41.1,False,Not required
+54143,21307,17,6,2,lab only,clinic,2025-08-25 11:21:54,2025-08-25,chronic condition,False,chronic condition,J45.909,False,Not required
+54146,22184,24,2,2,telehealth visit,clinic,2025-08-25 11:26:35,2025-08-25,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+54231,22579,4,7,9,outpatient procedure,clinic,2025-08-25 14:00:49,2025-08-25,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+54285,18998,40,4,7,lab only,clinic,2025-08-25 15:12:23,2025-08-25,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+54714,3020,138,7,3,office visit,clinic,2025-08-27 07:30:52,2025-08-27,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+54786,16928,43,6,1,office visit,clinic,2025-08-27 10:09:58,2025-08-27,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,False,Not required
+54800,10509,105,4,10,office visit,clinic,2025-08-27 10:30:56,2025-08-27,chronic condition,False,chronic condition,F32.A,False,Not required
+55224,5193,133,4,9,office visit,clinic,2025-08-28 11:54:34,2025-08-28,chronic condition,False,chronic condition,E66.9,False,Not required
+55353,23022,19,1,6,imaging,clinic,2025-08-28 15:31:26,2025-08-28,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,True,True
+55644,2049,5,3,6,office visit,clinic,2025-08-29 14:37:47,2025-08-29,chronic condition,False,chronic condition,E11.9,False,Not required
+55677,202,6,1,2,office visit,clinic,2025-08-29 15:34:41,2025-08-29,chronic condition,False,chronic condition,J45.909,False,Not required
+55730,19698,63,3,1,emergency,emergency,2025-08-29 19:37:32,2025-08-29,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+55750,305,67,5,8,office visit,clinic,2025-08-30 10:11:21,2025-08-30,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+55906,13183,87,2,2,physical therapy,clinic,2025-09-02 09:51:09,2025-09-02,musculoskeletal,False,musculoskeletal,M25.511,True,True
+55953,17599,4,7,4,lab only,clinic,2025-09-02 11:18:57,2025-09-02,chronic condition,False,chronic condition,E11.9,False,Not required
+56084,21307,65,6,2,office visit,clinic,2025-09-02 15:26:24,2025-09-02,chronic condition,False,chronic condition,E78.5,False,Not required
+56158,18998,4,7,7,office visit,clinic,2025-09-02 18:43:42,2025-09-02,chronic condition,False,chronic condition,F32.A,False,Not required
+56219,11496,135,6,2,office visit,clinic,2025-09-03 08:58:00,2025-09-03,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+56411,22579,79,6,9,office visit,clinic,2025-09-03 14:32:20,2025-09-03,chronic condition,False,chronic condition,J45.909,False,Not required
+56451,20602,85,3,7,imaging,clinic,2025-09-03 15:48:53,2025-09-03,musculoskeletal,False,musculoskeletal,M17.11,True,True
+56460,14238,18,7,6,telehealth visit,clinic,2025-09-03 16:12:53,2025-09-03,chronic condition,False,chronic condition,E66.9,False,Not required
+56480,13375,47,5,2,office visit,clinic,2025-09-03 16:55:45,2025-09-03,chronic condition,False,chronic condition,E78.5,False,Not required
+56570,7602,66,3,10,office visit,clinic,2025-09-04 09:14:52,2025-09-04,chronic condition,False,chronic condition,I10,False,Not required
+56631,20462,125,6,9,office visit,clinic,2025-09-04 10:50:24,2025-09-04,chronic condition,False,chronic condition,E78.5,False,Not required
+56904,7602,4,7,10,office visit,clinic,2025-09-05 09:03:30,2025-09-05,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+56925,10086,112,4,3,office visit,clinic,2025-09-05 09:28:51,2025-09-05,chronic condition,False,chronic condition,E66.9,False,Not required
+57026,8316,32,1,5,lab only,clinic,2025-09-05 13:00:01,2025-09-05,chronic condition,False,chronic condition,E78.5,False,Not required
+57050,6587,79,6,4,office visit,clinic,2025-09-05 13:47:56,2025-09-05,chronic condition,False,chronic condition,I10,False,Not required
+57057,17928,5,3,9,imaging,clinic,2025-09-05 13:54:21,2025-09-05,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+57062,4696,4,7,10,physical therapy,clinic,2025-09-05 13:59:50,2025-09-05,musculoskeletal,False,musculoskeletal,M25.511,True,True
+57151,999,80,3,10,imaging,clinic,2025-09-05 17:36:49,2025-09-05,musculoskeletal,False,musculoskeletal,M25.561,True,True
+57255,11488,135,6,8,physical therapy,clinic,2025-09-07 12:05:53,2025-09-07,musculoskeletal,False,musculoskeletal,M54.50,True,True
+57350,16029,73,1,8,telehealth visit,clinic,2025-09-08 10:17:55,2025-09-08,chronic condition,False,chronic condition,K21.9,False,Not required
+57352,14589,11,7,10,office visit,clinic,2025-09-08 10:21:05,2025-09-08,chronic condition,False,chronic condition,K21.9,False,Not required
+57460,5244,4,7,2,lab only,clinic,2025-09-08 13:28:19,2025-09-08,chronic condition,False,chronic condition,E11.9,False,Not required
+57474,20224,137,4,10,telehealth visit,clinic,2025-09-08 13:45:01,2025-09-08,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+57560,10583,85,3,4,imaging,clinic,2025-09-08 15:52:13,2025-09-08,musculoskeletal,False,musculoskeletal,M25.511,True,True
+57588,23094,99,8,5,office visit,clinic,2025-09-08 16:56:28,2025-09-08,chronic condition,False,chronic condition,F32.A,False,Not required
+57641,286,52,1,9,office visit,clinic,2025-09-09 08:43:50,2025-09-09,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+57719,5581,117,6,1,imaging,clinic,2025-09-09 10:53:23,2025-09-09,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+57798,11813,20,2,9,office visit,clinic,2025-09-09 13:26:01,2025-09-09,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+57853,22023,85,3,4,lab only,clinic,2025-09-09 15:00:26,2025-09-09,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+57862,16433,72,5,7,physical therapy,clinic,2025-09-09 15:09:30,2025-09-09,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+58079,19213,25,2,10,office visit,clinic,2025-09-10 11:18:11,2025-09-10,chronic condition,False,chronic condition,E66.9,False,Not required
+58117,22770,119,1,1,office visit,clinic,2025-09-10 12:34:03,2025-09-10,chronic condition,False,chronic condition,F41.1,False,Not required
+58202,11372,95,8,1,imaging,clinic,2025-09-10 15:03:51,2025-09-10,musculoskeletal,False,musculoskeletal,M17.11,True,True
+58275,19731,37,5,1,outpatient procedure,clinic,2025-09-10 17:52:54,2025-09-10,digestive or eye (procedural),False,digestive or eye (procedural),K63.5,True,True
+58375,18562,99,8,10,office visit,clinic,2025-09-11 10:11:55,2025-09-11,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+58382,16936,121,1,9,office visit,clinic,2025-09-11 10:28:38,2025-09-11,chronic condition,False,chronic condition,E11.9,False,Not required
+58468,8117,6,1,10,imaging,clinic,2025-09-11 13:38:04,2025-09-11,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,True,True
+58558,13183,132,3,2,outpatient procedure,clinic,2025-09-11 16:45:54,2025-09-11,digestive or eye (procedural),False,digestive or eye (procedural),H25.9,False,Not required
+58600,10086,117,6,3,office visit,clinic,2025-09-12 07:30:09,2025-09-12,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+58692,9946,68,2,8,imaging,clinic,2025-09-12 10:29:48,2025-09-12,preventive or screening,False,preventive or screening,Z00.129,True,True
+58700,23022,92,2,6,office visit,clinic,2025-09-12 10:39:26,2025-09-12,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,False,Not required
+58723,18562,119,1,10,office visit,clinic,2025-09-12 11:43:59,2025-09-12,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+58806,20067,94,7,3,office visit,clinic,2025-09-12 15:03:58,2025-09-12,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+58808,15440,136,2,1,office visit,clinic,2025-09-12 15:05:17,2025-09-12,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+58835,202,4,7,2,office visit,clinic,2025-09-12 15:47:17,2025-09-12,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+58930,4109,58,5,10,lab only,clinic,2025-09-13 09:28:00,2025-09-13,chronic condition,False,chronic condition,K21.9,False,Not required
+59056,6308,6,1,6,office visit,clinic,2025-09-15 10:18:25,2025-09-15,chronic condition,False,chronic condition,E11.9,False,Not required
+59067,8378,116,6,6,lab only,clinic,2025-09-15 10:30:24,2025-09-15,preventive or screening,True,acute illness or injury,N20.0,False,Not required
+59133,6299,38,4,9,telehealth visit,clinic,2025-09-15 12:59:19,2025-09-15,chronic condition,False,chronic condition,K21.9,False,Not required
+59243,4942,25,2,6,office visit,clinic,2025-09-15 17:06:57,2025-09-15,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+59298,18743,31,3,6,imaging,clinic,2025-09-16 08:34:59,2025-09-16,musculoskeletal,False,musculoskeletal,M25.561,True,True
+59326,10583,107,8,4,lab only,clinic,2025-09-16 09:13:53,2025-09-16,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+59333,23754,13,6,9,outpatient procedure,clinic,2025-09-16 09:22:27,2025-09-16,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+59390,13247,82,5,9,office visit,clinic,2025-09-16 11:13:15,2025-09-16,chronic condition,False,chronic condition,I10,False,Not required
+59392,8117,35,4,10,office visit,clinic,2025-09-16 11:14:40,2025-09-16,chronic condition,False,chronic condition,F41.1,False,Not required
+59430,13167,68,2,9,office visit,clinic,2025-09-16 12:48:01,2025-09-16,chronic condition,False,chronic condition,K21.9,False,Not required
+59593,3252,27,3,4,emergency,emergency,2025-09-16 19:26:45,2025-09-16,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+59618,603,37,5,2,office visit,clinic,2025-09-17 08:20:59,2025-09-17,chronic condition,False,chronic condition,F32.A,False,Not required
+59682,13167,12,7,9,outpatient procedure,clinic,2025-09-17 10:16:08,2025-09-17,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+59718,5561,51,7,9,office visit,clinic,2025-09-17 11:11:09,2025-09-17,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+59739,19731,30,7,1,imaging,clinic,2025-09-17 12:04:26,2025-09-17,cardiorespiratory symptom,True,chronic condition,J45.909,False,Not required
+59791,20067,116,6,3,imaging,clinic,2025-09-17 13:59:05,2025-09-17,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+59842,14457,26,3,8,physical therapy,clinic,2025-09-17 15:19:23,2025-09-17,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+59941,16928,77,7,1,office visit,clinic,2025-09-18 07:58:41,2025-09-18,chronic condition,False,chronic condition,E66.9,False,Not required
+59992,15440,60,1,1,telehealth visit,clinic,2025-09-18 09:13:01,2025-09-18,chronic condition,False,chronic condition,F32.A,False,Not required
+60034,3046,11,7,1,office visit,clinic,2025-09-18 10:13:46,2025-09-18,chronic condition,False,chronic condition,F41.1,False,Not required
+60062,5944,98,1,1,office visit,clinic,2025-09-18 11:01:17,2025-09-18,chronic condition,False,chronic condition,E66.9,False,Not required
+60074,13367,78,3,7,imaging,clinic,2025-09-18 11:25:12,2025-09-18,preventive or screening,False,preventive or screening,Z23,False,Not required
+60158,5581,55,3,1,lab only,clinic,2025-09-18 14:10:23,2025-09-18,chronic condition,False,chronic condition,K21.9,False,Not required
+60206,6263,128,3,8,outpatient procedure,clinic,2025-09-18 15:16:36,2025-09-18,digestive or eye (procedural),False,digestive or eye (procedural),K80.20,True,True
+60255,2049,58,5,6,lab only,clinic,2025-09-18 16:48:30,2025-09-18,chronic condition,False,chronic condition,I10,False,Not required
+60415,20816,49,8,1,telehealth visit,clinic,2025-09-19 11:45:01,2025-09-19,chronic condition,False,chronic condition,J45.909,False,Not required
+60473,13375,93,2,2,telehealth visit,clinic,2025-09-19 13:41:57,2025-09-19,chronic condition,False,chronic condition,I10,False,Not required
+60520,496,47,5,1,imaging,clinic,2025-09-19 15:05:33,2025-09-19,musculoskeletal,False,musculoskeletal,M54.50,True,True
+60537,20804,69,2,3,office visit,clinic,2025-09-19 15:31:58,2025-09-19,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+60551,1372,89,4,4,imaging,clinic,2025-09-19 15:55:52,2025-09-19,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+60560,22579,7,6,9,lab only,clinic,2025-09-19 16:24:16,2025-09-19,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+60680,4461,110,4,4,office visit,clinic,2025-09-21 12:12:10,2025-09-21,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+60768,8450,7,6,9,emergency,emergency,2025-09-22 09:49:53,2025-09-22,acute illness or injury,False,acute illness or injury,N20.0,False,Not required
+60769,18259,136,2,3,office visit,clinic,2025-09-22 09:52:15,2025-09-22,chronic condition,False,chronic condition,E66.9,False,Not required
+60840,23754,47,5,9,office visit,clinic,2025-09-22 11:43:35,2025-09-22,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+60880,9989,106,1,8,lab only,clinic,2025-09-22 13:21:09,2025-09-22,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+60991,11677,125,6,7,physical therapy,clinic,2025-09-22 16:11:26,2025-09-22,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+61276,2049,26,3,6,outpatient procedure,clinic,2025-09-23 15:01:04,2025-09-23,digestive or eye (procedural),False,digestive or eye (procedural),H25.9,True,True
+61416,11685,11,7,8,office visit,clinic,2025-09-24 09:07:15,2025-09-24,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+61515,20042,73,1,6,lab only,clinic,2025-09-24 11:19:04,2025-09-24,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+61518,21110,70,7,2,office visit,clinic,2025-09-24 11:20:57,2025-09-24,chronic condition,False,chronic condition,F32.A,False,Not required
+61616,20462,95,8,9,emergency,emergency,2025-09-24 15:05:54,2025-09-24,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+61787,10509,44,1,10,imaging,clinic,2025-09-25 10:00:42,2025-09-25,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+61892,6867,78,3,1,office visit,clinic,2025-09-25 13:53:51,2025-09-25,chronic condition,False,chronic condition,E78.5,False,Not required
+61905,14049,100,8,6,office visit,clinic,2025-09-25 14:17:00,2025-09-25,chronic condition,False,chronic condition,F32.A,False,Not required
+61959,23022,28,3,6,office visit,clinic,2025-09-25 16:07:37,2025-09-25,chronic condition,False,chronic condition,E78.5,False,Not required
+61995,10898,29,4,7,lab only,clinic,2025-09-25 17:37:50,2025-09-25,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+62028,6881,76,7,8,lab only,clinic,2025-09-26 08:36:30,2025-09-26,chronic condition,False,chronic condition,E78.5,False,Not required
+62149,23022,52,1,6,office visit,clinic,2025-09-26 12:15:41,2025-09-26,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+62174,10176,99,8,1,telehealth visit,clinic,2025-09-26 13:16:32,2025-09-26,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+62278,6867,122,6,1,physical therapy,clinic,2025-09-26 16:21:45,2025-09-26,musculoskeletal,False,musculoskeletal,M25.511,True,True
+62443,15431,67,5,10,office visit,clinic,2025-09-29 08:18:28,2025-09-29,chronic condition,False,chronic condition,J45.909,False,Not required
+62581,13450,60,1,1,imaging,clinic,2025-09-29 12:25:27,2025-09-29,musculoskeletal,False,musculoskeletal,M54.50,True,True
+62653,5944,133,4,1,office visit,clinic,2025-09-29 14:58:00,2025-09-29,chronic condition,False,chronic condition,J45.909,False,Not required
+62674,21628,126,5,8,office visit,clinic,2025-09-29 15:22:43,2025-09-29,chronic condition,False,chronic condition,F41.1,False,Not required
+62841,4331,101,7,1,outpatient procedure,clinic,2025-09-30 10:13:10,2025-09-30,musculoskeletal,False,musculoskeletal,M54.2,True,True
+62877,21307,95,8,2,outpatient procedure,clinic,2025-09-30 11:02:44,2025-09-30,digestive or eye (procedural),False,digestive or eye (procedural),K57.30,True,True
+62908,7602,48,5,10,office visit,clinic,2025-09-30 11:58:50,2025-09-30,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+62934,18562,63,3,10,telehealth visit,clinic,2025-09-30 12:57:33,2025-09-30,chronic condition,False,chronic condition,F32.A,False,Not required
+62955,6118,14,4,5,office visit,clinic,2025-09-30 13:54:31,2025-09-30,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+62981,21628,76,7,8,office visit,clinic,2025-09-30 14:46:06,2025-09-30,chronic condition,False,chronic condition,I10,False,Not required
+63231,5506,30,7,8,outpatient procedure,clinic,2025-10-01 13:09:12,2025-10-01,digestive or eye (procedural),False,digestive or eye (procedural),Z12.11,False,Not required
+63316,3020,101,7,3,lab only,clinic,2025-10-01 15:28:10,2025-10-01,chronic condition,False,chronic condition,K21.9,False,Not required
+63356,23754,117,6,9,office visit,clinic,2025-10-01 16:27:14,2025-10-01,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,False,Not required
+63443,19213,12,7,10,lab only,clinic,2025-10-02 09:15:43,2025-10-02,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+63471,20042,7,6,6,physical therapy,clinic,2025-10-02 10:14:57,2025-10-02,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+63776,932,47,5,4,telehealth visit,clinic,2025-10-03 09:14:07,2025-10-03,chronic condition,False,chronic condition,F32.A,False,Not required
+63796,19731,76,7,1,office visit,clinic,2025-10-03 09:50:58,2025-10-03,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+63828,22099,83,7,5,telehealth visit,clinic,2025-10-03 11:03:19,2025-10-03,chronic condition,False,chronic condition,J45.909,False,Not required
+63930,9494,74,4,2,imaging,clinic,2025-10-03 14:31:36,2025-10-03,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+63941,14670,134,3,5,office visit,clinic,2025-10-03 14:50:51,2025-10-03,chronic condition,False,chronic condition,F32.A,False,Not required
+63945,21644,12,7,9,emergency,emergency,2025-10-03 14:59:02,2025-10-03,acute illness or injury,False,acute illness or injury,R10.9,False,Not required
+64109,15816,7,6,5,emergency,emergency,2025-10-05 11:29:24,2025-10-05,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+64340,15899,49,8,7,telehealth visit,clinic,2025-10-06 13:44:54,2025-10-06,chronic condition,False,chronic condition,I10,False,Not required
+64405,4109,63,3,10,office visit,clinic,2025-10-06 15:55:47,2025-10-06,chronic condition,False,chronic condition,K21.9,False,Not required
+64418,5506,66,3,8,office visit,clinic,2025-10-06 16:16:47,2025-10-06,chronic condition,False,chronic condition,F41.1,False,Not required
+64439,20804,29,4,3,imaging,clinic,2025-10-06 17:01:04,2025-10-06,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,True,True
+64540,119,89,4,6,office visit,clinic,2025-10-07 09:22:21,2025-10-07,chronic condition,False,chronic condition,J45.909,False,Not required
+64627,8564,80,3,9,lab only,clinic,2025-10-07 11:57:09,2025-10-07,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+64635,18743,44,1,6,emergency,emergency,2025-10-07 12:24:33,2025-10-07,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+64753,3979,49,8,7,imaging,clinic,2025-10-07 15:50:54,2025-10-07,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,False,Not required
+64948,22365,111,3,2,imaging,clinic,2025-10-08 12:19:41,2025-10-08,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,True,True
+64949,9909,37,5,4,office visit,clinic,2025-10-08 12:23:25,2025-10-08,chronic condition,False,chronic condition,K21.9,False,Not required
+65076,10018,64,4,5,office visit,clinic,2025-10-08 15:57:52,2025-10-08,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+65432,11496,17,6,2,imaging,clinic,2025-10-09 17:31:22,2025-10-09,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+65506,16029,7,6,8,physical therapy,clinic,2025-10-10 09:41:08,2025-10-10,musculoskeletal,False,musculoskeletal,M25.561,True,False
+65691,8117,55,3,10,office visit,clinic,2025-10-10 15:56:42,2025-10-10,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+65694,16936,107,8,9,lab only,clinic,2025-10-10 16:03:28,2025-10-10,chronic condition,False,chronic condition,J45.909,False,Not required
+65820,22579,66,3,9,emergency,emergency,2025-10-12 12:42:54,2025-10-12,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,False,Not required
+65834,932,116,6,4,emergency,emergency,2025-10-13 05:17:19,2025-10-13,acute illness or injury,False,acute illness or injury,R10.9,False,Not required
+65835,3046,18,7,1,emergency,emergency,2025-10-13 06:32:10,2025-10-13,acute illness or injury,False,acute illness or injury,S93.401A,False,Not required
+65891,4510,99,8,10,office visit,clinic,2025-10-14 08:35:06,2025-10-14,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,False,Not required
+65918,9909,123,6,4,office visit,clinic,2025-10-14 09:20:20,2025-10-14,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+65951,22099,131,4,5,outpatient procedure,clinic,2025-10-14 10:10:24,2025-10-14,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+65957,18998,6,1,7,office visit,clinic,2025-10-14 10:15:20,2025-10-14,preventive or screening,False,preventive or screening,Z23,False,Not required
+65959,1044,68,2,9,physical therapy,clinic,2025-10-14 10:18:29,2025-10-14,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+65977,11274,133,4,5,lab only,clinic,2025-10-14 10:53:51,2025-10-14,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+65988,4696,54,3,10,office visit,clinic,2025-10-14 11:09:56,2025-10-14,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+66063,3496,134,3,1,office visit,clinic,2025-10-14 13:29:07,2025-10-14,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+66111,8117,73,1,10,office visit,clinic,2025-10-14 14:41:56,2025-10-14,chronic condition,False,chronic condition,E11.9,False,Not required
+66136,21904,59,6,2,physical therapy,clinic,2025-10-14 15:17:58,2025-10-14,musculoskeletal,False,musculoskeletal,M25.561,True,True
+66165,6299,136,2,9,telehealth visit,clinic,2025-10-14 15:59:34,2025-10-14,chronic condition,False,chronic condition,J45.909,False,Not required
+66175,11685,84,6,8,imaging,clinic,2025-10-14 16:10:45,2025-10-14,musculoskeletal,False,musculoskeletal,M25.561,True,True
+66318,11552,124,3,1,outpatient procedure,clinic,2025-10-15 09:47:00,2025-10-15,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+66370,5506,99,8,8,office visit,clinic,2025-10-15 11:12:59,2025-10-15,chronic condition,False,chronic condition,E78.5,False,Not required
+66763,10509,25,2,10,office visit,clinic,2025-10-16 13:34:32,2025-10-16,chronic condition,False,chronic condition,F32.A,False,Not required
+66784,23022,107,8,6,imaging,clinic,2025-10-16 14:14:50,2025-10-16,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+66858,21110,6,1,2,office visit,clinic,2025-10-16 16:10:18,2025-10-16,chronic condition,False,chronic condition,F32.A,False,Not required
+66945,5304,6,1,6,office visit,clinic,2025-10-17 08:48:06,2025-10-17,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+67326,20602,71,4,7,emergency,emergency,2025-10-20 08:34:27,2025-10-20,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+67379,8316,94,7,5,office visit,clinic,2025-10-20 10:18:29,2025-10-20,chronic condition,False,chronic condition,J45.909,False,Not required
+67805,2723,58,5,8,office visit,clinic,2025-10-21 13:56:26,2025-10-21,chronic condition,False,chronic condition,E78.5,False,Not required
+67844,19316,25,2,6,imaging,clinic,2025-10-21 15:00:25,2025-10-21,preventive or screening,False,preventive or screening,Z23,False,Not required
+67936,22101,32,1,8,emergency,emergency,2025-10-21 23:38:57,2025-10-21,acute illness or injury,False,acute illness or injury,S01.81XA,False,Not required
+68056,18259,81,4,3,telehealth visit,clinic,2025-10-22 10:51:51,2025-10-22,chronic condition,False,chronic condition,E11.9,False,Not required
+68057,10431,7,6,2,outpatient procedure,clinic,2025-10-22 10:52:05,2025-10-22,digestive or eye (procedural),False,digestive or eye (procedural),Z12.11,False,Not required
+68063,4193,11,7,2,physical therapy,clinic,2025-10-22 10:59:19,2025-10-22,musculoskeletal,False,musculoskeletal,M25.511,True,True
+68074,5944,133,4,1,emergency,emergency,2025-10-22 11:15:57,2025-10-22,acute illness or injury,False,acute illness or injury,R51.9,False,Not required
+68117,18259,129,6,3,lab only,clinic,2025-10-22 12:42:03,2025-10-22,chronic condition,False,chronic condition,K21.9,False,Not required
+68194,17050,72,5,7,imaging,clinic,2025-10-22 14:56:50,2025-10-22,musculoskeletal,False,musculoskeletal,M25.561,True,True
+68209,14238,51,7,6,office visit,clinic,2025-10-22 15:16:43,2025-10-22,chronic condition,False,chronic condition,E78.5,False,Not required
+68261,6867,85,3,1,office visit,clinic,2025-10-22 16:52:50,2025-10-22,chronic condition,False,chronic condition,E78.5,False,Not required
+68285,10329,47,5,2,office visit,clinic,2025-10-22 18:16:42,2025-10-22,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+68499,6881,51,7,8,office visit,clinic,2025-10-23 14:23:08,2025-10-23,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,False,Not required
+68545,17928,120,1,9,telehealth visit,clinic,2025-10-23 15:37:31,2025-10-23,chronic condition,False,chronic condition,E78.5,False,Not required
+68745,1107,68,2,1,telehealth visit,clinic,2025-10-24 13:01:34,2025-10-24,chronic condition,False,chronic condition,F32.A,False,Not required
+68836,11372,88,6,1,office visit,clinic,2025-10-24 15:43:45,2025-10-24,chronic condition,False,chronic condition,E66.9,False,Not required
+69052,1044,41,8,9,lab only,clinic,2025-10-27 10:27:49,2025-10-27,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+69059,234,47,5,8,imaging,clinic,2025-10-27 10:36:08,2025-10-27,musculoskeletal,False,musculoskeletal,M25.561,True,True
+69171,23573,136,2,5,telehealth visit,clinic,2025-10-27 14:44:32,2025-10-27,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,False,Not required
+69181,15375,25,2,2,lab only,clinic,2025-10-27 14:58:23,2025-10-27,chronic condition,False,chronic condition,F41.1,False,Not required
+69183,8117,24,2,10,office visit,clinic,2025-10-27 15:05:36,2025-10-27,chronic condition,False,chronic condition,F41.1,False,Not required
+69209,10176,94,7,1,imaging,clinic,2025-10-27 15:51:34,2025-10-27,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+69215,23022,84,6,6,outpatient procedure,clinic,2025-10-27 15:58:21,2025-10-27,musculoskeletal,False,musculoskeletal,M54.50,True,True
+69302,5240,103,2,3,office visit,clinic,2025-10-28 09:12:23,2025-10-28,preventive or screening,False,preventive or screening,Z23,False,Not required
+69317,21644,37,5,9,lab only,clinic,2025-10-28 09:49:20,2025-10-28,chronic condition,False,chronic condition,E78.5,False,Not required
+69512,23754,119,1,9,office visit,clinic,2025-10-28 16:27:24,2025-10-28,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+69714,6263,53,7,8,outpatient procedure,clinic,2025-10-29 13:24:58,2025-10-29,digestive or eye (procedural),False,digestive or eye (procedural),H25.9,True,True
+69935,5944,127,3,1,office visit,clinic,2025-10-30 10:57:28,2025-10-30,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+69999,4208,73,1,8,office visit,clinic,2025-10-30 12:59:32,2025-10-30,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+70320,7602,136,2,10,office visit,clinic,2025-10-31 13:22:31,2025-10-31,chronic condition,False,chronic condition,F41.1,False,Not required
+70321,10018,118,2,5,office visit,clinic,2025-10-31 13:25:52,2025-10-31,chronic condition,False,chronic condition,E66.9,False,Not required
+70375,15375,50,8,2,office visit,clinic,2025-10-31 14:51:12,2025-10-31,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+70399,21628,75,5,8,office visit,clinic,2025-10-31 15:36:59,2025-10-31,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+70407,11372,80,3,1,office visit,clinic,2025-10-31 16:02:46,2025-10-31,chronic condition,False,chronic condition,J45.909,False,Not required
+70436,8117,120,1,10,office visit,clinic,2025-10-31 17:27:54,2025-10-31,chronic condition,False,chronic condition,F32.A,False,Not required
+70484,22023,50,8,4,imaging,clinic,2025-11-01 10:41:05,2025-11-01,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+70663,16029,60,1,8,telehealth visit,clinic,2025-11-03 12:34:56,2025-11-03,chronic condition,False,chronic condition,E66.9,False,Not required
+70814,6867,90,5,1,office visit,clinic,2025-11-03 18:45:38,2025-11-03,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+70828,5261,42,2,6,office visit,clinic,2025-11-04 07:28:32,2025-11-04,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+70841,5581,130,8,1,office visit,clinic,2025-11-04 08:09:09,2025-11-04,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+70849,1044,55,3,9,office visit,clinic,2025-11-04 08:17:20,2025-11-04,chronic condition,False,chronic condition,E66.9,False,Not required
+70867,21644,76,7,9,imaging,clinic,2025-11-04 09:04:36,2025-11-04,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+70983,17599,27,3,4,imaging,clinic,2025-11-04 13:14:27,2025-11-04,musculoskeletal,False,musculoskeletal,M17.11,True,True
+71083,2723,121,1,8,emergency,emergency,2025-11-04 16:20:38,2025-11-04,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+71095,999,12,7,10,lab only,clinic,2025-11-04 17:02:30,2025-11-04,chronic condition,False,chronic condition,K21.9,False,Not required
+71097,11488,96,1,8,lab only,clinic,2025-11-04 17:10:39,2025-11-04,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+71121,6470,68,2,10,emergency,emergency,2025-11-04 21:58:57,2025-11-04,acute illness or injury,False,acute illness or injury,N20.0,False,Not required
+71126,9909,101,7,4,office visit,clinic,2025-11-05 07:09:06,2025-11-05,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+71134,23202,123,6,5,physical therapy,clinic,2025-11-05 08:09:20,2025-11-05,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+71143,1051,67,5,6,telehealth visit,clinic,2025-11-05 08:30:12,2025-11-05,chronic condition,False,chronic condition,J45.909,False,Not required
+71258,22579,56,1,9,outpatient procedure,clinic,2025-11-05 12:33:36,2025-11-05,digestive or eye (procedural),False,digestive or eye (procedural),K63.5,True,True
+71411,21110,12,7,2,emergency,emergency,2025-11-06 00:17:54,2025-11-06,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+71461,7463,96,1,10,emergency,emergency,2025-11-06 09:33:32,2025-11-06,cardiorespiratory symptom,False,cardiorespiratory symptom,R07.9,False,Not required
+71748,20462,50,8,9,lab only,clinic,2025-11-07 09:32:31,2025-11-07,chronic condition,True,acute illness or injury,S93.401A,False,Not required
+71787,21904,73,1,2,office visit,clinic,2025-11-07 11:09:21,2025-11-07,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+71810,21644,133,4,9,telehealth visit,clinic,2025-11-07 12:04:11,2025-11-07,chronic condition,False,chronic condition,E11.9,False,Not required
+71974,10431,79,6,2,outpatient procedure,clinic,2025-11-07 18:24:32,2025-11-07,digestive or eye (procedural),False,digestive or eye (procedural),H25.9,True,True
+72260,5261,18,7,6,lab only,clinic,2025-11-10 15:16:03,2025-11-10,chronic condition,False,chronic condition,F41.1,False,Not required
+72316,12577,78,3,2,emergency,emergency,2025-11-10 17:20:22,2025-11-10,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+72664,16928,64,4,1,outpatient procedure,clinic,2025-11-13 08:16:24,2025-11-13,musculoskeletal,False,musculoskeletal,M25.511,True,True
+72675,21644,28,3,9,lab only,clinic,2025-11-13 08:45:11,2025-11-13,preventive or screening,False,preventive or screening,Z23,False,Not required
+72697,11525,20,2,2,office visit,clinic,2025-11-13 09:31:18,2025-11-13,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+72855,22579,78,3,9,office visit,clinic,2025-11-13 14:44:00,2025-11-13,chronic condition,False,chronic condition,I10,False,Not required
+72865,18743,13,6,6,office visit,clinic,2025-11-13 15:03:13,2025-11-13,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+72915,10086,111,3,3,office visit,clinic,2025-11-13 16:44:43,2025-11-13,chronic condition,False,chronic condition,E66.9,False,Not required
+72965,16936,132,3,9,telehealth visit,clinic,2025-11-14 08:10:14,2025-11-14,chronic condition,False,chronic condition,F32.A,False,Not required
+73038,18259,99,8,3,imaging,clinic,2025-11-14 10:56:13,2025-11-14,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+73149,11982,108,3,4,office visit,clinic,2025-11-14 14:46:42,2025-11-14,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+73159,20067,67,5,3,office visit,clinic,2025-11-14 15:13:46,2025-11-14,chronic condition,False,chronic condition,E66.9,False,Not required
+73218,21644,123,6,9,imaging,clinic,2025-11-15 08:35:12,2025-11-15,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+73234,2723,47,5,8,lab only,clinic,2025-11-15 10:10:53,2025-11-15,chronic condition,False,chronic condition,E66.9,False,Not required
+73238,13247,25,2,9,imaging,clinic,2025-11-15 10:41:24,2025-11-15,cardiorespiratory symptom,True,chronic condition,E78.5,False,Not required
+73255,5261,34,6,6,emergency,emergency,2025-11-15 19:38:15,2025-11-15,acute illness or injury,False,acute illness or injury,J06.9,False,Not required
+73321,8378,123,6,6,physical therapy,clinic,2025-11-17 08:54:35,2025-11-17,musculoskeletal,False,musculoskeletal,M25.511,True,True
+73428,305,45,4,8,office visit,clinic,2025-11-17 12:11:55,2025-11-17,chronic condition,False,chronic condition,J45.909,False,Not required
+73507,22770,31,3,1,office visit,clinic,2025-11-17 14:54:55,2025-11-17,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+73629,6299,99,8,9,office visit,clinic,2025-11-18 09:07:44,2025-11-18,chronic condition,False,chronic condition,E11.9,False,Not required
+73666,286,12,7,9,imaging,clinic,2025-11-18 10:09:27,2025-11-18,musculoskeletal,False,musculoskeletal,M54.50,True,True
+73670,20067,103,2,3,office visit,clinic,2025-11-18 10:16:08,2025-11-18,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+73871,5581,63,3,1,lab only,clinic,2025-11-18 18:21:30,2025-11-18,chronic condition,False,chronic condition,E11.9,False,Not required
+73878,1107,19,1,1,office visit,clinic,2025-11-19 07:26:55,2025-11-19,chronic condition,False,chronic condition,I10,False,Not required
+73886,7463,114,3,10,office visit,clinic,2025-11-19 08:04:57,2025-11-19,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+73944,19078,85,3,7,office visit,clinic,2025-11-19 09:51:22,2025-11-19,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+74279,13375,107,8,2,outpatient procedure,clinic,2025-11-20 09:51:22,2025-11-20,digestive or eye (procedural),False,digestive or eye (procedural),H25.9,True,True
+74311,18998,60,1,7,office visit,clinic,2025-11-20 10:37:12,2025-11-20,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+74440,1880,111,3,9,physical therapy,clinic,2025-11-20 15:03:38,2025-11-20,musculoskeletal,False,musculoskeletal,M54.2,True,True
+74560,14238,33,7,6,lab only,clinic,2025-11-21 08:27:54,2025-11-21,chronic condition,False,chronic condition,E11.9,False,Not required
+74713,16809,8,8,4,telehealth visit,clinic,2025-11-21 12:54:15,2025-11-21,chronic condition,False,chronic condition,E78.5,False,Not required
+74760,13247,42,2,9,lab only,clinic,2025-11-21 14:33:48,2025-11-21,chronic condition,False,chronic condition,E66.9,False,Not required
+74945,18796,57,4,1,office visit,clinic,2025-11-24 07:34:15,2025-11-24,preventive or screening,False,preventive or screening,Z23,False,Not required
+75017,9946,36,1,8,telehealth visit,clinic,2025-11-24 09:36:23,2025-11-24,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+75051,20224,119,1,10,physical therapy,clinic,2025-11-24 10:23:44,2025-11-24,musculoskeletal,False,musculoskeletal,M54.50,True,True
+75330,8378,125,6,6,outpatient procedure,clinic,2025-11-25 08:52:59,2025-11-25,digestive or eye (procedural),False,digestive or eye (procedural),K80.20,False,Not required
+75430,15816,49,8,5,lab only,clinic,2025-11-25 11:50:40,2025-11-25,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+75552,17702,73,1,6,telehealth visit,clinic,2025-11-25 15:20:53,2025-11-25,preventive or screening,False,preventive or screening,Z23,False,Not required
+75742,932,136,2,4,imaging,clinic,2025-11-26 10:22:46,2025-11-26,musculoskeletal,False,musculoskeletal,M17.11,True,True
+75840,16029,130,8,8,office visit,clinic,2025-11-26 13:25:35,2025-11-26,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+75857,14049,120,1,6,imaging,clinic,2025-11-26 13:58:34,2025-11-26,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,True,True
+75860,13367,32,1,7,lab only,clinic,2025-11-26 14:04:20,2025-11-26,preventive or screening,True,acute illness or injury,N39.0,False,Not required
+75916,317,83,7,10,office visit,clinic,2025-11-26 15:32:36,2025-11-26,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+75967,20224,38,4,10,outpatient procedure,clinic,2025-11-26 17:21:10,2025-11-26,digestive or eye (procedural),True,chronic condition,K21.9,True,False
+75982,18998,19,1,7,emergency,emergency,2025-11-26 23:06:37,2025-11-26,acute illness or injury,False,acute illness or injury,J06.9,False,Not required
+76060,1372,59,6,4,office visit,clinic,2025-11-28 09:36:01,2025-11-28,chronic condition,False,chronic condition,E78.5,False,Not required
+76246,999,65,6,10,telehealth visit,clinic,2025-11-28 15:10:23,2025-11-28,chronic condition,False,chronic condition,E78.5,False,Not required
+76301,23155,119,1,6,imaging,clinic,2025-11-28 17:08:24,2025-11-28,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+76308,3020,60,1,3,lab only,clinic,2025-11-28 17:54:59,2025-11-28,chronic condition,False,chronic condition,K21.9,False,Not required
+76366,19316,16,4,6,telehealth visit,clinic,2025-11-29 11:53:03,2025-11-29,chronic condition,False,chronic condition,J45.909,False,Not required
+76422,22579,109,3,9,emergency,emergency,2025-12-01 00:57:05,2025-12-01,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+76484,13367,9,2,7,office visit,clinic,2025-12-01 09:30:53,2025-12-01,chronic condition,False,chronic condition,F41.1,False,Not required
+76520,10883,71,4,7,imaging,clinic,2025-12-01 10:09:10,2025-12-01,preventive or screening,False,preventive or screening,Z00.00,True,True
+76602,16809,36,1,4,office visit,clinic,2025-12-01 12:14:37,2025-12-01,chronic condition,False,chronic condition,F32.A,False,Not required
+76827,14238,75,5,6,lab only,clinic,2025-12-02 08:26:07,2025-12-02,chronic condition,False,chronic condition,J45.909,False,Not required
+76937,19731,8,8,1,office visit,clinic,2025-12-02 11:05:47,2025-12-02,chronic condition,False,chronic condition,F32.A,False,Not required
+77011,11944,54,3,5,lab only,clinic,2025-12-02 13:09:23,2025-12-02,chronic condition,False,chronic condition,F41.1,False,Not required
+77028,22023,9,2,4,lab only,clinic,2025-12-02 13:35:18,2025-12-02,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+77083,20042,43,6,6,office visit,clinic,2025-12-02 15:14:31,2025-12-02,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+77100,4696,46,1,10,office visit,clinic,2025-12-02 15:47:18,2025-12-02,chronic condition,False,chronic condition,I10,False,Not required
+77114,16029,20,2,8,office visit,clinic,2025-12-02 16:12:56,2025-12-02,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+77229,15079,10,5,8,office visit,clinic,2025-12-03 09:27:23,2025-12-03,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+77284,23579,106,1,8,office visit,clinic,2025-12-03 10:48:22,2025-12-03,musculoskeletal,False,musculoskeletal,M54.50,False,Not required
+77309,8117,10,5,10,physical therapy,clinic,2025-12-03 11:11:04,2025-12-03,musculoskeletal,False,musculoskeletal,M54.2,True,True
+77348,18443,128,3,9,telehealth visit,clinic,2025-12-03 12:32:36,2025-12-03,chronic condition,False,chronic condition,E11.9,False,Not required
+77351,6587,129,6,4,telehealth visit,clinic,2025-12-03 12:36:06,2025-12-03,chronic condition,False,chronic condition,E66.9,False,Not required
+77412,17599,111,3,4,office visit,clinic,2025-12-03 14:17:33,2025-12-03,chronic condition,False,chronic condition,F41.1,False,Not required
+77537,21644,23,3,9,emergency,emergency,2025-12-03 21:32:24,2025-12-03,acute illness or injury,False,acute illness or injury,J18.9,False,Not required
+77613,10086,60,1,3,office visit,clinic,2025-12-04 09:30:33,2025-12-04,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+77740,10984,9,2,4,office visit,clinic,2025-12-04 12:17:37,2025-12-04,chronic condition,False,chronic condition,K21.9,False,Not required
+78182,14589,10,5,10,office visit,clinic,2025-12-05 13:15:37,2025-12-05,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+78200,8579,8,8,2,outpatient procedure,clinic,2025-12-05 13:35:51,2025-12-05,digestive or eye (procedural),False,digestive or eye (procedural),K63.5,True,True
+78231,1693,118,2,5,imaging,clinic,2025-12-05 14:21:09,2025-12-05,musculoskeletal,True,chronic condition,J45.909,False,Not required
+78271,2049,131,4,6,imaging,clinic,2025-12-05 15:12:17,2025-12-05,musculoskeletal,False,musculoskeletal,M54.50,True,True
+78277,11367,50,8,7,office visit,clinic,2025-12-05 15:16:38,2025-12-05,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+78306,13406,139,2,1,office visit,clinic,2025-12-05 15:59:48,2025-12-05,chronic condition,False,chronic condition,E66.9,False,Not required
+78311,13375,9,2,2,office visit,clinic,2025-12-05 16:10:41,2025-12-05,chronic condition,False,chronic condition,I10,False,Not required
+78333,1880,9,2,9,office visit,clinic,2025-12-05 16:50:10,2025-12-05,chronic condition,False,chronic condition,J45.909,False,Not required
+78435,23155,58,5,6,imaging,clinic,2025-12-07 11:20:18,2025-12-07,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+78550,6905,9,2,9,office visit,clinic,2025-12-08 09:48:18,2025-12-08,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+78613,15079,8,8,8,office visit,clinic,2025-12-08 11:32:14,2025-12-08,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+78618,19698,114,3,1,office visit,clinic,2025-12-08 11:34:32,2025-12-08,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+78721,11813,50,8,9,imaging,clinic,2025-12-08 14:44:01,2025-12-08,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+78830,11685,20,2,8,outpatient procedure,clinic,2025-12-08 17:19:23,2025-12-08,digestive or eye (procedural),False,digestive or eye (procedural),K57.30,True,False
+78839,6867,9,2,1,physical therapy,clinic,2025-12-08 17:27:25,2025-12-08,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+78923,22099,125,6,5,lab only,clinic,2025-12-09 09:15:05,2025-12-09,preventive or screening,False,preventive or screening,Z00.00,False,Not required
+78949,23155,130,8,6,office visit,clinic,2025-12-09 09:45:46,2025-12-09,chronic condition,False,chronic condition,E78.5,False,Not required
+78962,20042,10,5,6,lab only,clinic,2025-12-09 09:58:44,2025-12-09,chronic condition,False,chronic condition,J45.909,False,Not required
+79148,17430,26,3,1,lab only,clinic,2025-12-09 15:30:17,2025-12-09,chronic condition,False,chronic condition,J45.909,False,Not required
+79229,23155,47,5,6,outpatient procedure,clinic,2025-12-09 17:38:18,2025-12-09,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+79246,6118,48,5,5,emergency,emergency,2025-12-09 23:47:23,2025-12-09,cardiorespiratory symptom,False,cardiorespiratory symptom,I48.91,False,Not required
+79248,14082,9,2,5,emergency,emergency,2025-12-10 06:12:13,2025-12-10,acute illness or injury,False,acute illness or injury,R51.9,False,Not required
+79297,6308,91,4,6,office visit,clinic,2025-12-10 08:55:42,2025-12-10,chronic condition,False,chronic condition,E66.9,False,Not required
+79300,317,27,3,10,office visit,clinic,2025-12-10 09:09:33,2025-12-10,preventive or screening,False,preventive or screening,Z00.129,False,Not required
+79650,10176,93,2,1,office visit,clinic,2025-12-11 08:23:00,2025-12-11,chronic condition,False,chronic condition,F41.1,False,Not required
+79758,3496,9,2,1,office visit,clinic,2025-12-11 11:09:42,2025-12-11,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+79779,11372,67,5,1,outpatient procedure,clinic,2025-12-11 11:39:51,2025-12-11,musculoskeletal,False,musculoskeletal,M25.511,True,True
+79861,15667,56,1,1,office visit,clinic,2025-12-11 13:46:09,2025-12-11,preventive or screening,False,preventive or screening,Z13.1,False,Not required
+80115,11274,12,7,5,office visit,clinic,2025-12-12 10:35:23,2025-12-12,musculoskeletal,False,musculoskeletal,M17.11,False,Not required
+80190,16928,39,4,1,outpatient procedure,clinic,2025-12-12 12:04:11,2025-12-12,digestive or eye (procedural),False,digestive or eye (procedural),K63.5,True,True
+80225,22682,130,8,3,office visit,clinic,2025-12-12 13:13:27,2025-12-12,chronic condition,False,chronic condition,F32.A,False,Not required
+80384,2723,15,7,8,emergency,emergency,2025-12-12 23:33:29,2025-12-12,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+80589,19731,41,8,1,office visit,clinic,2025-12-15 10:00:55,2025-12-15,chronic condition,False,chronic condition,E11.9,False,Not required
+80741,11642,130,8,4,office visit,clinic,2025-12-15 13:41:08,2025-12-15,chronic condition,False,chronic condition,E78.5,False,Not required
+80828,17436,8,8,3,office visit,clinic,2025-12-15 15:20:23,2025-12-15,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+80873,20861,58,5,10,telehealth visit,clinic,2025-12-15 16:23:27,2025-12-15,chronic condition,False,chronic condition,K21.9,False,Not required
+80887,10883,55,3,7,imaging,clinic,2025-12-15 16:47:35,2025-12-15,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+81015,14049,36,1,6,lab only,clinic,2025-12-16 09:39:20,2025-12-16,chronic condition,False,chronic condition,I10,False,Not required
+81042,9909,9,2,4,office visit,clinic,2025-12-16 10:09:25,2025-12-16,preventive or screening,False,preventive or screening,Z12.31,False,Not required
+81176,16029,38,4,8,telehealth visit,clinic,2025-12-16 13:34:19,2025-12-16,chronic condition,False,chronic condition,E11.9,False,Not required
+81260,11677,8,8,7,imaging,clinic,2025-12-16 15:17:44,2025-12-16,musculoskeletal,True,chronic condition,E78.5,True,True
+81268,13406,32,1,1,telehealth visit,clinic,2025-12-16 15:41:11,2025-12-16,chronic condition,False,chronic condition,E66.9,False,Not required
+81320,14238,8,8,6,office visit,clinic,2025-12-16 16:52:13,2025-12-16,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+81497,22023,104,8,4,office visit,clinic,2025-12-17 11:02:57,2025-12-17,chronic condition,False,chronic condition,J45.909,False,Not required
+81576,10176,90,5,1,telehealth visit,clinic,2025-12-17 13:14:39,2025-12-17,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+81648,22184,129,6,2,office visit,clinic,2025-12-17 14:53:24,2025-12-17,chronic condition,False,chronic condition,E11.9,False,Not required
+81727,22184,42,2,2,office visit,clinic,2025-12-17 17:09:25,2025-12-17,chronic condition,False,chronic condition,E11.9,False,Not required
+81834,5944,116,6,1,office visit,clinic,2025-12-18 09:31:21,2025-12-18,chronic condition,False,chronic condition,J45.909,False,Not required
+82000,6828,9,2,10,outpatient procedure,clinic,2025-12-18 13:23:02,2025-12-18,digestive or eye (procedural),False,digestive or eye (procedural),K63.5,True,True
+82023,21110,90,5,2,office visit,clinic,2025-12-18 13:45:06,2025-12-18,chronic condition,False,chronic condition,J45.909,False,Not required
+82136,22,10,5,3,lab only,clinic,2025-12-18 16:33:22,2025-12-18,chronic condition,False,chronic condition,I10,False,Not required
+82245,2049,87,2,6,office visit,clinic,2025-12-19 09:40:25,2025-12-19,preventive or screening,False,preventive or screening,Z23,False,Not required
+82345,14049,10,5,6,lab only,clinic,2025-12-19 12:49:40,2025-12-19,chronic condition,False,chronic condition,E11.9,False,Not required
+82377,10509,121,1,10,imaging,clinic,2025-12-19 13:43:17,2025-12-19,musculoskeletal,True,chronic condition,E11.9,True,True
+82483,5944,110,4,1,imaging,clinic,2025-12-19 15:47:51,2025-12-19,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,True,True
+82576,6587,124,3,4,office visit,clinic,2025-12-20 10:03:05,2025-12-20,chronic condition,False,chronic condition,I10,False,Not required
+82620,14589,9,2,10,emergency,emergency,2025-12-20 23:34:12,2025-12-20,acute illness or injury,False,acute illness or injury,N39.0,False,Not required
+82689,6263,10,5,8,office visit,clinic,2025-12-22 08:37:26,2025-12-22,musculoskeletal,False,musculoskeletal,M25.511,False,Not required
+82724,13375,43,6,2,office visit,clinic,2025-12-22 09:34:38,2025-12-22,preventive or screening,False,preventive or screening,Z23,False,Not required
+83079,15079,51,7,8,emergency,emergency,2025-12-22 21:16:04,2025-12-22,acute illness or injury,False,acute illness or injury,N39.0,False,Not required
+83140,10583,113,1,4,telehealth visit,clinic,2025-12-23 08:50:49,2025-12-23,chronic condition,False,chronic condition,E78.5,False,Not required
+83157,19078,125,6,7,emergency,emergency,2025-12-23 09:12:07,2025-12-23,acute illness or injury,False,acute illness or injury,J18.9,False,Not required
+83170,11813,47,5,9,office visit,clinic,2025-12-23 09:23:12,2025-12-23,chronic condition,False,chronic condition,E66.9,False,Not required
+83194,21628,118,2,8,imaging,clinic,2025-12-23 09:54:27,2025-12-23,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,True,True
+83218,9874,20,2,5,office visit,clinic,2025-12-23 10:23:02,2025-12-23,musculoskeletal,False,musculoskeletal,M25.561,False,Not required
+83446,23573,80,3,5,telehealth visit,clinic,2025-12-23 15:48:28,2025-12-23,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+83560,7463,8,8,10,office visit,clinic,2025-12-24 08:24:25,2025-12-24,chronic condition,False,chronic condition,J45.909,False,Not required
+83623,10509,130,8,10,office visit,clinic,2025-12-24 10:06:01,2025-12-24,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+83964,7602,9,2,10,emergency,emergency,2025-12-25 14:53:23,2025-12-25,cardiorespiratory symptom,False,cardiorespiratory symptom,R06.02,False,Not required
+83978,19213,53,7,10,emergency,emergency,2025-12-26 05:47:16,2025-12-26,cardiorespiratory symptom,False,cardiorespiratory symptom,R00.2,False,Not required
+84034,22023,130,8,4,telehealth visit,clinic,2025-12-26 08:56:49,2025-12-26,chronic condition,False,chronic condition,J45.909,False,Not required
+84156,13167,70,7,9,office visit,clinic,2025-12-26 11:59:38,2025-12-26,chronic condition,False,chronic condition,E78.5,False,Not required
+84646,4331,70,7,1,office visit,clinic,2025-12-29 12:17:15,2025-12-29,chronic condition,False,chronic condition,K21.9,False,Not required
+84899,11496,94,7,2,lab only,clinic,2025-12-30 09:16:28,2025-12-30,preventive or screening,False,preventive or screening,Z23,False,Not required
+85079,23573,111,3,5,telehealth visit,clinic,2025-12-30 13:48:17,2025-12-30,chronic condition,False,chronic condition,E78.5,False,Not required
+85182,11677,10,5,7,lab only,clinic,2025-12-30 15:53:14,2025-12-30,chronic condition,False,chronic condition,E78.5,False,Not required
+85274,14238,84,6,6,imaging,clinic,2025-12-31 07:34:09,2025-12-31,musculoskeletal,False,musculoskeletal,M17.11,True,True
+85432,17430,57,4,1,outpatient procedure,clinic,2025-12-31 12:08:14,2025-12-31,musculoskeletal,False,musculoskeletal,M54.2,False,Not required
+85460,19731,79,6,1,office visit,clinic,2025-12-31 13:06:16,2025-12-31,cardiorespiratory symptom,False,cardiorespiratory symptom,I25.10,False,Not required
+85511,20804,38,4,3,office visit,clinic,2025-12-31 14:15:26,2025-12-31,chronic condition,False,chronic condition,F32.A,False,Not required
+85591,15440,10,5,1,lab only,clinic,2025-12-31 15:59:39,2025-12-31,chronic condition,False,chronic condition,E66.9,False,Not required
+85656,10176,140,1,1,office visit,clinic,2025-12-31 18:43:30,2025-12-31,preventive or screening,False,preventive or screening,Z12.31,False,Not required
